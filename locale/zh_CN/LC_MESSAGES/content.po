@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OTRS\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-16 13:30+0000\n"
+"POT-Creation-Date: 2026-12-11 23:01+0000\n"
 "PO-Revision-Date: 2026-03-08 14:00+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <http://translate.otobo.org/projects/manual-otobo-administration/admin-manual-otobo-10/zh_Hans/>\n"
@@ -299,11 +299,11 @@ msgstr "日历设置"
 
 #: ../content/administration/calendars.rst:65
 #: ../content/administration/sql-box.rst:44
-#: ../content/communication-notifications/appointment-notifications.rst:63
+#: ../content/communication-notifications/appointment-notifications.rst:65
 #: ../content/communication-notifications/email-addresses.rst:70
 #: ../content/communication-notifications/postmaster-filters.rst:54
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:71
-#: ../content/communication-notifications/ticket-notifications.rst:61
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:73
+#: ../content/communication-notifications/ticket-notifications.rst:63
 #: ../content/processes-automation/access-control-lists.rst:97
 #: ../content/processes-automation/dynamic-fields.rst:59
 #: ../content/processes-automation/generic-agent.rst:70
@@ -314,7 +314,7 @@ msgstr "日历设置"
 #: ../content/ticket-settings/attachments.rst:59
 #: ../content/ticket-settings/auto-responses.rst:59
 #: ../content/ticket-settings/priorities.rst:89
-#: ../content/ticket-settings/queues.rst:73
+#: ../content/ticket-settings/queues.rst:75
 #: ../content/ticket-settings/salutations.rst:59
 #: ../content/ticket-settings/service-level-agreements.rst:61
 #: ../content/ticket-settings/services.rst:61
@@ -323,7 +323,7 @@ msgstr "日历设置"
 #: ../content/ticket-settings/templates.rst:63
 #: ../content/ticket-settings/types.rst:62
 #: ../content/users-groups-roles/agents.rst:75
-#: ../content/users-groups-roles/customer-users.rst:77
+#: ../content/users-groups-roles/customer-users.rst:79
 #: ../content/users-groups-roles/customers.rst:58
 #: ../content/users-groups-roles/groups.rst:49
 #: ../content/users-groups-roles/roles.rst:49
@@ -339,16 +339,16 @@ msgid "Calendar name \\*"
 msgstr "日历名称 \\*"
 
 #: ../content/administration/calendars.rst:72
-#: ../content/communication-notifications/appointment-notifications.rst:79
+#: ../content/communication-notifications/appointment-notifications.rst:81
 #: ../content/communication-notifications/postmaster-filters.rst:71
-#: ../content/communication-notifications/ticket-notifications.rst:77
+#: ../content/communication-notifications/ticket-notifications.rst:79
 #: ../content/processes-automation/access-control-lists.rst:100
 #: ../content/processes-automation/generic-agent.rst:82
 #: ../content/processes-automation/web-services.rst:131
 #: ../content/ticket-settings/attachments.rst:62
 #: ../content/ticket-settings/auto-responses.rst:62
 #: ../content/ticket-settings/priorities.rst:92
-#: ../content/ticket-settings/queues.rst:76
+#: ../content/ticket-settings/queues.rst:78
 #: ../content/ticket-settings/salutations.rst:62
 #: ../content/ticket-settings/service-level-agreements.rst:64
 #: ../content/ticket-settings/services.rst:64
@@ -404,16 +404,16 @@ msgstr "读写：用户可以管理日历。"
 
 #: ../content/administration/calendars.rst:91
 #: ../content/administration/system-maintenance.rst:92
-#: ../content/communication-notifications/appointment-notifications.rst:106
+#: ../content/communication-notifications/appointment-notifications.rst:108
 #: ../content/communication-notifications/email-addresses.rst:95
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:117
-#: ../content/communication-notifications/ticket-notifications.rst:104
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:119
+#: ../content/communication-notifications/ticket-notifications.rst:106
 #: ../content/processes-automation/access-control-lists.rst:113
 #: ../content/processes-automation/dynamic-fields.rst:86
 #: ../content/ticket-settings/attachments.rst:68
 #: ../content/ticket-settings/auto-responses.rst:93
 #: ../content/ticket-settings/priorities.rst:94
-#: ../content/ticket-settings/queues.rst:157
+#: ../content/ticket-settings/queues.rst:159
 #: ../content/ticket-settings/salutations.rst:68
 #: ../content/ticket-settings/service-level-agreements.rst:99
 #: ../content/ticket-settings/services.rst:70
@@ -429,17 +429,17 @@ msgstr "有效性 \\*"
 
 #: ../content/administration/calendars.rst:90
 #: ../content/administration/system-maintenance.rst:92
-#: ../content/communication-notifications/appointment-notifications.rst:105
+#: ../content/communication-notifications/appointment-notifications.rst:107
 #: ../content/communication-notifications/email-addresses.rst:91
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:117
-#: ../content/communication-notifications/ticket-notifications.rst:103
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:119
+#: ../content/communication-notifications/ticket-notifications.rst:105
 #: ../content/otobo-team-services/cloud-services.rst:64
 #: ../content/processes-automation/access-control-lists.rst:112
 #: ../content/processes-automation/dynamic-fields.rst:86
 #: ../content/ticket-settings/attachments.rst:68
 #: ../content/ticket-settings/auto-responses.rst:93
 #: ../content/ticket-settings/priorities.rst:95
-#: ../content/ticket-settings/queues.rst:157
+#: ../content/ticket-settings/queues.rst:159
 #: ../content/ticket-settings/salutations.rst:68
 #: ../content/ticket-settings/service-level-agreements.rst:99
 #: ../content/ticket-settings/services.rst:70
@@ -448,7 +448,7 @@ msgstr "有效性 \\*"
 #: ../content/ticket-settings/templates.rst:99
 #: ../content/ticket-settings/types.rst:68
 #: ../content/users-groups-roles/agents.rst:111
-#: ../content/users-groups-roles/customer-users.rst:129
+#: ../content/users-groups-roles/customer-users.rst:131
 #: ../content/users-groups-roles/customers.rst:85
 #: ../content/users-groups-roles/groups.rst:59
 #: ../content/users-groups-roles/roles.rst:55
@@ -1544,8 +1544,8 @@ msgid "This option is available only, if ``CustomerGroupSupport`` setting is ena
 msgstr ""
 
 #: ../content/communication-notifications/admin-notification.rst:44
-#: ../content/communication-notifications/appointment-notifications.rst:271
-#: ../content/communication-notifications/ticket-notifications.rst:322
+#: ../content/communication-notifications/appointment-notifications.rst:273
+#: ../content/communication-notifications/ticket-notifications.rst:324
 #: ../content/ticket-settings/auto-responses.rst:65
 msgid "Subject \\*"
 msgstr "主题 \\*"
@@ -1614,7 +1614,9 @@ msgid "Click on the *Add Notification* button in the left sidebar."
 msgstr "点击左侧边栏的 *添加通知* 按钮。"
 
 #: ../content/communication-notifications/appointment-notifications.rst:28
-msgid "Fill in the required fields as explained in :ref:`Appointment Notification Settings`."
+#, fuzzy
+#| msgid "Fill in the required fields as explained in :ref:`Appointment Notification Settings`."
+msgid "Fill in the required fields as explained in :ref:`appointment-notification-settings`."
 msgstr "按照 :ref:`Appointment Notification Settings` 的说明填写必填字段。"
 
 #: ../content/communication-notifications/appointment-notifications.rst:31
@@ -1626,7 +1628,9 @@ msgid "Click on an appointment notification in the list of appointment notificat
 msgstr "点击预约通知列表中的一个预约通知。"
 
 #: ../content/communication-notifications/appointment-notifications.rst:34
-msgid "Modify the fields as explained in :ref:`Appointment Notification Settings`."
+#, fuzzy
+#| msgid "Modify the fields as explained in :ref:`Appointment Notification Settings`."
+msgid "Modify the fields as explained in :ref:`appointment-notification-settings`."
 msgstr "按照 :ref:`Appointment Notification Settings` 的说明修改字段。"
 
 #: ../content/communication-notifications/appointment-notifications.rst:37
@@ -1669,33 +1673,33 @@ msgstr "如果要覆盖现有通知，请点击 *覆盖现有通知？* 复选�
 msgid "Click on the *Import Notification configuration* button."
 msgstr "点击 *导入通知配置* 按钮。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:61
+#: ../content/communication-notifications/appointment-notifications.rst:63
 msgid "Appointment Notification Settings"
 msgstr "预约通知设置"
 
-#: ../content/communication-notifications/appointment-notifications.rst:67
+#: ../content/communication-notifications/appointment-notifications.rst:69
 #, fuzzy
 msgid "For an example, see the default appointment reminder notification which is included in a fresh OTOBO installation."
 msgstr "有关示例，请参阅新的OTRS安装中包含的默认预约提醒通知。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:71
+#: ../content/communication-notifications/appointment-notifications.rst:73
 msgid "Basic Appointment Notification Settings"
 msgstr "基本的预约通知设置"
 
-#: ../content/communication-notifications/appointment-notifications.rst:76
+#: ../content/communication-notifications/appointment-notifications.rst:78
 msgid "Appointment Notification Settings - Basic"
 msgstr "预约通知设置 - 基本"
 
-#: ../content/communication-notifications/appointment-notifications.rst:79
+#: ../content/communication-notifications/appointment-notifications.rst:81
 #: ../content/communication-notifications/postmaster-filters.rst:75
-#: ../content/communication-notifications/ticket-notifications.rst:77
+#: ../content/communication-notifications/ticket-notifications.rst:79
 #: ../content/processes-automation/access-control-lists.rst:100
 #: ../content/processes-automation/dynamic-fields.rst:73
 #: ../content/processes-automation/web-services.rst:131
 #: ../content/ticket-settings/attachments.rst:62
 #: ../content/ticket-settings/auto-responses.rst:62
 #: ../content/ticket-settings/priorities.rst:92
-#: ../content/ticket-settings/queues.rst:76
+#: ../content/ticket-settings/queues.rst:78
 #: ../content/ticket-settings/salutations.rst:62
 #: ../content/ticket-settings/signatures.rst:62
 #: ../content/ticket-settings/states.rst:111
@@ -1706,527 +1710,527 @@ msgstr "预约通知设置 - 基本"
 msgid "Name \\*"
 msgstr "名称 \\*"
 
-#: ../content/communication-notifications/appointment-notifications.rst:82
+#: ../content/communication-notifications/appointment-notifications.rst:84
 #: ../content/communication-notifications/email-addresses.rst:97
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:121
-#: ../content/communication-notifications/ticket-notifications.rst:80
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:123
+#: ../content/communication-notifications/ticket-notifications.rst:82
 #: ../content/otobo-team-services/cloud-services.rst:61
 #: ../content/processes-automation/access-control-lists.rst:103
 #: ../content/ticket-settings/attachments.rst:70
 #: ../content/ticket-settings/auto-responses.rst:97
-#: ../content/ticket-settings/queues.rst:160
+#: ../content/ticket-settings/queues.rst:162
 #: ../content/ticket-settings/salutations.rst:72
 #: ../content/ticket-settings/service-level-agreements.rst:102
 #: ../content/ticket-settings/services.rst:73
 #: ../content/ticket-settings/signatures.rst:72
 #: ../content/ticket-settings/states.rst:133
 #: ../content/ticket-settings/templates.rst:103
-#: ../content/users-groups-roles/customer-users.rst:126
+#: ../content/users-groups-roles/customer-users.rst:128
 #: ../content/users-groups-roles/customers.rst:82
 #: ../content/users-groups-roles/groups.rst:67
 #: ../content/users-groups-roles/roles.rst:57
 msgid "Comment"
 msgstr "注释"
 
-#: ../content/communication-notifications/appointment-notifications.rst:82
+#: ../content/communication-notifications/appointment-notifications.rst:84
 #: ../content/communication-notifications/email-addresses.rst:98
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:120
-#: ../content/communication-notifications/ticket-notifications.rst:80
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:122
+#: ../content/communication-notifications/ticket-notifications.rst:82
 #: ../content/otobo-team-services/cloud-services.rst:61
 #: ../content/processes-automation/access-control-lists.rst:103
 #: ../content/ticket-settings/attachments.rst:71
 #: ../content/ticket-settings/auto-responses.rst:96
-#: ../content/ticket-settings/queues.rst:160
+#: ../content/ticket-settings/queues.rst:162
 #: ../content/ticket-settings/salutations.rst:71
 #: ../content/ticket-settings/service-level-agreements.rst:102
 #: ../content/ticket-settings/services.rst:73
 #: ../content/ticket-settings/signatures.rst:71
 #: ../content/ticket-settings/states.rst:132
 #: ../content/ticket-settings/templates.rst:102
-#: ../content/users-groups-roles/customer-users.rst:126
+#: ../content/users-groups-roles/customer-users.rst:128
 #: ../content/users-groups-roles/customers.rst:82
 #: ../content/users-groups-roles/groups.rst:66
 #: ../content/users-groups-roles/roles.rst:58
 msgid "Add additional information to this resource. It is recommended to always fill this field as a description of the resource with a full sentence for better clarity, because the comment will be also displayed in the overview table."
 msgstr "向此资源添加其它信息。 为了更清晰，建议始终将此字段填充为带有完整句子的资源描述，因为注释也将显示在概览表中。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:99
-#: ../content/communication-notifications/ticket-notifications.rst:97
+#: ../content/communication-notifications/appointment-notifications.rst:101
+#: ../content/communication-notifications/ticket-notifications.rst:99
 msgid "Show in agent preferences"
 msgstr "在服务人员偏好设置里显示"
 
-#: ../content/communication-notifications/appointment-notifications.rst:85
-#: ../content/communication-notifications/ticket-notifications.rst:83
+#: ../content/communication-notifications/appointment-notifications.rst:87
+#: ../content/communication-notifications/ticket-notifications.rst:85
 msgid "Define how the notification should be displayed in agent preferences. The following options are available:"
 msgstr "定义通知应如何在服务人员偏好设置中显示。 可以使用以下选项："
 
-#: ../content/communication-notifications/appointment-notifications.rst:88
+#: ../content/communication-notifications/appointment-notifications.rst:90
 #: ../content/communication-notifications/postmaster-filters.rst:81
-#: ../content/communication-notifications/ticket-notifications.rst:86
+#: ../content/communication-notifications/ticket-notifications.rst:88
 msgid "No"
 msgstr "否"
 
-#: ../content/communication-notifications/appointment-notifications.rst:88
-#: ../content/communication-notifications/ticket-notifications.rst:86
+#: ../content/communication-notifications/appointment-notifications.rst:90
+#: ../content/communication-notifications/ticket-notifications.rst:88
 msgid "The notification won't be displayed in agent preferences. The notification is sent to all appropriate agents by the defined method."
 msgstr "通知不会显示在服务人员偏好设置中。 通过定义的方法将通知发送给所有符合条件的服务人员。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:91
+#: ../content/communication-notifications/appointment-notifications.rst:93
 #: ../content/communication-notifications/postmaster-filters.rst:85
-#: ../content/communication-notifications/ticket-notifications.rst:89
+#: ../content/communication-notifications/ticket-notifications.rst:91
 msgid "Yes"
 msgstr "是"
 
-#: ../content/communication-notifications/appointment-notifications.rst:91
-#: ../content/communication-notifications/ticket-notifications.rst:89
+#: ../content/communication-notifications/appointment-notifications.rst:93
+#: ../content/communication-notifications/ticket-notifications.rst:91
 msgid "The notification will be displayed in agent preferences for selection. The agents may opt-in or opt-out."
 msgstr "通知将显示在服务人员偏好设置中以供选择。 服务人员可以选择加入或退出。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:94
-#: ../content/communication-notifications/ticket-notifications.rst:92
+#: ../content/communication-notifications/appointment-notifications.rst:96
+#: ../content/communication-notifications/ticket-notifications.rst:94
 msgid "Yes, but require at least one active notification method."
 msgstr "是的，但需要至少一个可用的通知方法。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:94
-#: ../content/communication-notifications/ticket-notifications.rst:92
+#: ../content/communication-notifications/appointment-notifications.rst:96
+#: ../content/communication-notifications/ticket-notifications.rst:94
 msgid "The notification will be displayed in agent preferences, but require at least one active notification method. This is annotated by an asterisk next to the name."
 msgstr "通知将显示在服务人员偏好设置中，但至少需要一个可用的通知方法。 这是由名称旁边的星号注释的。"
 
 #: ../content/communication-notifications/appointment-notifications.rst:0
-#: ../content/communication-notifications/appointment-notifications.rst:99
+#: ../content/communication-notifications/appointment-notifications.rst:101
 msgid "Personal Appointment Notification Settings"
 msgstr "个人预约通知设置"
 
-#: ../content/communication-notifications/appointment-notifications.rst:102
-#: ../content/communication-notifications/ticket-notifications.rst:100
+#: ../content/communication-notifications/appointment-notifications.rst:104
+#: ../content/communication-notifications/ticket-notifications.rst:102
 msgid "Agent preferences tooltip"
 msgstr "服务人员偏好设置提示"
 
-#: ../content/communication-notifications/appointment-notifications.rst:102
-#: ../content/communication-notifications/ticket-notifications.rst:100
+#: ../content/communication-notifications/appointment-notifications.rst:104
+#: ../content/communication-notifications/ticket-notifications.rst:102
 msgid "This message will be shown on the agent preferences screen as a tooltip for this notification."
 msgstr "这个信息将会在服务人员偏好设置屏幕作为这个通知的提示信息显示。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:109
+#: ../content/communication-notifications/appointment-notifications.rst:111
 msgid "Appointment Events"
 msgstr "预约事件"
 
-#: ../content/communication-notifications/appointment-notifications.rst:114
+#: ../content/communication-notifications/appointment-notifications.rst:116
 msgid "Appointment Notification Settings - Events"
 msgstr "预约通知设置 - 事件"
 
-#: ../content/communication-notifications/appointment-notifications.rst:138
+#: ../content/communication-notifications/appointment-notifications.rst:140
 #, fuzzy
 msgid "Event \\*"
 msgstr "正文 \\*"
 
-#: ../content/communication-notifications/appointment-notifications.rst:117
+#: ../content/communication-notifications/appointment-notifications.rst:119
 msgid "Here you can choose which events will trigger this notification. An additional appointment filter can be applied below to only send for appointments with certain criteria."
 msgstr "在这里你可以选择哪个事件将会触发这个通知，下面的预约过滤器可以选择符合特定条件的预约。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:119
+#: ../content/communication-notifications/appointment-notifications.rst:121
 msgid "Possible events are:"
 msgstr "可能的事件有："
 
-#: ../content/communication-notifications/appointment-notifications.rst:122
+#: ../content/communication-notifications/appointment-notifications.rst:124
 msgid "``AppointmentCreate``"
 msgstr "``AppointmentCreate``"
 
-#: ../content/communication-notifications/appointment-notifications.rst:122
+#: ../content/communication-notifications/appointment-notifications.rst:124
 msgid "Executed after an appointment has been created."
 msgstr "在创建预约后执行。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:125
+#: ../content/communication-notifications/appointment-notifications.rst:127
 msgid "``AppointmentUpdate``"
 msgstr "``AppointmentUpdate``"
 
-#: ../content/communication-notifications/appointment-notifications.rst:125
+#: ../content/communication-notifications/appointment-notifications.rst:127
 msgid "Executed after an appointment has been updated."
 msgstr "在更新预约后执行。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:128
+#: ../content/communication-notifications/appointment-notifications.rst:130
 msgid "``AppointmentDelete``"
 msgstr "``AppointmentDelete``"
 
-#: ../content/communication-notifications/appointment-notifications.rst:128
+#: ../content/communication-notifications/appointment-notifications.rst:130
 msgid "Executed after an appointment has been deleted."
 msgstr "在删除预约后执行。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:131
+#: ../content/communication-notifications/appointment-notifications.rst:133
 msgid "``AppointmentNotification``"
 msgstr "``AppointmentNotification``"
 
-#: ../content/communication-notifications/appointment-notifications.rst:131
+#: ../content/communication-notifications/appointment-notifications.rst:133
 #, fuzzy
 msgid "This is a special appointment event that will be executed by the OTOBO daemon in time. If an appointment contains a date/time value for notifications, as already described in this documentation, and such a notification date is reached, the OTOBO daemon will execute this kind of event for every related appointment separately."
 msgstr "这是一个特殊的预约事件，将由OTRS守护进程及时执行。 如果预约包含通知的日期/时间值（如本文档中所述）并且达到此类通知日期，则OTRS守护进程将分别为每个相关预约执行此类事件。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:134
+#: ../content/communication-notifications/appointment-notifications.rst:136
 msgid "``CalendarCreate``"
 msgstr "``CalendarCreate``"
 
-#: ../content/communication-notifications/appointment-notifications.rst:134
+#: ../content/communication-notifications/appointment-notifications.rst:136
 msgid "Executed after a calendar has been created."
 msgstr "在创建日历后执行。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:138
+#: ../content/communication-notifications/appointment-notifications.rst:140
 msgid "``CalendarUpdate``"
 msgstr "``CalendarUpdate``"
 
-#: ../content/communication-notifications/appointment-notifications.rst:137
+#: ../content/communication-notifications/appointment-notifications.rst:139
 msgid "Executed after a calendar has been updated."
 msgstr "在更新日历后执行。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:141
+#: ../content/communication-notifications/appointment-notifications.rst:143
 msgid "Appointment Filter"
 msgstr "预约过滤器"
 
-#: ../content/communication-notifications/appointment-notifications.rst:146
+#: ../content/communication-notifications/appointment-notifications.rst:148
 msgid "Appointment Notification Settings - Appointment Filter"
 msgstr "预约通知设置 - 预约过滤器"
 
-#: ../content/communication-notifications/appointment-notifications.rst:148
+#: ../content/communication-notifications/appointment-notifications.rst:150
 msgid "This widget can optionally be used to narrow the list of appointments by matching configured values:"
 msgstr "（可选）使用此小部件通过匹配设置的值来缩小预约列表："
 
-#: ../content/communication-notifications/appointment-notifications.rst:151
-#: ../content/glossary.rst:13 ../content/ticket-settings/queues.rst:154
+#: ../content/communication-notifications/appointment-notifications.rst:153
+#: ../content/glossary.rst:13 ../content/ticket-settings/queues.rst:156
 #: ../content/ticket-settings/service-level-agreements.rst:70
 msgid "Calendar"
 msgstr "日历"
 
-#: ../content/communication-notifications/appointment-notifications.rst:151
+#: ../content/communication-notifications/appointment-notifications.rst:153
 msgid "Select which calendar the related appointment needs to be part of."
 msgstr "选择相关预约需要参与的日历。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:154
+#: ../content/communication-notifications/appointment-notifications.rst:156
 #: ../content/processes-automation/process-management.rst:272
 msgid "Title"
 msgstr "标题"
 
-#: ../content/communication-notifications/appointment-notifications.rst:154
+#: ../content/communication-notifications/appointment-notifications.rst:156
 msgid "Filter for a part or complete title of the appointment."
 msgstr "过滤预约的部分或完整标题。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:157
+#: ../content/communication-notifications/appointment-notifications.rst:159
 msgid "Location"
 msgstr "位置"
 
-#: ../content/communication-notifications/appointment-notifications.rst:157
+#: ../content/communication-notifications/appointment-notifications.rst:159
 msgid "Filter for a part or complete location of the appointment."
 msgstr "过滤预约的部分或完整位置。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:161
+#: ../content/communication-notifications/appointment-notifications.rst:163
 #: ../content/glossary.rst:52
 msgid "Resource"
 msgstr "资源"
 
-#: ../content/communication-notifications/appointment-notifications.rst:160
+#: ../content/communication-notifications/appointment-notifications.rst:162
 msgid "Choose from a list of teams or resources assigned to the appointments."
 msgstr "从分配给预约的团队或资源列表中选择。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:164
+#: ../content/communication-notifications/appointment-notifications.rst:166
 msgid "Appointment Notification Recipients"
 msgstr "预约通知收件人"
 
-#: ../content/communication-notifications/appointment-notifications.rst:169
+#: ../content/communication-notifications/appointment-notifications.rst:171
 msgid "Appointment Notification Settings - Recipients"
 msgstr "预约通知设置 - 收件人"
 
-#: ../content/communication-notifications/appointment-notifications.rst:176
-#: ../content/communication-notifications/ticket-notifications.rst:230
+#: ../content/communication-notifications/appointment-notifications.rst:178
+#: ../content/communication-notifications/ticket-notifications.rst:232
 msgid "Send to"
 msgstr "发送给"
 
-#: ../content/communication-notifications/appointment-notifications.rst:172
-#: ../content/communication-notifications/ticket-notifications.rst:218
+#: ../content/communication-notifications/appointment-notifications.rst:174
+#: ../content/communication-notifications/ticket-notifications.rst:220
 msgid "Select which agents should receive the notifications. Possible values are:"
 msgstr "选择应接收通知的服务人员。 可能的值是："
 
-#: ../content/communication-notifications/appointment-notifications.rst:174
+#: ../content/communication-notifications/appointment-notifications.rst:176
 msgid "Agent (resources), who are selected within the appointment"
 msgstr "这个预约选择的服务人员（资源）"
 
-#: ../content/communication-notifications/appointment-notifications.rst:175
+#: ../content/communication-notifications/appointment-notifications.rst:177
 #, fuzzy
 msgid "All agents with (at least) read permission for the appointment (calendar)"
 msgstr "所有对这个预约（日历）至少有读权限的服务人员。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:176
+#: ../content/communication-notifications/appointment-notifications.rst:178
 #, fuzzy
 msgid "All agents with write permission for the appointment (calendar)"
 msgstr "所有对这个预约（日历）有写权限的服务人员。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:179
-#: ../content/communication-notifications/ticket-notifications.rst:233
+#: ../content/communication-notifications/appointment-notifications.rst:181
+#: ../content/communication-notifications/ticket-notifications.rst:235
 msgid "Send to these agents"
 msgstr "发送给这些服务人员"
 
-#: ../content/communication-notifications/appointment-notifications.rst:179
-#: ../content/communication-notifications/ticket-notifications.rst:233
+#: ../content/communication-notifications/appointment-notifications.rst:181
+#: ../content/communication-notifications/ticket-notifications.rst:235
 msgid "One or more agents can be selected who should receive the notifications."
 msgstr "可以选择一个或多个应接收通知的服务人员。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:182
-#: ../content/communication-notifications/ticket-notifications.rst:236
+#: ../content/communication-notifications/appointment-notifications.rst:184
+#: ../content/communication-notifications/ticket-notifications.rst:238
 msgid "Send to all group members (agents only)"
 msgstr "发送给组的所有成员（仅服务人员）"
 
-#: ../content/communication-notifications/appointment-notifications.rst:182
-#: ../content/communication-notifications/ticket-notifications.rst:236
+#: ../content/communication-notifications/appointment-notifications.rst:184
+#: ../content/communication-notifications/ticket-notifications.rst:238
 msgid "One or more groups can be selected whom agents should receive the notifications."
 msgstr "可以选择一个或多个组，其中的服务人员将会收到通知。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:185
-#: ../content/communication-notifications/ticket-notifications.rst:239
+#: ../content/communication-notifications/appointment-notifications.rst:187
+#: ../content/communication-notifications/ticket-notifications.rst:241
 msgid "Send to all role members"
 msgstr "发送给角色的所有成员"
 
-#: ../content/communication-notifications/appointment-notifications.rst:185
-#: ../content/communication-notifications/ticket-notifications.rst:239
+#: ../content/communication-notifications/appointment-notifications.rst:187
+#: ../content/communication-notifications/ticket-notifications.rst:241
 msgid "One or more roles can be selected whom agents should receive the notifications."
 msgstr "可以选择一个或多个角色，其中的服务人员将会收到通知。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:188
-#: ../content/communication-notifications/ticket-notifications.rst:242
+#: ../content/communication-notifications/appointment-notifications.rst:190
+#: ../content/communication-notifications/ticket-notifications.rst:244
 msgid "Send on out of office"
 msgstr "外出也发送"
 
-#: ../content/communication-notifications/appointment-notifications.rst:188
-#: ../content/communication-notifications/ticket-notifications.rst:242
+#: ../content/communication-notifications/appointment-notifications.rst:190
+#: ../content/communication-notifications/ticket-notifications.rst:244
 msgid "If this option is checked, the notification will be sent even if the agent is currently out of office."
 msgstr "如果选中此选项，则即使服务人员当前外出，也会发送通知。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:192
-#: ../content/communication-notifications/ticket-notifications.rst:246
+#: ../content/communication-notifications/appointment-notifications.rst:194
+#: ../content/communication-notifications/ticket-notifications.rst:248
 msgid "Once per day"
 msgstr "一天一次"
 
-#: ../content/communication-notifications/appointment-notifications.rst:191
+#: ../content/communication-notifications/appointment-notifications.rst:193
 msgid "Notify users just once per day about a single appointment using a selected transport. If this is the first notification about an appointment, then the notification will be sent. If a notification was already sent before and this option is checked, the OTOBO daemon will check the time the last notification was sent. If there was no notification sent in the last 24 hours, the notification will be sent again."
 msgstr ""
 
-#: ../content/communication-notifications/appointment-notifications.rst:195
+#: ../content/communication-notifications/appointment-notifications.rst:197
 msgid "Appointment Notification Methods"
 msgstr "预约通知方法"
 
-#: ../content/communication-notifications/appointment-notifications.rst:200
+#: ../content/communication-notifications/appointment-notifications.rst:202
 msgid "Appointment Notification Settings - Notification Methods"
 msgstr "预约通知设置 - 通知方法"
 
-#: ../content/communication-notifications/appointment-notifications.rst:203
-#: ../content/communication-notifications/ticket-notifications.rst:257
+#: ../content/communication-notifications/appointment-notifications.rst:205
+#: ../content/communication-notifications/ticket-notifications.rst:259
 msgid "Enable this notification method"
 msgstr "启用这个通知方法"
 
-#: ../content/communication-notifications/appointment-notifications.rst:203
-#: ../content/communication-notifications/ticket-notifications.rst:257
+#: ../content/communication-notifications/appointment-notifications.rst:205
+#: ../content/communication-notifications/ticket-notifications.rst:259
 msgid "Enable or disable this notification method. A notification method can be email, web view or SMS."
 msgstr "启用或禁用此通知方法。通知方法可以是电子邮件、Web视图或短信。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:206
+#: ../content/communication-notifications/appointment-notifications.rst:208
 #, fuzzy
 msgid "Active by default in agent preferences"
 msgstr "在服务人员偏好设置里显示"
 
-#: ../content/communication-notifications/appointment-notifications.rst:206
+#: ../content/communication-notifications/appointment-notifications.rst:208
 msgid "This is the default value for assigned recipient agents who didn't make a choice for this notification in their preferences yet. If the box is enabled, the notification will be sent to such agents."
 msgstr ""
 
-#: ../content/communication-notifications/appointment-notifications.rst:209
-#: ../content/communication-notifications/ticket-notifications.rst:260
+#: ../content/communication-notifications/appointment-notifications.rst:211
+#: ../content/communication-notifications/ticket-notifications.rst:262
 msgid "Additional recipient email addresses"
 msgstr "其他的收件人邮件地址"
 
-#: ../content/communication-notifications/appointment-notifications.rst:209
-#: ../content/communication-notifications/ticket-notifications.rst:260
+#: ../content/communication-notifications/appointment-notifications.rst:211
+#: ../content/communication-notifications/ticket-notifications.rst:262
 msgid "Additional recipients can be added here. Use comma or semicolon to separate the email addresses."
 msgstr ""
 
-#: ../content/communication-notifications/appointment-notifications.rst:212
-#: ../content/communication-notifications/ticket-notifications.rst:263
+#: ../content/communication-notifications/appointment-notifications.rst:214
+#: ../content/communication-notifications/ticket-notifications.rst:265
 msgid "Article visible for customer"
 msgstr "信件对客户的可见性"
 
-#: ../content/communication-notifications/appointment-notifications.rst:212
-#: ../content/communication-notifications/ticket-notifications.rst:263
+#: ../content/communication-notifications/appointment-notifications.rst:214
+#: ../content/communication-notifications/ticket-notifications.rst:265
 msgid "An article will be created if the notification is sent to the customer or an additional email address."
 msgstr "如果通知发送给客户或额外的邮件地址时创建一封信件。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:219
-#: ../content/communication-notifications/ticket-notifications.rst:270
+#: ../content/communication-notifications/appointment-notifications.rst:221
+#: ../content/communication-notifications/ticket-notifications.rst:272
 msgid "Email template"
 msgstr "邮件模板"
 
-#: ../content/communication-notifications/appointment-notifications.rst:215
-#: ../content/communication-notifications/ticket-notifications.rst:266
+#: ../content/communication-notifications/appointment-notifications.rst:217
+#: ../content/communication-notifications/ticket-notifications.rst:268
 msgid "Select which email template should be used for the notification."
 msgstr "选择用于通知的电子邮件模板。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:219
-#: ../content/communication-notifications/ticket-notifications.rst:270
+#: ../content/communication-notifications/appointment-notifications.rst:221
+#: ../content/communication-notifications/ticket-notifications.rst:272
 #, fuzzy
 msgid "Additional email templates can be added by placing a ``.tt`` file into the folder ``<OTOBO_Home>/Kernel/Output/HTML/Templates/Standard/NotificationEvent/Email/``. See the existing email templates for an example."
 msgstr "通过将一个 ``.tt`` 文件放在文件夹 ``<otrs_home>/kernel/output/html/templates/standard/notificationEvent/email/`` 中，可以添加其他电子邮件模板。请参见现有的电子邮件模板以获取示例。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:226
-#: ../content/communication-notifications/ticket-notifications.rst:277
+#: ../content/communication-notifications/appointment-notifications.rst:228
+#: ../content/communication-notifications/ticket-notifications.rst:279
 msgid "Enable email security"
 msgstr "启用电子邮件安全"
 
-#: ../content/communication-notifications/appointment-notifications.rst:222
-#: ../content/communication-notifications/ticket-notifications.rst:273
+#: ../content/communication-notifications/appointment-notifications.rst:224
+#: ../content/communication-notifications/ticket-notifications.rst:275
 msgid "Checking this option will encrypt the notification email."
 msgstr "选中此选项将加密通知的电子邮件。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:226
-#: ../content/communication-notifications/appointment-notifications.rst:251
-#: ../content/communication-notifications/ticket-notifications.rst:277
-#: ../content/communication-notifications/ticket-notifications.rst:302
+#: ../content/communication-notifications/appointment-notifications.rst:228
+#: ../content/communication-notifications/appointment-notifications.rst:253
+#: ../content/communication-notifications/ticket-notifications.rst:279
+#: ../content/communication-notifications/ticket-notifications.rst:304
 msgid "To use this feature, :doc:`pgp-keys` or :doc:`s-mime-certificates` need to be enabled."
 msgstr "要使用此功能，需要启用 :doc:`pgp-keys` 或 :doc:`s-mime-certificates`。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:251
-#: ../content/communication-notifications/ticket-notifications.rst:302
+#: ../content/communication-notifications/appointment-notifications.rst:253
+#: ../content/communication-notifications/ticket-notifications.rst:304
 msgid "Email security level"
 msgstr "电子邮件安全级别"
 
-#: ../content/communication-notifications/appointment-notifications.rst:229
-#: ../content/communication-notifications/ticket-notifications.rst:280
+#: ../content/communication-notifications/appointment-notifications.rst:231
+#: ../content/communication-notifications/ticket-notifications.rst:282
 msgid "If *Enable email security* is checked, then this setting is activated. The following options are available:"
 msgstr "如果选中 *启用电子邮件安全性*，则激活此设置。以下选项可用："
 
-#: ../content/communication-notifications/appointment-notifications.rst:232
-#: ../content/communication-notifications/ticket-notifications.rst:283
+#: ../content/communication-notifications/appointment-notifications.rst:234
+#: ../content/communication-notifications/ticket-notifications.rst:285
 msgid "PGP sign only"
 msgstr "仅PGP签名"
 
-#: ../content/communication-notifications/appointment-notifications.rst:232
-#: ../content/communication-notifications/ticket-notifications.rst:283
+#: ../content/communication-notifications/appointment-notifications.rst:234
+#: ../content/communication-notifications/ticket-notifications.rst:285
 msgid "Sign only the notification email with PGP key. If no PGP keys have been added to the system, this option is not visible."
 msgstr "只使用 PGP 密钥签署通知的电子邮件。如果没有向系统添加PGP密钥，则此选项不可见。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:235
-#: ../content/communication-notifications/ticket-notifications.rst:286
+#: ../content/communication-notifications/appointment-notifications.rst:237
+#: ../content/communication-notifications/ticket-notifications.rst:288
 msgid "PGP encrypt only"
 msgstr "仅PGP加密"
 
-#: ../content/communication-notifications/appointment-notifications.rst:235
-#: ../content/communication-notifications/ticket-notifications.rst:286
+#: ../content/communication-notifications/appointment-notifications.rst:237
+#: ../content/communication-notifications/ticket-notifications.rst:288
 msgid "Encrypt only the notification email with PGP key. If no PGP keys have been added to the system, this option is not visible."
 msgstr "仅使用PGP密钥加密通知的电子邮件。如果没有向系统添加PGP密钥，则此选项不可见。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:238
-#: ../content/communication-notifications/ticket-notifications.rst:289
+#: ../content/communication-notifications/appointment-notifications.rst:240
+#: ../content/communication-notifications/ticket-notifications.rst:291
 msgid "PGP sign and encrypt"
 msgstr "PGP签名和加密"
 
-#: ../content/communication-notifications/appointment-notifications.rst:238
-#: ../content/communication-notifications/ticket-notifications.rst:289
+#: ../content/communication-notifications/appointment-notifications.rst:240
+#: ../content/communication-notifications/ticket-notifications.rst:291
 msgid "Sign and encrypt the notification email with PGP key. If no PGP keys have been added to the system, this option is not visible."
 msgstr "用PGP密钥对通知的电子邮件进行签名和加密。如果没有向系统添加PGP密钥，则此选项不可见。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:241
-#: ../content/communication-notifications/ticket-notifications.rst:292
+#: ../content/communication-notifications/appointment-notifications.rst:243
+#: ../content/communication-notifications/ticket-notifications.rst:294
 msgid "SMIME sign only"
 msgstr "仅SMIME签名"
 
-#: ../content/communication-notifications/appointment-notifications.rst:241
-#: ../content/communication-notifications/ticket-notifications.rst:292
+#: ../content/communication-notifications/appointment-notifications.rst:243
+#: ../content/communication-notifications/ticket-notifications.rst:294
 msgid "Sign only the notification email with S/MIME certificate. If no S/MIME certificates have been added to the system, this option is not visible."
 msgstr "仅使用S/MIME证书签署通知的电子邮件。如果没有向系统添加S/MIME证书，则此选项不可见。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:244
-#: ../content/communication-notifications/ticket-notifications.rst:295
+#: ../content/communication-notifications/appointment-notifications.rst:246
+#: ../content/communication-notifications/ticket-notifications.rst:297
 msgid "SMIME encrypt only"
 msgstr "仅SMIME加密"
 
-#: ../content/communication-notifications/appointment-notifications.rst:244
-#: ../content/communication-notifications/ticket-notifications.rst:295
+#: ../content/communication-notifications/appointment-notifications.rst:246
+#: ../content/communication-notifications/ticket-notifications.rst:297
 msgid "Encrypt only the notification email with S/MIME certificate. If no S/MIME certificates have been added to the system, this option is not visible."
 msgstr "仅使用S/MIME证书加密通知的电子邮件。如果没有向系统添加S/MIME证书，则此选项不可见。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:247
-#: ../content/communication-notifications/ticket-notifications.rst:298
+#: ../content/communication-notifications/appointment-notifications.rst:249
+#: ../content/communication-notifications/ticket-notifications.rst:300
 msgid "SMIME sign and encrypt"
 msgstr "SMIME签名和加密"
 
-#: ../content/communication-notifications/appointment-notifications.rst:247
-#: ../content/communication-notifications/ticket-notifications.rst:298
+#: ../content/communication-notifications/appointment-notifications.rst:249
+#: ../content/communication-notifications/ticket-notifications.rst:300
 msgid "Sign and encrypt the notification email with S/MIME certificate. If no S/MIME certificates have been added to the system, this option is not visible."
 msgstr "使用S/MIME证书对通知的电子邮件进行签名和加密。如果没有向系统添加S/MIME证书，则此选项不可见。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:254
-#: ../content/communication-notifications/ticket-notifications.rst:305
+#: ../content/communication-notifications/appointment-notifications.rst:256
+#: ../content/communication-notifications/ticket-notifications.rst:307
 msgid "If signing key/certificate is missing"
 msgstr "如果缺少签名密钥/证书"
 
-#: ../content/communication-notifications/appointment-notifications.rst:254
-#: ../content/communication-notifications/ticket-notifications.rst:305
+#: ../content/communication-notifications/appointment-notifications.rst:256
+#: ../content/communication-notifications/ticket-notifications.rst:307
 msgid "Select the method, that should be used if signing key or certificate is missing."
 msgstr "选择在缺少签名密钥或证书时应使用的方法。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:258
-#: ../content/communication-notifications/ticket-notifications.rst:309
+#: ../content/communication-notifications/appointment-notifications.rst:260
+#: ../content/communication-notifications/ticket-notifications.rst:311
 msgid "If encryption key/certificate is missing:"
 msgstr "如果缺少加密密钥/证书："
 
-#: ../content/communication-notifications/appointment-notifications.rst:257
-#: ../content/communication-notifications/ticket-notifications.rst:308
+#: ../content/communication-notifications/appointment-notifications.rst:259
+#: ../content/communication-notifications/ticket-notifications.rst:310
 msgid "Select the method, that should be used if encryption key or certificate is missing."
 msgstr "选择在缺少加密密钥或证书时应使用的方法。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:261
+#: ../content/communication-notifications/appointment-notifications.rst:263
 msgid "Appointment Notification Text"
 msgstr "预约通知文本"
 
-#: ../content/communication-notifications/appointment-notifications.rst:266
+#: ../content/communication-notifications/appointment-notifications.rst:268
 msgid "Appointment Notification Settings - Notification Text"
 msgstr "预约通知设置 - 通知文本"
 
-#: ../content/communication-notifications/appointment-notifications.rst:268
-#: ../content/communication-notifications/ticket-notifications.rst:319
+#: ../content/communication-notifications/appointment-notifications.rst:270
+#: ../content/communication-notifications/ticket-notifications.rst:321
 #, fuzzy
 msgid "The main content of a notification can be added for each languages with localized subject and body text. It is also possible to define static text content mixed with OTOBO smart tags."
 msgstr "可以为具有本地化主题和正文文本的每种语言添加通知的正文内容。还可以定义混合了OTRS智能标签的静态文本内容。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:271
-#: ../content/communication-notifications/ticket-notifications.rst:322
+#: ../content/communication-notifications/appointment-notifications.rst:273
+#: ../content/communication-notifications/ticket-notifications.rst:324
 msgid "The localized subject for a specific language."
 msgstr "特定语言的本地化主题。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:274
-#: ../content/communication-notifications/ticket-notifications.rst:325
+#: ../content/communication-notifications/appointment-notifications.rst:276
+#: ../content/communication-notifications/ticket-notifications.rst:327
 msgid "Text \\*"
 msgstr "正文 \\*"
 
-#: ../content/communication-notifications/appointment-notifications.rst:274
-#: ../content/communication-notifications/ticket-notifications.rst:325
+#: ../content/communication-notifications/appointment-notifications.rst:276
+#: ../content/communication-notifications/ticket-notifications.rst:327
 msgid "The localized body text for a specific language."
 msgstr "特定语言的本地化正文文本。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:277
-#: ../content/communication-notifications/ticket-notifications.rst:328
+#: ../content/communication-notifications/appointment-notifications.rst:279
+#: ../content/communication-notifications/ticket-notifications.rst:330
 msgid "Add new notification language"
 msgstr "添加通知语言"
 
-#: ../content/communication-notifications/appointment-notifications.rst:277
-#: ../content/communication-notifications/ticket-notifications.rst:328
+#: ../content/communication-notifications/appointment-notifications.rst:279
+#: ../content/communication-notifications/ticket-notifications.rst:330
 msgid "Select which languages should be added to create localized notifications. The language of the customer or agent will be used as found in the customer and agent preferences. Secondarily, the system default language will be chosen. The fall back will always be English."
 msgstr "选择应添加哪些语言以创建本地化通知。客户或服务人员的语言将使用客户和服务人员偏好设置中的语言。其次，将选择系统默认语言。实在不行，英语长存。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:281
-#: ../content/communication-notifications/ticket-notifications.rst:332
+#: ../content/communication-notifications/appointment-notifications.rst:283
+#: ../content/communication-notifications/ticket-notifications.rst:334
 msgid "Deleting a language in ``DefaultUsedLanguages`` setting that already has a notification text here will make the notification text unusable. If a language is not present or enabled on the system, the corresponding notification text could be deleted if it is not needed anymore."
 msgstr ""
 
-#: ../content/communication-notifications/appointment-notifications.rst:285
-#: ../content/communication-notifications/appointment-notifications.rst:292
+#: ../content/communication-notifications/appointment-notifications.rst:287
+#: ../content/communication-notifications/appointment-notifications.rst:294
 msgid "Appointment Notification Variables"
 msgstr "预约通知变量"
 
-#: ../content/communication-notifications/appointment-notifications.rst:287
-#: ../content/communication-notifications/ticket-notifications.rst:338
+#: ../content/communication-notifications/appointment-notifications.rst:289
+#: ../content/communication-notifications/ticket-notifications.rst:340
 #: ../content/ticket-settings/auto-responses.rst:102
 #: ../content/ticket-settings/salutations.rst:77
 #: ../content/ticket-settings/signatures.rst:77
@@ -2235,13 +2239,13 @@ msgstr "预约通知变量"
 msgid "Using variables in the text makes it possible to personalize messages. Variables, known as OTOBO tags, are replaced by OTOBO when generating the message. Find a list of available tags stems for this resource at the bottom of both add and edit screens."
 msgstr "在文本中使用变量可以对消息进行个性化设置。变量，称为 OTRS 标签，在生成消息时被 OTRS 替换。在“添加”和“编辑”屏幕的底部查找此资源的可用标签源列表。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:294
+#: ../content/communication-notifications/appointment-notifications.rst:296
 #, fuzzy
 msgid "For example, the variable ``<OTOBO_APPOINTMENT_TITLE[20]>`` expands to the first 20 characters of the title allowing a template to include something like the following."
 msgstr "例如，变量 ``<OTRS_APPOINTMENT_TITLE[20]>`` 扩展为标题的前20个字符，允许模板包含如下内容。"
 
-#: ../content/communication-notifications/appointment-notifications.rst:300
-#: ../content/communication-notifications/ticket-notifications.rst:351
+#: ../content/communication-notifications/appointment-notifications.rst:302
+#: ../content/communication-notifications/ticket-notifications.rst:353
 #: ../content/ticket-settings/auto-responses.rst:115
 #: ../content/ticket-settings/salutations.rst:90
 #: ../content/ticket-settings/signatures.rst:92
@@ -2380,7 +2384,7 @@ msgstr "这些地址只是一些例子，你可能还有更多。 您可以使�
 
 #: ../content/communication-notifications/email-addresses.rst:12
 #, fuzzy
-msgid "OTOBO manages as many email addresses for your teams as needed. All your email addresses, whether for sending or receiving, are kept and configured nicely in one place. In the :ref:`queue settings`, the correct address is always chosen preventing that someone working in multiple roles sends an email out with the wrong account."
+msgid "OTOBO manages as many email addresses for your teams as needed. All your email addresses, whether for sending or receiving, are kept and configured nicely in one place. In the :ref:`queue-settings`, the correct address is always chosen preventing that someone working in multiple roles sends an email out with the wrong account."
 msgstr "OTR根据需要为您的团队管理尽可能多的电子邮件地址。您所有的电子邮件地址，无论是用于发送还是接收，都保存在一个地方，并且配置得很好。在 :ref:`queue settings` 中，始终选择正确的地址，以防止在多个角色中工作的人使用错误的帐户发送电子邮件。"
 
 #: ../content/communication-notifications/email-addresses.rst:14
@@ -2482,7 +2486,9 @@ msgid "The queue, to which the email address will be added as default email addr
 msgstr "将电子邮件地址添加为默认电子邮件地址的队列。"
 
 #: ../content/communication-notifications/email-addresses.rst:88
-msgid "This setting will apply if the email is distributed via the recipient address. This setting can be overridden by :doc:`postmaster-filters` or in the :ref:`Mail Account Settings` when *Dispatching by selected Queue* is chosen."
+#, fuzzy
+#| msgid "This setting will apply if the email is distributed via the recipient address. This setting can be overridden by :doc:`postmaster-filters` or in the :ref:`Mail Account Settings` when *Dispatching by selected Queue* is chosen."
+msgid "This setting will apply if the email is distributed via the recipient address. This setting can be overridden by :doc:`postmaster-filters` or in the :ref:`mail-account-settings` when *Dispatching by selected Queue* is chosen."
 msgstr "如果通过收件人地址分发电子邮件，则此设置将适用。选择 *按所选队列分派* 时，此设置可以被 :doc:`postmaster-filters` 或 :ref:`Mail Account Settings` 覆盖。"
 
 #: ../content/communication-notifications/email-addresses.rst:95
@@ -2946,7 +2952,9 @@ msgid "These headers must be manually injected into the mail by means not provid
 msgstr "这些邮件头必须通过OTRS未提供的方式手动注入邮件中。OTRS只接受来自可信来源的 ``X-OTRS`` 头。"
 
 #: ../content/communication-notifications/postmaster-filters.rst:187
-msgid "The :ref:`Mail Account Settings` defines the trust level."
+#, fuzzy
+#| msgid "The :ref:`Mail Account Settings` defines the trust level."
+msgid "The :ref:`mail-account-settings` defines the trust level."
 msgstr ":ref:`Mail Account Settings` 定义信任级别。"
 
 #: ../content/communication-notifications/postmaster-filters.rst:191
@@ -3068,243 +3076,243 @@ msgstr "删除邮件帐户屏幕"
 msgid "If several mail accounts are added to the system, a filter box is useful to find a particular mail account by just typing to filter."
 msgstr "如果将多个邮件帐户添加到系统中，则只需键入相关字符即可通过过滤器框查找特定邮件帐户。"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:69
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:71
 msgid "Mail Account Settings"
 msgstr "邮件帐户设置"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:81
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:83
 #: ../content/ticket-settings/auto-responses.rst:87
 #: ../content/ticket-settings/templates.rst:87
 msgid "Type \\*"
 msgstr "类型 \\*"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:74
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:76
 msgid "There are different kind of protocols that are used for fetching mail. The following protocols are supported:"
 msgstr "有不同类型的协议用于收取邮件。 支持以下协议："
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:76
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:78
 msgid "IMAP"
 msgstr "IMAP"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:77
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:79
 msgid "IMAPS"
 msgstr "IMAPS"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:78
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:80
 msgid "IMAPTLS"
 msgstr "IMAPTLS"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:79
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:81
 msgid "POP3"
 msgstr "POP3"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:80
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:82
 msgid "POP3S"
 msgstr "POP3S"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:81
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:83
 msgid "POP3TLS"
 msgstr "POP3TLS"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:84
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:86
 #: ../content/users-groups-roles/agents.rst:95
-#: ../content/users-groups-roles/customer-users.rst:93
+#: ../content/users-groups-roles/customer-users.rst:95
 msgid "Username \\*"
 msgstr "用户名 \\*"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:84
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:86
 msgid "The username of the mail account."
 msgstr "邮件帐户的用户名。"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:87
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:89
 msgid "Password \\*"
 msgstr "密码 \\*"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:87
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:89
 msgid "The password of the mail account."
 msgstr "邮件帐户的密码。"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:91
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:93
 msgid "Host \\*"
 msgstr "主机 \\*"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:90
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:92
 #, fuzzy
 msgid "The host name of the mail account. Specify how the current article subject should be dealt with. The following methods are available:"
 msgstr "邮件帐户的主机名。"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:94
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:96
 msgid "IMAP Folder"
 msgstr "IMAP文件夹"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:94
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:96
 msgid "The folder in the mail account to be fetched. Other folders remain untouched."
 msgstr "要收取的邮件帐户中的文件夹。 其他文件夹保持不变。"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:101
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:103
 #, fuzzy
 msgid "Trusted \\*"
 msgstr "是否信任"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:97
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:99
 #, fuzzy
 msgid "If *Yes* is selected, any ``X-OTOBO`` headers attached to an incoming message are evaluated and executed. Because the ``X-OTOBO`` header can execute some actions in the ticket system, you should set this option to *Yes* only for known senders."
 msgstr "如果选择了 *Yes/是*，则评估并执行附加到传入消息的任何 ``X-OTRS`` 头。 因为 ``X-OTRS`` 头可以在工单系统中执行某些操作，所以您应该仅对已知发件人将此选项设置为 *是*。"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:101
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:103
 #, fuzzy
 msgid "The ``X-OTOBO`` headers are explained in the filter conditions of :doc:`postmaster-filters`."
 msgstr "在 :doc:`postmaster-filters` 的过滤条件中解释了 ``X-OTRS`` 头。"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:114
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:116
 #, fuzzy
 msgid "Dispatching \\*"
 msgstr "分发"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:104
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:106
 msgid "The distribution of incoming messages can be controlled if they need to be sorted by queue or by the content of the *To:* field."
 msgstr "如果需要按队列或 *收件人* 字段的内容对传入消息进行排序，则可以控制传入消息的分发。"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:111
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:113
 msgid "Dispatching by email To: field"
 msgstr "通过电子邮件To:(收件人)字段分发"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:107
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:109
 msgid "The system checks if a queue is linked with the address in the *To:* field of the incoming mail. You can link an address to a queue in the :doc:`email-addresses` screen. If the address in the *To:* field is linked with a queue, the new message will be sorted into the linked queue. If no link is found between the address in the *To:* field and any queue, then the message flows into the *Raw* queue in the system, which is the postmaster default queue after a default installation."
 msgstr "系统检查队列是否与传入邮件的 *To:(收件人)* 字段中的地址链接。 您可以在 :doc:`email-addresses` 屏幕中将地址链接到队列。 如果 *To:(收件人)* 字段中的地址与队列链接，则新消息将被分类到链接队列中。 如果在 *To:(收件人)* 字段中的地址与任何队列之间未找到任何链接，则消息将流入系统中的 *Raw* 队列，该队列是默认安装后的邮箱管理员的默认队列。"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:111
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:113
 #, fuzzy
 msgid "The postmaster default queue can be changed in system configuration setting ``PostmasterDefaultQueue``."
 msgstr "可以在系统配置设置 :sysconfig:`PostmasterDefaultQueue <core.html#postmasterdefaultqueue>` 中更改邮箱管理员的默认队列。"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:114
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:116
 msgid "Dispatching by selected Queue"
 msgstr "按所选队列分发"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:114
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:116
 msgid "All incoming messages will be sorted into the specified queue. The address where the mail was sent to is disregarded in this case."
 msgstr "所有传入的消息都将被分类到指定的队列中。 在这种情况下，忽略发送邮件的地址。"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:124
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:126
 #, fuzzy
 msgid "POP3 and IMAP OAuth2 Authentification"
 msgstr "若要导入工单通知："
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:126
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:128
 msgid "Authentication via OAuth2 / OpenID Connect is possible by using an additional package in OTOBO."
 msgstr ""
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:128
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:130
 msgid "Please install the package **MailAccount-OAuth2** in the OTOBO package management."
 msgstr ""
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:132
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:134
 msgid "After installing the package sometimes a restart of the OTOBO webserver or container is needed."
 msgstr ""
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:136
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:138
 #, fuzzy
 msgid "Azure Configuration"
 msgstr "配置"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:138
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:140
 msgid "Go to https://portal.azure.com"
 msgstr ""
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:140
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:142
 msgid "**In the next step switch to ``Azure Active Directory`` and add a new ``Enterprise Application``:**"
 msgstr ""
 
 #: ../content/communication-notifications/postmaster-mail-accounts.rst:-1
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:183
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:193
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:185
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:195
 #, fuzzy
 msgid "OAuth2 Azure Configuration"
 msgstr "配置"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:148
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:150
 msgid "**Create your own application**"
 msgstr ""
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:153
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:155
 msgid "**Assign a name to the app**"
 msgstr ""
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:158
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:160
 msgid "**The mailbox user must be assigned to the application. You will need the Application ID lateron in OTOBO (Attention, the application ID of the \"Enterprise APP\" may differ from that of the \"Application Registration\". In this case, please use the Application/Client ID of the registration.).**"
 msgstr ""
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:163
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:165
 msgid "**You will also need the domain's tenant ID**"
 msgstr ""
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:168
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:170
 msgid "**In the next step you have to add a new app in App registration.**"
 msgstr ""
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:173
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:175
 msgid "**Create a Redirect URL of type Web and a secret client key.**"
 msgstr ""
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:175
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:177
 msgid "Redirect URL = https://<OTOBO address>/otobo/index.pl?Action=AdminMailAccount"
 msgstr ""
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:183
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:185
 msgid "Please add a new client secret and note the value (not the secret id) as we need it later. It will only appear during the creation and you will not be able to see it afterwards anymore. Apparently Microsoft only allows a time of validity for two years max."
 msgstr ""
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:188
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:190
 msgid "**Switch to ``API permissions`` and add ``IMAP.AccessAsUser.All`` and ``POP.AccessAsUser.All``**"
 msgstr ""
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:193
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:195
 msgid "Please click on \"Add permission\" and choose Microsoft Graph, then new delegated permissions in the bar on the right. If Microsoft Graph is no show up as like in the screenshot."
 msgstr ""
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:195
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:197
 msgid "**The Azure configuration is now complete. Please check whether port 143 and 993 are enabled.**"
 msgstr ""
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:199
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:201
 #, fuzzy
 msgid "OTOBO OAuth2 Configuration"
 msgstr "配置"
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:201
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:203
 msgid "Please switch to the ``OTOBO Admin Interface -> System Configuration`` now and enable the profile / option ``OAuth2::MailAccount::Profiles###Custom1``."
 msgstr ""
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:203
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:205
 msgid "In the next step, add the ApplicationID/ClientID and the Client secret (You need the value, not the secret id):"
 msgstr ""
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:208
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:210
 msgid "In the option ``OAuth2::MailAccount::Providers###MicrosoftAzure``, please adjust the provider. For ``AuthURL`` and ``TokenURL``, the path **\"common\"** must be replaced by the TenantID."
 msgstr ""
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:213
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:215
 msgid "Now the desired profile can be selected under Admin -> PostMaster Mail Account."
 msgstr ""
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:218
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:220
 msgid "When you save your settings, you will be redirected to the Active Directory login.  If everything works as it is supposed to, you are redirected to the mail account overview after logging in and there is the corresponding mailbox. Of course, it says IMAPOAuth2 and not IMAPS."
 msgstr ""
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:222
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:224
 msgid "it is important that you log in with the account that owns the mailbox. Otherwise errors can occur. Sometimes it is helpful to use a private tab for this."
 msgstr ""
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:224
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:226
 msgid "You can check on the console if fetching mails from the newly created account is successful:"
 msgstr ""
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:230
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:232
 msgid "Or for a Docker installation:"
 msgstr ""
 
-#: ../content/communication-notifications/postmaster-mail-accounts.rst:238
+#: ../content/communication-notifications/postmaster-mail-accounts.rst:240
 msgid "Add ``--debug`` for more verbosity"
 msgstr ""
 
@@ -3433,7 +3441,9 @@ msgid "To add a ticket notification:"
 msgstr "若要添加一个工单通知："
 
 #: ../content/communication-notifications/ticket-notifications.rst:22
-msgid "Fill in the required fields as explained in :ref:`Ticket Notification Settings`."
+#, fuzzy
+#| msgid "Fill in the required fields as explained in :ref:`Ticket Notification Settings`."
+msgid "Fill in the required fields as explained in :ref:`ticket-notification-settings`."
 msgstr "按照 :ref:`Ticket Notification Settings` 的说明填写必填字段。"
 
 #: ../content/communication-notifications/ticket-notifications.rst:25
@@ -3445,7 +3455,9 @@ msgid "Click on a ticket notification in the list of ticket notifications."
 msgstr "点击工单通知列表中的一个工单通知。"
 
 #: ../content/communication-notifications/ticket-notifications.rst:28
-msgid "Modify the fields as explained in :ref:`Ticket Notification Settings`."
+#, fuzzy
+#| msgid "Modify the fields as explained in :ref:`Ticket Notification Settings`."
+msgid "Modify the fields as explained in :ref:`ticket-notification-settings`."
 msgstr "按照 :ref:`Ticket Notification Settings` 的说明修改字段。"
 
 #: ../content/communication-notifications/ticket-notifications.rst:31
@@ -3472,327 +3484,327 @@ msgstr "某些设置将作为数字ID导出，并在导入到不显示这些设�
 msgid "To import ticket notifications:"
 msgstr "若要导入工单通知："
 
-#: ../content/communication-notifications/ticket-notifications.rst:59
+#: ../content/communication-notifications/ticket-notifications.rst:61
 msgid "Ticket Notification Settings"
 msgstr "工单通知设置"
 
-#: ../content/communication-notifications/ticket-notifications.rst:65
+#: ../content/communication-notifications/ticket-notifications.rst:67
 #, fuzzy
 msgid "For an example, see a default ticket notification which is included in a fresh OTOBO installation."
 msgstr "有关示例，请参阅新的OTRS安装中包含的默认工单通知。"
 
-#: ../content/communication-notifications/ticket-notifications.rst:69
+#: ../content/communication-notifications/ticket-notifications.rst:71
 msgid "Basic Ticket Notification Settings"
 msgstr "基本的工单通知设置"
 
-#: ../content/communication-notifications/ticket-notifications.rst:74
+#: ../content/communication-notifications/ticket-notifications.rst:76
 msgid "Ticket Notification Settings - Basic"
 msgstr "工单通知设置 - 基本"
 
 #: ../content/communication-notifications/ticket-notifications.rst:0
-#: ../content/communication-notifications/ticket-notifications.rst:97
+#: ../content/communication-notifications/ticket-notifications.rst:99
 msgid "Personal Ticket Notification Settings"
 msgstr "个人工单通知设置"
 
-#: ../content/communication-notifications/ticket-notifications.rst:107
+#: ../content/communication-notifications/ticket-notifications.rst:109
 msgid "Events"
 msgstr "Events（事件）"
 
-#: ../content/communication-notifications/ticket-notifications.rst:112
+#: ../content/communication-notifications/ticket-notifications.rst:114
 msgid "Ticket Notification Settings - Events"
 msgstr "工单通知设置 - 事件"
 
-#: ../content/communication-notifications/ticket-notifications.rst:116
+#: ../content/communication-notifications/ticket-notifications.rst:118
 msgid "Event"
 msgstr "事件"
 
-#: ../content/communication-notifications/ticket-notifications.rst:115
+#: ../content/communication-notifications/ticket-notifications.rst:117
 msgid "Here you can choose which events will trigger this notification. An additional ticket filter can be applied below to only send for tickets with certain criteria."
 msgstr "在这里你可以选择哪个事件将会触发这个通知，下面的工单过滤器可以选择符合特定条件的工单。"
 
-#: ../content/communication-notifications/ticket-notifications.rst:119
+#: ../content/communication-notifications/ticket-notifications.rst:121
 msgid "Ticket Filter [1]_"
 msgstr "工单过滤器 [1]_"
 
-#: ../content/communication-notifications/ticket-notifications.rst:124
+#: ../content/communication-notifications/ticket-notifications.rst:126
 msgid "Ticket Notification Settings - Ticket Filter"
 msgstr "工单通知设置 - 工单过滤器"
 
-#: ../content/communication-notifications/ticket-notifications.rst:126
+#: ../content/communication-notifications/ticket-notifications.rst:128
 msgid "This widget can optionally be used to narrow the list of tickets by matching configured values:"
 msgstr "（可选）使用此小部件通过匹配配置的值来缩小工单列表："
 
-#: ../content/communication-notifications/ticket-notifications.rst:130
+#: ../content/communication-notifications/ticket-notifications.rst:132
 msgid "The values in this list can grow as your system grows. The more :doc:`../processes-automation/dynamic-fields` are and features you have in your system, the longer the list will be."
 msgstr "此列表中的值可随着系统的增长而增长。您的系统中的 :doc:`../processes-automation/dynamic-fields` 和功能越多，列表就越长。"
 
-#: ../content/communication-notifications/ticket-notifications.rst:133
+#: ../content/communication-notifications/ticket-notifications.rst:135
 msgid "State"
 msgstr "状态"
 
-#: ../content/communication-notifications/ticket-notifications.rst:133
+#: ../content/communication-notifications/ticket-notifications.rst:135
 msgid "Filter for a state of the ticket."
 msgstr "过滤工单的状态。"
 
-#: ../content/communication-notifications/ticket-notifications.rst:136
+#: ../content/communication-notifications/ticket-notifications.rst:138
 msgid "Priority"
 msgstr "优先级"
 
-#: ../content/communication-notifications/ticket-notifications.rst:136
+#: ../content/communication-notifications/ticket-notifications.rst:138
 msgid "Filter for a priority of the ticket."
 msgstr "过滤工单的优先级。"
 
-#: ../content/communication-notifications/ticket-notifications.rst:139
+#: ../content/communication-notifications/ticket-notifications.rst:141
 msgid "Queue"
 msgstr "队列"
 
-#: ../content/communication-notifications/ticket-notifications.rst:139
+#: ../content/communication-notifications/ticket-notifications.rst:141
 msgid "Filter for a queue in which the ticket is located."
 msgstr "过滤工单所在的队列。"
 
-#: ../content/communication-notifications/ticket-notifications.rst:142
+#: ../content/communication-notifications/ticket-notifications.rst:144
 msgid "Lock"
 msgstr "锁定"
 
-#: ../content/communication-notifications/ticket-notifications.rst:142
+#: ../content/communication-notifications/ticket-notifications.rst:144
 msgid "Filter for a lock state of the ticket."
 msgstr "过滤工单的锁定状态。"
 
-#: ../content/communication-notifications/ticket-notifications.rst:145
+#: ../content/communication-notifications/ticket-notifications.rst:147
 msgid "Customer ID"
 msgstr "客户ID"
 
-#: ../content/communication-notifications/ticket-notifications.rst:145
+#: ../content/communication-notifications/ticket-notifications.rst:147
 msgid "Filter for a customer ID of the ticket."
 msgstr "过滤工单的客户ID。"
 
-#: ../content/communication-notifications/ticket-notifications.rst:148
+#: ../content/communication-notifications/ticket-notifications.rst:150
 msgid "Customer User ID"
 msgstr "客户用户ID"
 
-#: ../content/communication-notifications/ticket-notifications.rst:148
+#: ../content/communication-notifications/ticket-notifications.rst:150
 msgid "Filter for a customer user ID of the ticket."
 msgstr "过滤工单的客户用户ID。"
 
-#: ../content/communication-notifications/ticket-notifications.rst:152
+#: ../content/communication-notifications/ticket-notifications.rst:154
 #: ../content/processes-automation/dynamic-fields.rst:2
 msgid "Dynamic Fields"
 msgstr "动态字段"
 
-#: ../content/communication-notifications/ticket-notifications.rst:151
+#: ../content/communication-notifications/ticket-notifications.rst:153
 msgid "Filter for some dynamic fields added to the system. For the complete list of dynamic fields see the :doc:`../processes-automation/dynamic-fields` chapter."
 msgstr "过滤添加到系统的一些动态字段。 有关动态字段的完整列表，请参阅 :doc:`../processes-automation/dynamic-fields` 一章。"
 
-#: ../content/communication-notifications/ticket-notifications.rst:155
+#: ../content/communication-notifications/ticket-notifications.rst:157
 msgid "Article Filter [1]_"
 msgstr "信件过滤器 [1]_"
 
-#: ../content/communication-notifications/ticket-notifications.rst:160
+#: ../content/communication-notifications/ticket-notifications.rst:162
 msgid "Ticket Notification Settings - Article Filter"
 msgstr "工单通知设置 - 信件过滤器"
 
-#: ../content/communication-notifications/ticket-notifications.rst:164
+#: ../content/communication-notifications/ticket-notifications.rst:166
 msgid "This widget works only if ``ArticleCreate`` or ``ArticleSend`` is selected in the *Events* widget."
 msgstr "只有在 *事件* 小部件中选择了 ``ArticleCreate（信件创建）`` 或 ``ArticleSend（信件发送）`` 时，此小部件才有效。"
 
-#: ../content/communication-notifications/ticket-notifications.rst:167
+#: ../content/communication-notifications/ticket-notifications.rst:169
 msgid "Article sender type"
 msgstr "信件发送人类型"
 
-#: ../content/communication-notifications/ticket-notifications.rst:167
+#: ../content/communication-notifications/ticket-notifications.rst:169
 msgid "Filter for the sender type of the ticket. Possible values are *agent*, *system* or *customer*."
 msgstr "过滤工单的发件人类型。 可能的值为 *agent（服务人员）*、*system（系统）* 或 *customer（客户）*。"
 
-#: ../content/communication-notifications/ticket-notifications.rst:170
+#: ../content/communication-notifications/ticket-notifications.rst:172
 msgid "Customer visibility"
 msgstr "客户可见度"
 
-#: ../content/communication-notifications/ticket-notifications.rst:170
+#: ../content/communication-notifications/ticket-notifications.rst:172
 msgid "Filter for the customer visibility. Possible values are *Invisible to customer* or *Visible to customer*."
 msgstr "过滤客户可见度，可能的值为 *Invisible to customer（客户不可见）* 或 *Visible to customer（客户可见）*。"
 
-#: ../content/communication-notifications/ticket-notifications.rst:173
+#: ../content/communication-notifications/ticket-notifications.rst:175
 msgid "Communication channel"
 msgstr "通信渠道"
 
-#: ../content/communication-notifications/ticket-notifications.rst:173
+#: ../content/communication-notifications/ticket-notifications.rst:175
 #, fuzzy
 msgid "Filter for the communication channel. Possible values are *Chat*, *Email*, *OTOBO*, *Phone* or *SMS*."
 msgstr "过滤通信渠道，可能的值为 *Chat（聊天）*、 *Email（电子邮件）*、 *OTRS*、 *Phone（电话）* 或 *SMS（短信）*。"
 
-#: ../content/communication-notifications/ticket-notifications.rst:176
+#: ../content/communication-notifications/ticket-notifications.rst:178
 msgid "Include attachments to notification"
 msgstr "通知包含附件"
 
-#: ../content/communication-notifications/ticket-notifications.rst:176
+#: ../content/communication-notifications/ticket-notifications.rst:178
 msgid "If *Yes* is selected, attachments will be included to notification. Selecting *No* will not use this feature."
 msgstr "如果选择 *是*，则通知中将包含附件；选择 *否* 将不使用此功能。"
 
-#: ../content/communication-notifications/ticket-notifications.rst:179
+#: ../content/communication-notifications/ticket-notifications.rst:181
 msgid "Attachment Name"
 msgstr "附件名"
 
-#: ../content/communication-notifications/ticket-notifications.rst:179
+#: ../content/communication-notifications/ticket-notifications.rst:181
 msgid "Filter for attachment name."
 msgstr "过滤附件名。"
 
-#: ../content/communication-notifications/ticket-notifications.rst:182
+#: ../content/communication-notifications/ticket-notifications.rst:184
 msgid "Bcc"
 msgstr "密件抄送"
 
-#: ../content/communication-notifications/ticket-notifications.rst:182
+#: ../content/communication-notifications/ticket-notifications.rst:184
 msgid "Filter for blind carbon copy field."
 msgstr "过滤密件抄送字段。"
 
-#: ../content/communication-notifications/ticket-notifications.rst:185
+#: ../content/communication-notifications/ticket-notifications.rst:187
 msgid "Body"
 msgstr "正文"
 
-#: ../content/communication-notifications/ticket-notifications.rst:185
+#: ../content/communication-notifications/ticket-notifications.rst:187
 msgid "Filter for body text."
 msgstr "过滤正文文本。"
 
-#: ../content/communication-notifications/ticket-notifications.rst:188
+#: ../content/communication-notifications/ticket-notifications.rst:190
 msgid "Cc"
 msgstr "抄送"
 
-#: ../content/communication-notifications/ticket-notifications.rst:188
+#: ../content/communication-notifications/ticket-notifications.rst:190
 msgid "Filter for carbon copy field."
 msgstr "过滤抄送字段。"
 
-#: ../content/communication-notifications/ticket-notifications.rst:191
+#: ../content/communication-notifications/ticket-notifications.rst:193
 msgid "From"
 msgstr "发件人"
 
-#: ../content/communication-notifications/ticket-notifications.rst:191
+#: ../content/communication-notifications/ticket-notifications.rst:193
 msgid "Filter for the sender field."
 msgstr "过滤发件人字段。"
 
-#: ../content/communication-notifications/ticket-notifications.rst:194
+#: ../content/communication-notifications/ticket-notifications.rst:196
 msgid "Subject"
 msgstr "主题"
 
-#: ../content/communication-notifications/ticket-notifications.rst:194
+#: ../content/communication-notifications/ticket-notifications.rst:196
 msgid "Filter for the subject field."
 msgstr "过滤主题字段。"
 
-#: ../content/communication-notifications/ticket-notifications.rst:197
+#: ../content/communication-notifications/ticket-notifications.rst:199
 msgid "To"
 msgstr "收件人"
 
-#: ../content/communication-notifications/ticket-notifications.rst:197
+#: ../content/communication-notifications/ticket-notifications.rst:199
 msgid "Filter for the main recipients field."
 msgstr "过滤主要的收件人字段。"
 
-#: ../content/communication-notifications/ticket-notifications.rst:200
+#: ../content/communication-notifications/ticket-notifications.rst:202
 msgid "SMS phone number"
 msgstr "短信电话号码"
 
-#: ../content/communication-notifications/ticket-notifications.rst:200
+#: ../content/communication-notifications/ticket-notifications.rst:202
 msgid "Filter for an SMS phone number."
 msgstr "过滤短信的电话号码。"
 
-#: ../content/communication-notifications/ticket-notifications.rst:203
+#: ../content/communication-notifications/ticket-notifications.rst:205
 msgid "SMS text"
 msgstr "短信文本"
 
-#: ../content/communication-notifications/ticket-notifications.rst:203
+#: ../content/communication-notifications/ticket-notifications.rst:205
 msgid "Filter for the SMS text."
 msgstr "过滤短信的文本。"
 
-#: ../content/communication-notifications/ticket-notifications.rst:207
+#: ../content/communication-notifications/ticket-notifications.rst:209
 msgid "SMS transaction number"
 msgstr "短信事务编号"
 
-#: ../content/communication-notifications/ticket-notifications.rst:206
+#: ../content/communication-notifications/ticket-notifications.rst:208
 msgid "Filter for an SMS transaction number."
 msgstr "过滤短信的事务编号。"
 
-#: ../content/communication-notifications/ticket-notifications.rst:210
+#: ../content/communication-notifications/ticket-notifications.rst:212
 msgid "Ticket Notification Recipients"
 msgstr "工单通知收件人"
 
-#: ../content/communication-notifications/ticket-notifications.rst:215
+#: ../content/communication-notifications/ticket-notifications.rst:217
 msgid "Ticket Notification Settings - Recipients"
 msgstr "工单通知设置 - 收件人"
 
-#: ../content/communication-notifications/ticket-notifications.rst:220
+#: ../content/communication-notifications/ticket-notifications.rst:222
 msgid "Agent who created the ticket"
 msgstr "创建该工单的服务人员"
 
-#: ../content/communication-notifications/ticket-notifications.rst:221
+#: ../content/communication-notifications/ticket-notifications.rst:223
 msgid "Agent who is responsible for the ticket"
 msgstr "对这个工单负责的服务人员"
 
-#: ../content/communication-notifications/ticket-notifications.rst:222
+#: ../content/communication-notifications/ticket-notifications.rst:224
 msgid "Agent who owns the ticket"
 msgstr "拥有这个工单的服务人员"
 
-#: ../content/communication-notifications/ticket-notifications.rst:223
+#: ../content/communication-notifications/ticket-notifications.rst:225
 msgid "All agents subscribed to both the ticket's queue and service"
 msgstr "所有关注了工单所在队列和工单所属服务的服务人员"
 
-#: ../content/communication-notifications/ticket-notifications.rst:224
+#: ../content/communication-notifications/ticket-notifications.rst:226
 msgid "All agents subscribed to the ticket's queue"
 msgstr "所有关注了工单所在队列的服务人员"
 
-#: ../content/communication-notifications/ticket-notifications.rst:225
+#: ../content/communication-notifications/ticket-notifications.rst:227
 msgid "All agents subscribed to the ticket's service"
 msgstr "所有关注了工单服务的服务人员"
 
-#: ../content/communication-notifications/ticket-notifications.rst:226
+#: ../content/communication-notifications/ticket-notifications.rst:228
 msgid "All agents watching the ticket"
 msgstr "所有关注这个工单的服务人员"
 
-#: ../content/communication-notifications/ticket-notifications.rst:227
+#: ../content/communication-notifications/ticket-notifications.rst:229
 msgid "All agents with write permission for the ticket"
 msgstr "所有对这个工单有写权限的服务人员"
 
-#: ../content/communication-notifications/ticket-notifications.rst:228
+#: ../content/communication-notifications/ticket-notifications.rst:230
 msgid "All recipients of the first article"
 msgstr "第一封信件的所有收件人"
 
-#: ../content/communication-notifications/ticket-notifications.rst:229
+#: ../content/communication-notifications/ticket-notifications.rst:231
 msgid "All recipients of the last article"
 msgstr "最近一封信件的所有收件人"
 
-#: ../content/communication-notifications/ticket-notifications.rst:230
+#: ../content/communication-notifications/ticket-notifications.rst:232
 msgid "Customer user of the ticket"
 msgstr "工单的客户用户"
 
-#: ../content/communication-notifications/ticket-notifications.rst:245
+#: ../content/communication-notifications/ticket-notifications.rst:247
 msgid "Notify users just once per day about a single ticket using a selected transport. If this is the first notification about a ticket, then the notification will be sent. If a notification was already sent before and this option is checked, the OTOBO daemon will check the time the last notification was sent. If there was no notification sent in the last 24 hours, the notification will be sent again."
 msgstr ""
 
-#: ../content/communication-notifications/ticket-notifications.rst:249
+#: ../content/communication-notifications/ticket-notifications.rst:251
 msgid "Ticket Notification Methods"
 msgstr "工单通知方法"
 
-#: ../content/communication-notifications/ticket-notifications.rst:254
+#: ../content/communication-notifications/ticket-notifications.rst:256
 msgid "Ticket Notification Settings - Notification Methods"
 msgstr "工单通知设置 - 通知方法"
 
-#: ../content/communication-notifications/ticket-notifications.rst:312
+#: ../content/communication-notifications/ticket-notifications.rst:314
 msgid "Notification Text"
 msgstr "通知正文"
 
-#: ../content/communication-notifications/ticket-notifications.rst:317
+#: ../content/communication-notifications/ticket-notifications.rst:319
 msgid "Ticket Notification Settings - Notification Text"
 msgstr "工单通知设置 - 通知正文"
 
-#: ../content/communication-notifications/ticket-notifications.rst:336
-#: ../content/communication-notifications/ticket-notifications.rst:343
+#: ../content/communication-notifications/ticket-notifications.rst:338
+#: ../content/communication-notifications/ticket-notifications.rst:345
 msgid "Ticket Notification Variables"
 msgstr "工单通知变量"
 
-#: ../content/communication-notifications/ticket-notifications.rst:345
+#: ../content/communication-notifications/ticket-notifications.rst:347
 #: ../content/ticket-settings/auto-responses.rst:109
 #: ../content/ticket-settings/templates.rst:115
 #, fuzzy
 msgid "For example, the variable ``<OTOBO_TICKET_TicketNumber>`` expands to the ticket number allowing a template to include something like the following."
 msgstr "例如，变量 ``<OTRS_TICKET_TicketNumber>`` 扩展为工单编号，允许模板包含如下内容。"
 
-#: ../content/communication-notifications/ticket-notifications.rst:357
+#: ../content/communication-notifications/ticket-notifications.rst:359
 msgid "Use of regular expressions as a filter do not work here."
 msgstr "这里不能使用正则表达式作为过滤器。"
 
@@ -8779,190 +8791,190 @@ msgstr "队列验证对话框"
 msgid "If you change the name of a queue which is used in the system configuration, a validation check will warn you and give you the following options:"
 msgstr "如果更改系统配置中使用的队列的名称，则验证检查将警告您并提供以下选项："
 
-#: ../content/ticket-settings/queues.rst:71
+#: ../content/ticket-settings/queues.rst:73
 msgid "Queue Settings"
 msgstr "队列设置"
 
-#: ../content/ticket-settings/queues.rst:79
+#: ../content/ticket-settings/queues.rst:81
 msgid "Sub-queue of"
 msgstr "父队列"
 
-#: ../content/ticket-settings/queues.rst:79
+#: ../content/ticket-settings/queues.rst:81
 msgid "It is possible to add the new queue under an existing one as sub-queue. This will be displayed as *Parent Queue::Child Queue*."
 msgstr "可以将现有队列下的新队列添加为子队列。这将显示为 *父队列::子队列*。"
 
-#: ../content/ticket-settings/queues.rst:82
+#: ../content/ticket-settings/queues.rst:84
 msgid "Group \\*"
 msgstr "组 \\*"
 
-#: ../content/ticket-settings/queues.rst:82
+#: ../content/ticket-settings/queues.rst:84
 msgid "It is possible to limit access to the selected group. The group creates a permission link between the queue and an agent or a customer user."
 msgstr "可以限制对所选组的访问。该组在队列和服务人员或客户用户之间创建权限链接。"
 
-#: ../content/ticket-settings/queues.rst:85
+#: ../content/ticket-settings/queues.rst:87
 msgid "Unlock timeout minutes"
 msgstr "解锁超时分钟数"
 
-#: ../content/ticket-settings/queues.rst:85
+#: ../content/ticket-settings/queues.rst:87
 msgid "Any ticket on open, which is locked, in this queue will automatically unlock after the set amount of minutes. The value *0* (default) means tickets in this queue remain locked."
 msgstr "此队列中处于打开状态且已锁定的任何工单将在设置的分钟数后自动解锁。值 *0* （默认）表示此队列中的工单保持锁定。"
 
-#: ../content/ticket-settings/queues.rst:92
+#: ../content/ticket-settings/queues.rst:94
 #: ../content/ticket-settings/service-level-agreements.rst:77
 msgid "Escalation - first response time (minutes)"
 msgstr "升级 - 首次响应时间（分钟数）"
 
-#: ../content/ticket-settings/queues.rst:88
+#: ../content/ticket-settings/queues.rst:90
 #: ../content/ticket-settings/service-level-agreements.rst:73
 msgid "The maximum amount of working time allowed before the agent contacts with the customer."
 msgstr "服务人员与客户联系之前允许的最大工作时间。"
 
-#: ../content/ticket-settings/queues.rst:92
+#: ../content/ticket-settings/queues.rst:94
 #: ../content/ticket-settings/service-level-agreements.rst:77
 msgid "First response time will not trigger for an email ticket or telephone ticket created by an agent."
 msgstr "对于由服务人员创建的电子邮件工单或电话工单，首次响应时间不会触发。"
 
-#: ../content/ticket-settings/queues.rst:95
-#: ../content/ticket-settings/queues.rst:101
-#: ../content/ticket-settings/queues.rst:112
+#: ../content/ticket-settings/queues.rst:97
+#: ../content/ticket-settings/queues.rst:103
+#: ../content/ticket-settings/queues.rst:114
 #: ../content/ticket-settings/service-level-agreements.rst:80
 #: ../content/ticket-settings/service-level-agreements.rst:86
 #: ../content/ticket-settings/service-level-agreements.rst:96
 msgid "Notify by"
 msgstr ""
 
-#: ../content/ticket-settings/queues.rst:95
-#: ../content/ticket-settings/queues.rst:101
-#: ../content/ticket-settings/queues.rst:111
+#: ../content/ticket-settings/queues.rst:97
+#: ../content/ticket-settings/queues.rst:103
+#: ../content/ticket-settings/queues.rst:113
 #: ../content/ticket-settings/service-level-agreements.rst:80
 #: ../content/ticket-settings/service-level-agreements.rst:86
 #: ../content/ticket-settings/service-level-agreements.rst:96
 msgid "Notify before time limit is reached (in percent)."
 msgstr ""
 
-#: ../content/ticket-settings/queues.rst:98
+#: ../content/ticket-settings/queues.rst:100
 #: ../content/ticket-settings/service-level-agreements.rst:83
 msgid "Escalation - update time (minutes)"
 msgstr "升级 - 更新时间（分钟数）"
 
-#: ../content/ticket-settings/queues.rst:98
+#: ../content/ticket-settings/queues.rst:100
 #: ../content/ticket-settings/service-level-agreements.rst:83
 msgid "The maximum amount of working time allowed between the agent contacts with the customer."
 msgstr "服务人员客户联系之间允许的最长工作时间。"
 
-#: ../content/ticket-settings/queues.rst:108
+#: ../content/ticket-settings/queues.rst:110
 #: ../content/ticket-settings/service-level-agreements.rst:93
 msgid "Escalation - solution time (minutes)"
 msgstr "升级 - 解决时间（分钟数）"
 
-#: ../content/ticket-settings/queues.rst:104
+#: ../content/ticket-settings/queues.rst:106
 #: ../content/ticket-settings/service-level-agreements.rst:89
 msgid "The maximum amount of working time allowed until the ticket is marked as solved."
 msgstr "在工单标记为已解决之前允许的最大工作时间。"
 
-#: ../content/ticket-settings/queues.rst:108
+#: ../content/ticket-settings/queues.rst:110
 #: ../content/ticket-settings/service-level-agreements.rst:93
 msgid "Solution time will not reset if the ticket is reopened."
 msgstr "如果重新打开工单，解决时间将不会重置。"
 
-#: ../content/ticket-settings/queues.rst:128
+#: ../content/ticket-settings/queues.rst:130
 msgid "Follow up Option \\*"
 msgstr "跟进选项 \\*"
 
-#: ../content/ticket-settings/queues.rst:115
+#: ../content/ticket-settings/queues.rst:117
 msgid "Specify the handling of a follow up on closed tickets. Possible values:"
 msgstr "指定对已关闭工单的跟进处理。可能的值："
 
-#: ../content/ticket-settings/queues.rst:118
+#: ../content/ticket-settings/queues.rst:120
 msgid "new ticket"
 msgstr "新建工单"
 
-#: ../content/ticket-settings/queues.rst:118
+#: ../content/ticket-settings/queues.rst:120
 msgid "The follow up will create a new ticket."
 msgstr "该跟进会创建一个新工单。"
 
-#: ../content/ticket-settings/queues.rst:121
+#: ../content/ticket-settings/queues.rst:123
 msgid "possible"
 msgstr "可能"
 
-#: ../content/ticket-settings/queues.rst:121
+#: ../content/ticket-settings/queues.rst:123
 msgid "The follow up will reopen the already closed ticket."
 msgstr "该跟进会重新打开已经关闭的工单。"
 
-#: ../content/ticket-settings/queues.rst:124
+#: ../content/ticket-settings/queues.rst:126
 msgid "reject"
 msgstr "拒绝"
 
-#: ../content/ticket-settings/queues.rst:124
+#: ../content/ticket-settings/queues.rst:126
 #, fuzzy
 msgid "The follow up will be rejected."
 msgstr "该跟进会创建一个新工单。"
 
-#: ../content/ticket-settings/queues.rst:128
+#: ../content/ticket-settings/queues.rst:130
 #, fuzzy
 msgid "See :doc:`auto-responses` chapter for more information."
 msgstr "该跟进会被拒绝。参见 :doc:`auto-responses` 章节查看更多信息。"
 
-#: ../content/ticket-settings/queues.rst:135
+#: ../content/ticket-settings/queues.rst:137
 msgid "Ticket lock after a follow up \\*"
 msgstr "跟进后自动锁定工单 \\*"
 
-#: ../content/ticket-settings/queues.rst:131
+#: ../content/ticket-settings/queues.rst:133
 msgid "Only applicable if the *Follow up Option* is set to *possible*. Locks the previously closed ticket, upon reopening, to the last owner. This ensures that a follow up for a ticket is processed by the agent that has previously handled that ticket."
 msgstr "仅当 *跟进选项* 设置为 *可能* 时才适用。重新打开时，将以前关闭的工单锁定到最后一个所有者。这将确保以前处理该工单的服务人员处理该工单的跟进操作。"
 
-#: ../content/ticket-settings/queues.rst:135
+#: ../content/ticket-settings/queues.rst:137
 msgid "This does not take out-of-office into account. Use this setting with care to ensure or in combination with *Unlock timeout minutes*."
 msgstr "这不会考虑外出。 小心使用此设置以确保或与 *解锁超时分钟数* 结合使用。"
 
-#: ../content/ticket-settings/queues.rst:142
+#: ../content/ticket-settings/queues.rst:144
 msgid "System address \\*"
 msgstr "系统邮件地址 \\*"
 
-#: ../content/ticket-settings/queues.rst:138
+#: ../content/ticket-settings/queues.rst:140
 msgid "Select one of the :doc:`../communication-notifications/email-addresses` as the sender identity for this queue."
 msgstr "选择以下 :doc:`../communication-notifications/email-addresses` 之一作为此队列的发件人标识。"
 
-#: ../content/ticket-settings/queues.rst:142
+#: ../content/ticket-settings/queues.rst:144
 msgid "This is an ID in the database. Making changes to the :doc:`../communication-notifications/email-addresses` can have adverse effects here."
 msgstr "这是数据库中的ID。 更改 :doc:`../communication-notifications/email-addresses` 会对此产生负面影响。"
 
-#: ../content/ticket-settings/queues.rst:145
+#: ../content/ticket-settings/queues.rst:147
 msgid "Default sign key"
 msgstr "默认签名密钥"
 
-#: ../content/ticket-settings/queues.rst:145
+#: ../content/ticket-settings/queues.rst:147
 msgid "This is only active if :doc:`../communication-notifications/pgp-keys` or :doc:`../communication-notifications/s-mime-certificates` is enabled in the :doc:`../administration/system-configuration`. Choose the key to sign emails per default."
 msgstr "只有在以下情况下才会激活 :doc:`../communication-notifications/pgp-keys` 或 :doc:`../communication-notifications/s-mime-certificates` 在 :doc:`../administration/system-configuration` 中启用。 选择默认情况下为电子邮件签名的密钥。"
 
-#: ../content/ticket-settings/queues.rst:148
+#: ../content/ticket-settings/queues.rst:150
 #: ../content/ticket-settings/salutations.rst:65
 msgid "Salutation \\*"
 msgstr "问候语 \\*"
 
-#: ../content/ticket-settings/queues.rst:148
+#: ../content/ticket-settings/queues.rst:150
 msgid "Select one of the defined :doc:`salutations`."
 msgstr "选择一个定义的 :doc:`salutations`。"
 
-#: ../content/ticket-settings/queues.rst:151
+#: ../content/ticket-settings/queues.rst:153
 #: ../content/ticket-settings/signatures.rst:65
 msgid "Signature \\*"
 msgstr "签名 \\*"
 
-#: ../content/ticket-settings/queues.rst:151
+#: ../content/ticket-settings/queues.rst:153
 msgid "Select one of the defined :doc:`signatures`."
 msgstr "选择一个定义的 :doc:`signatures`。"
 
-#: ../content/ticket-settings/queues.rst:154
+#: ../content/ticket-settings/queues.rst:156
 #: ../content/ticket-settings/service-level-agreements.rst:70
 msgid "Select the calendar which defines working hours for this queue. Calendars are defined in the :doc:`../administration/system-configuration`."
 msgstr "选择定义此队列的工作时间的日历。 日历在 :doc:`../administration/system-configuration` 中定义。"
 
-#: ../content/ticket-settings/queues.rst:162
+#: ../content/ticket-settings/queues.rst:164
 msgid "Chat Channel"
 msgstr "聊天频道"
 
-#: ../content/ticket-settings/queues.rst:163
+#: ../content/ticket-settings/queues.rst:165
 msgid "Chat channel that will be used for communication related to the tickets in this queue."
 msgstr "聊天频道用于该队列相关工单的沟通。"
 
@@ -9063,7 +9075,7 @@ msgstr "必须以标准化方式解决客户问题。 您的客户可能并不�
 
 #: ../content/ticket-settings/salutations.rst:6
 #, fuzzy
-msgid "OTOBO provides you with the tools needed to create a standardized communication form for any one of your queues. As defined in the :ref:`Queue Settings`: :doc:`salutations`, :doc:`templates`, and :doc:`signatures` are combined to ensure a well formed standardized email communication."
+msgid "OTOBO provides you with the tools needed to create a standardized communication form for any one of your queues. As defined in the :ref:`queue-settings`: :doc:`salutations`, :doc:`templates`, and :doc:`signatures` are combined to ensure a well formed standardized email communication."
 msgstr "OTRS为您提供了为任何一个队列创建标准化通信表单所需的工具。 :ref:`Queue Settings`: :doc:`salutations`、 :doc:`templates` 和 :doc:`signatures` 中定义的内容组合在一起可确保格式良好的标准化电子邮件通信。"
 
 #: ../content/ticket-settings/salutations.rst:8
@@ -9316,7 +9328,7 @@ msgstr "企业形象和团队信息在每次沟通中都至关重要。 员工�
 
 #: ../content/ticket-settings/signatures.rst:6
 #, fuzzy
-msgid "OTOBO provides you with the same tools here, as with :doc:`salutations`, to create a standardized communication form for any one of your queues. As defined in the :ref:`Queue Settings`: :doc:`salutations`, :doc:`templates`, and :doc:`signatures` are combined to ensure a well formed standardized email communication."
+msgid "OTOBO provides you with the same tools here, as with :doc:`salutations`, to create a standardized communication form for any one of your queues. As defined in the :ref:`queue-settings`: :doc:`salutations`, :doc:`templates`, and :doc:`signatures` are combined to ensure a well formed standardized email communication."
 msgstr "OTRS在这里为您提供与 :doc:`salutations` 相同的工具，为您的任何一个队列创建标准化的通信表单。 :ref:`Queue Settings`: :doc:`salutations`、 :doc:`templates` 和 :doc:`signatures` 中定义的内容组合在一起可确保格式良好的标准化电子邮件通信。"
 
 #: ../content/ticket-settings/signatures.rst:8
@@ -10051,22 +10063,22 @@ msgid "Agent Settings"
 msgstr "服务人员设置"
 
 #: ../content/users-groups-roles/agents.rst:79
-#: ../content/users-groups-roles/customer-users.rst:81
+#: ../content/users-groups-roles/customer-users.rst:83
 msgid "These are the default fields available for the internal database table."
 msgstr "这些是可用于内部数据库表的默认字段。"
 
 #: ../content/users-groups-roles/agents.rst:82
-#: ../content/users-groups-roles/customer-users.rst:84
+#: ../content/users-groups-roles/customer-users.rst:86
 msgid "Title or salutation"
 msgstr "头衔或问候语"
 
 #: ../content/users-groups-roles/agents.rst:82
-#: ../content/users-groups-roles/customer-users.rst:84
+#: ../content/users-groups-roles/customer-users.rst:86
 msgid "Some name prefix can be added here like *Mr.*, *Dr.*, *Jr.*, etc."
 msgstr "可以在此处添加一些名称前缀，如 *Mr.*、*Dr.*、*Jr.* 等。"
 
 #: ../content/users-groups-roles/agents.rst:85
-#: ../content/users-groups-roles/customer-users.rst:87
+#: ../content/users-groups-roles/customer-users.rst:89
 msgid "Firstname \\*"
 msgstr "名 \\*"
 
@@ -10075,7 +10087,7 @@ msgid "The first name of the agent."
 msgstr "服务人员的名字部分。"
 
 #: ../content/users-groups-roles/agents.rst:92
-#: ../content/users-groups-roles/customer-users.rst:90
+#: ../content/users-groups-roles/customer-users.rst:92
 msgid "Lastname \\*"
 msgstr "姓 \\*"
 
@@ -10092,7 +10104,7 @@ msgid "The username of the agent to login to the system."
 msgstr "登录系统的服务人员的用户名。"
 
 #: ../content/users-groups-roles/agents.rst:98
-#: ../content/users-groups-roles/customer-users.rst:96
+#: ../content/users-groups-roles/customer-users.rst:98
 msgid "Password"
 msgstr "密码"
 
@@ -10101,7 +10113,7 @@ msgid "The password of the agent. This will be auto-generated if left empty."
 msgstr "服务人员的密码。 如果留空，将自动生成。"
 
 #: ../content/users-groups-roles/agents.rst:105
-#: ../content/users-groups-roles/customer-users.rst:99
+#: ../content/users-groups-roles/customer-users.rst:101
 msgid "Email \\*"
 msgstr "Email \\*"
 
@@ -10110,11 +10122,13 @@ msgid "The email address of the agent."
 msgstr "服务人员的邮件地址."
 
 #: ../content/users-groups-roles/agents.rst:105
-msgid "The email syntax and validity of an available MX record could prevent you from submitting this form. For some systems it may be acceptable to turn off these checks. See the :ref:`Agent Configuration Options`."
+#, fuzzy
+#| msgid "The email syntax and validity of an available MX record could prevent you from submitting this form. For some systems it may be acceptable to turn off these checks. See the :ref:`Agent Configuration Options`."
+msgid "The email syntax and validity of an available MX record could prevent you from submitting this form. For some systems it may be acceptable to turn off these checks. See the :ref:`agent-configuration-options`."
 msgstr "电子邮件语法和可用MX记录的有效性检查可能会阻止您提交此表单。对于某些系统，关闭这些检查可能是可以接受的。请参阅 :ref:`Agent Configuration Options`。"
 
 #: ../content/users-groups-roles/agents.rst:108
-#: ../content/users-groups-roles/customer-users.rst:111
+#: ../content/users-groups-roles/customer-users.rst:113
 msgid "Mobile"
 msgstr "手机"
 
@@ -10134,140 +10148,146 @@ msgstr ""
 msgid "The following configurations are taken care of by the *Customer Solution Team* in **OTOBO**. Please contact the *Customer Solution Team* via support@otrs.ch or in the `OTOBO Portal <https://portal.otrs.ch/>`__."
 msgstr ""
 
-#: ../content/users-groups-roles/agents.rst:125
+#: ../content/users-groups-roles/agents.rst:127
 msgid "Agent Authentication Back End"
 msgstr "服务人员认证后端"
 
-#: ../content/users-groups-roles/agents.rst:127
+#: ../content/users-groups-roles/agents.rst:129
 msgid "The users table houses your agent data per default. You may attach a directory server (LDAP/Active Directory) to your installation for authentication. To achieve this copy the following block from the ``Defaults.pm`` and paste it into the ``Config.pm``."
 msgstr "默认情况下users表存储您的服务人员数据。 您可以将目录服务器（LDAP/Active Directory）附加到您的系统以进行身份验证。 为了实现这个，从 ``Defaults.pm`` 复制下面的内容并将其粘贴到 ``Config.pm`` 中。"
 
-#: ../content/users-groups-roles/agents.rst:186
-#: ../content/users-groups-roles/agents.rst:317
+#: ../content/users-groups-roles/agents.rst:188
+#: ../content/users-groups-roles/agents.rst:323
 msgid "The minimum required to connect to a directory server is:"
 msgstr "连接目录服务器所必需的最少信息是："
 
-#: ../content/users-groups-roles/agents.rst:196
-#: ../content/users-groups-roles/agents.rst:327
+#: ../content/users-groups-roles/agents.rst:198
+#: ../content/users-groups-roles/agents.rst:333
 msgid "``Host``"
 msgstr "``Host``"
 
-#: ../content/users-groups-roles/agents.rst:196
-#: ../content/users-groups-roles/agents.rst:327
+#: ../content/users-groups-roles/agents.rst:198
+#: ../content/users-groups-roles/agents.rst:333
 msgid "The DNS name or IP of your directory server."
 msgstr "目录服务器的DNS名称或IP。"
 
-#: ../content/users-groups-roles/agents.rst:199
-#: ../content/users-groups-roles/agents.rst:330
+#: ../content/users-groups-roles/agents.rst:201
+#: ../content/users-groups-roles/agents.rst:336
 msgid "``BaseDN``"
 msgstr "``BaseDN``"
 
-#: ../content/users-groups-roles/agents.rst:199
-#: ../content/users-groups-roles/agents.rst:330
+#: ../content/users-groups-roles/agents.rst:201
+#: ../content/users-groups-roles/agents.rst:336
 msgid "The starting point in your directory tree."
 msgstr "目录树中的起点。"
 
-#: ../content/users-groups-roles/agents.rst:206
-#: ../content/users-groups-roles/agents.rst:337
+#: ../content/users-groups-roles/agents.rst:208
+#: ../content/users-groups-roles/agents.rst:343
 msgid "``UID``"
 msgstr "``UID``"
 
-#: ../content/users-groups-roles/agents.rst:202
-#: ../content/users-groups-roles/agents.rst:333
+#: ../content/users-groups-roles/agents.rst:204
+#: ../content/users-groups-roles/agents.rst:339
 msgid "The attribute used for login and identification."
 msgstr "用于登录和识别的属性。"
 
-#: ../content/users-groups-roles/agents.rst:206
-#: ../content/users-groups-roles/agents.rst:337
+#: ../content/users-groups-roles/agents.rst:208
+#: ../content/users-groups-roles/agents.rst:343
 msgid "This is ``sAMAccountName`` for an Active Directory."
 msgstr "对于Active Directory这里是 ``sAMAccountName``。"
 
-#: ../content/users-groups-roles/agents.rst:208
-#: ../content/users-groups-roles/agents.rst:234
+#: ../content/users-groups-roles/agents.rst:210
+#: ../content/users-groups-roles/agents.rst:236
 msgid "To use multiple back ends, add an additional section of the example code to the ``Config.pm``. Please make sure to add a numeric value [1-9] to all settings to indicate which settings belong to which back end."
 msgstr "要使用多个后端，请继续将示例代码添加到 ``Config.pm`` 的其它部分。 请确保在所有设置后添加数值[1-9]，以指示哪些设置属于哪个后端。"
 
-#: ../content/users-groups-roles/agents.rst:226
+#: ../content/users-groups-roles/agents.rst:228
 msgid "All back ends will are used in succession. The UID must be unique to all back ends, otherwise some side effects may occur."
 msgstr "所有后端将连续使用。对于所有后端，UID都必须是唯一的，否则可能会产生一些副作用。"
 
-#: ../content/users-groups-roles/agents.rst:228
-msgid "To synchronize with a specific directory server (see :ref:`Agent User Data` below), you must add the appropriate setting to your :ref:`Agent Authentication Back End`. To achieve this copy the following block from the ``Defaults.pm`` and paste it into the ``Config.pm``."
+#: ../content/users-groups-roles/agents.rst:230
+#, fuzzy
+#| msgid "To synchronize with a specific directory server (see :ref:`Agent User Data` below), you must add the appropriate setting to your :ref:`Agent Authentication Back End`. To achieve this copy the following block from the ``Defaults.pm`` and paste it into the ``Config.pm``."
+msgid "To synchronize with a specific directory server (see :ref:`agent-user-data` below), you must add the appropriate setting to your :ref:`agent-authentication-back-end`. To achieve this copy the following block from the ``Defaults.pm`` and paste it into the ``Config.pm``."
 msgstr "要与特定目录服务器同步（请参阅下面的 :ref:`Agent User Data` ），必须将适当的设置添加到 :ref:`Agent Authentication Back End`。要实现此操作，请复制 ``Defaults.pm`` 中的以下内容并将其粘贴到 ``Config.pm`` 中。"
 
-#: ../content/users-groups-roles/agents.rst:240
-msgid "Reuse of an :ref:`Agent Synchronization Back End` is also possible."
+#: ../content/users-groups-roles/agents.rst:242
+#, fuzzy
+#| msgid "Reuse of an :ref:`Agent Synchronization Back End` is also possible."
+msgid "Reuse of an :ref:`agent-synchronization-back-end` is also possible."
 msgstr "也可以重复使用 :ref:`Agent Synchronization Back End`。"
 
-#: ../content/users-groups-roles/agents.rst:248
+#: ../content/users-groups-roles/agents.rst:250
 msgid "External Authentication with ``HTTPBasicAuth``"
 msgstr ""
 
-#: ../content/users-groups-roles/agents.rst:250
+#: ../content/users-groups-roles/agents.rst:252
 msgid "External authentication (e.g. Kerberos or LDAP based) can optionally be configured outside of OTOBO. Examples may include configuring NGINX to handle authentication and pass the user identity on to OTOBO. Two sources for passing the external user identity to OTOBO are supported using the ``HTTPBasicAuth`` authentication module:"
 msgstr ""
 
-#: ../content/users-groups-roles/agents.rst:254
+#: ../content/users-groups-roles/agents.rst:256
 msgid "The PSGI variable ``REMOTE_USER``. It is set by the web server itself after it has authenticated the request (e.g., Apache with ``mod_auth_gssapi`` in CGI, FCGI or ``mod_perl`` mode). A HTTP client can not supply this value, so it is always trusted."
 msgstr ""
 
-#: ../content/users-groups-roles/agents.rst:258
+#: ../content/users-groups-roles/agents.rst:260
 msgid "The HTTP header ``Remote-User``. This is the only way a reverse proxy (e.g., NGINX, Apache ``mod_proxy``, or Traefik) can forward the identity of the requester. Because any HTTP client is able to set this header, it is ignored unless *BOTH* of the following are configured in ``Config.pm``:"
 msgstr ""
 
-#: ../content/users-groups-roles/agents.rst:270
+#: ../content/users-groups-roles/agents.rst:272
 msgid "The proxy *MUST* also remove any client supplied ``Remote-User`` header before adding its own. See ``scripts/nginx/templates/otobo_nginx-kerberos.conf.template`` and  ``scripts/apache2-httpd*.include.conf`` in `OTOBO on GitHub <https://github.com/RotherOSS/otobo>`_ for examples."
 msgstr ""
 
-#: ../content/users-groups-roles/agents.rst:275
+#: ../content/users-groups-roles/agents.rst:279
 msgid "Agent Synchronization Back End"
 msgstr "服务人员同步后端"
 
-#: ../content/users-groups-roles/agents.rst:277
+#: ../content/users-groups-roles/agents.rst:281
 msgid "It is advisable to synchronize the agent data so that agents need not be manually added to the users table prior to authorization. Additionally, groups and roles can be added automatically using security objects of the directory server."
 msgstr "建议同步服务人员数据，以便在授权之前不必手动将服务人员添加到用户表中。此外，可以使用目录服务器的安全对象自动添加组和角色。"
 
-#: ../content/users-groups-roles/agents.rst:281
+#: ../content/users-groups-roles/agents.rst:287
 msgid "Agent User Data"
 msgstr "服务人员用户数据"
 
-#: ../content/users-groups-roles/agents.rst:283
+#: ../content/users-groups-roles/agents.rst:289
 msgid "Syncing user data upon login. To achieve this copy the following block from the ``Defaults.pm`` and paste it into the ``Config.pm``."
 msgstr "登录时同步用户数据。要实现此操作，请复制 ``Defaults.pm`` 中的以下内容并将其粘贴到 ``Config.pm`` 中。"
 
-#: ../content/users-groups-roles/agents.rst:341
-msgid "Multiple :ref:`Agent Synchronization Back End` blocks can be used. Please make sure to add a numeric value [1-9] to all settings to indicate which settings belong to which back end. Each ``AuthSyncModule`` must be explicitly used in an :ref:`Agent Authentication Back End`."
+#: ../content/users-groups-roles/agents.rst:347
+#, fuzzy
+#| msgid "Multiple :ref:`Agent Synchronization Back End` blocks can be used. Please make sure to add a numeric value [1-9] to all settings to indicate which settings belong to which back end. Each ``AuthSyncModule`` must be explicitly used in an :ref:`Agent Authentication Back End`."
+msgid "Multiple :ref:`agent-synchronization-back-end` blocks can be used. Please make sure to add a numeric value [1-9] to all settings to indicate which settings belong to which back end. Each ``AuthSyncModule`` must be explicitly used in an :ref:`agent-authentication-back-end`."
 msgstr "可以使用多个 :ref:`Agent Synchronization Back End` 块。请确保在所有设置后添加一个数字值[1-9]以指示哪些设置属于哪个后端。每个 ``AuthSyncModule`` 必须在 :ref:`Agent Authentication Back End` 中明确使用。"
 
-#: ../content/users-groups-roles/agents.rst:345
+#: ../content/users-groups-roles/agents.rst:351
 msgid "Agent Group Data"
 msgstr "服务人员组数据"
 
-#: ../content/users-groups-roles/agents.rst:347
+#: ../content/users-groups-roles/agents.rst:353
 #, fuzzy
 msgid "It is possible to use security objects to synchronize users to OTOBO groups. To achieve this copy the following block from the ``Defaults.pm`` and paste it into the ``Config.pm``."
 msgstr "可以使用安全对象将用户同步到OTRS组。 为了实现这个，从 ``Defaults.pm`` 复制下面的内容并将其粘贴到 ``Config.pm`` 中。"
 
-#: ../content/users-groups-roles/agents.rst:351
+#: ../content/users-groups-roles/agents.rst:357
 #, fuzzy
 msgid ":doc:`groups` must be available in OTOBO to use this feature."
 msgstr ":doc:`groups` 必须在OTRS中可用才能使用此功能。"
 
-#: ../content/users-groups-roles/agents.rst:355
+#: ../content/users-groups-roles/agents.rst:361
 msgid "Agent Role Data"
 msgstr "服务人员角色数据"
 
-#: ../content/users-groups-roles/agents.rst:357
+#: ../content/users-groups-roles/agents.rst:363
 #, fuzzy
 msgid "It is possible to use security objects to synchronize users to OTOBO roles. To achieve this copy the following block from the ``Defaults.pm`` and paste it into the ``Config.pm``."
 msgstr "可以使用安全对象将用户同步到OTRS角色。 为了实现这个，从 ``Defaults.pm`` 复制下面的内容并将其粘贴到 ``Config.pm`` 中。"
 
-#: ../content/users-groups-roles/agents.rst:361
+#: ../content/users-groups-roles/agents.rst:367
 #, fuzzy
 msgid ":doc:`roles` must be available in OTOBO to use this feature."
 msgstr ":doc:`roles` 必须在OTRS中可用才能使用此功能。"
 
-#: ../content/users-groups-roles/agents.rst:365
+#: ../content/users-groups-roles/agents.rst:373
 msgid "Agent Configuration Options"
 msgstr "服务人员配置选项"
 
@@ -10697,280 +10717,280 @@ msgstr "客户用户的有效权限小部件"
 msgid ":doc:`customer-users-groups` needs to be enabled to use this feature."
 msgstr "需要启用 :doc:`customer-users-groups` 才能使用此功能。"
 
-#: ../content/users-groups-roles/customer-users.rst:75
+#: ../content/users-groups-roles/customer-users.rst:77
 msgid "Customer User Settings"
 msgstr "客户用户设置"
 
-#: ../content/users-groups-roles/customer-users.rst:87
+#: ../content/users-groups-roles/customer-users.rst:89
 msgid "The first name of the customer user."
 msgstr "客户用户的名字部分。"
 
-#: ../content/users-groups-roles/customer-users.rst:90
+#: ../content/users-groups-roles/customer-users.rst:92
 msgid "The last name of the customer user."
 msgstr "客户用户的姓。"
 
-#: ../content/users-groups-roles/customer-users.rst:93
+#: ../content/users-groups-roles/customer-users.rst:95
 msgid "The username of the customer user to login to the system."
 msgstr "登录系统的客户用户的用户名。"
 
-#: ../content/users-groups-roles/customer-users.rst:96
+#: ../content/users-groups-roles/customer-users.rst:98
 msgid "The password of the customer user. This will be auto-generated if left empty."
 msgstr "客户用户的密码。 如果留空，将自动生成。"
 
-#: ../content/users-groups-roles/customer-users.rst:99
+#: ../content/users-groups-roles/customer-users.rst:101
 msgid "The email address of the customer user."
 msgstr "客户用户的电子邮件地址。"
 
-#: ../content/users-groups-roles/customer-users.rst:102
+#: ../content/users-groups-roles/customer-users.rst:104
 #, fuzzy
 msgid "CustomerID \\*"
 msgstr "客户 \\*"
 
-#: ../content/users-groups-roles/customer-users.rst:102
+#: ../content/users-groups-roles/customer-users.rst:104
 #, fuzzy
 msgid "The ID of the customer company the customer user belongs to. Select a customer from the list of :doc:`customers`."
 msgstr "客户用户所属的客户单位。 从 :doc:`customers` 列表中选择一个客户。"
 
-#: ../content/users-groups-roles/customer-users.rst:105
+#: ../content/users-groups-roles/customer-users.rst:107
 msgid "Phone"
 msgstr "电话"
 
-#: ../content/users-groups-roles/customer-users.rst:105
+#: ../content/users-groups-roles/customer-users.rst:107
 msgid "The phone number of the customer user."
 msgstr "客户用户的电话号码。"
 
-#: ../content/users-groups-roles/customer-users.rst:108
+#: ../content/users-groups-roles/customer-users.rst:110
 msgid "Fax"
 msgstr "传真"
 
-#: ../content/users-groups-roles/customer-users.rst:108
+#: ../content/users-groups-roles/customer-users.rst:110
 msgid "The fax number of the customer user."
 msgstr "客户用户的传真号码。"
 
-#: ../content/users-groups-roles/customer-users.rst:111
+#: ../content/users-groups-roles/customer-users.rst:113
 msgid "The cellphone number of the customer user."
 msgstr "客户用户的手机号码。"
 
-#: ../content/users-groups-roles/customer-users.rst:114
+#: ../content/users-groups-roles/customer-users.rst:116
 #: ../content/users-groups-roles/customers.rst:67
 msgid "Street"
 msgstr "街道"
 
-#: ../content/users-groups-roles/customer-users.rst:114
+#: ../content/users-groups-roles/customer-users.rst:116
 #: ../content/users-groups-roles/customers.rst:67
 msgid "The street name of the customer."
 msgstr "客户的街道名称。"
 
-#: ../content/users-groups-roles/customer-users.rst:117
+#: ../content/users-groups-roles/customer-users.rst:119
 #: ../content/users-groups-roles/customers.rst:70
 msgid "Zip"
 msgstr "邮编"
 
-#: ../content/users-groups-roles/customer-users.rst:117
+#: ../content/users-groups-roles/customer-users.rst:119
 #: ../content/users-groups-roles/customers.rst:70
 msgid "The zip code of the customer."
 msgstr "客户的邮编。"
 
-#: ../content/users-groups-roles/customer-users.rst:120
+#: ../content/users-groups-roles/customer-users.rst:122
 #: ../content/users-groups-roles/customers.rst:73
 msgid "City"
 msgstr "城市"
 
-#: ../content/users-groups-roles/customer-users.rst:120
+#: ../content/users-groups-roles/customer-users.rst:122
 #: ../content/users-groups-roles/customers.rst:73
 msgid "The headquarter city of the customer."
 msgstr "客户总部所在城市。"
 
-#: ../content/users-groups-roles/customer-users.rst:123
+#: ../content/users-groups-roles/customer-users.rst:125
 #: ../content/users-groups-roles/customers.rst:76
 msgid "Country"
 msgstr "国家"
 
-#: ../content/users-groups-roles/customer-users.rst:123
+#: ../content/users-groups-roles/customer-users.rst:125
 msgid "The country of the customer user."
 msgstr "客户用户的国家/地区。"
 
-#: ../content/users-groups-roles/customer-users.rst:129
+#: ../content/users-groups-roles/customer-users.rst:131
 #: ../content/users-groups-roles/customers.rst:84
 msgid "Valid \\*"
 msgstr "有效"
 
-#: ../content/users-groups-roles/customer-users.rst:133
+#: ../content/users-groups-roles/customer-users.rst:135
 msgid "It is possible to assign multiple customers to customer users via the :doc:`customer-users-customers` screen."
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:137
+#: ../content/users-groups-roles/customer-users.rst:139
 #, fuzzy
 msgid "Customer User Back Ends"
 msgstr "客户用户设置"
 
-#: ../content/users-groups-roles/customer-users.rst:139
+#: ../content/users-groups-roles/customer-users.rst:141
 msgid "The system works with many customer user data attributes such as username, email address, phone number, etc. These attributes are displayed in both the agent and the external interface, and also used for the authentication of customer users."
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:141
+#: ../content/users-groups-roles/customer-users.rst:143
 msgid "Customer data used or displayed within the system is highly customizable. The user login and the email address are always needed for customer authentication."
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:143
+#: ../content/users-groups-roles/customer-users.rst:145
 msgid "You can use two types of customer back end: database or LDAP. If you already have another customer back end (e.g. SAP), it is possible to write a module that uses it."
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:145
+#: ../content/users-groups-roles/customer-users.rst:147
 msgid "The administrator interface does not support the configuration of external back ends. Administrators need to edit the file ``Kernel/Config.pm`` by copying and pasting code snippets from ``Kernel/Config/Defaults.pm`` manually."
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:149
+#: ../content/users-groups-roles/customer-users.rst:151
 msgid "Do not modify the file ``Kernel/Config/Defaults.pm``, it will be overwritten after upgrading the system! Copy and paste the code snippets into ``Kernel/Config.pm`` instead."
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:152
+#: ../content/users-groups-roles/customer-users.rst:154
 #, fuzzy
 msgid "Database"
 msgstr "数据库大小"
 
-#: ../content/users-groups-roles/customer-users.rst:154
+#: ../content/users-groups-roles/customer-users.rst:156
 msgid "This is the default customer user back end for new installations. The example below shows the configuration of a database customer back end, which uses customer user data stored in the database table ``customer_user``."
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:271
+#: ../content/users-groups-roles/customer-users.rst:273
 msgid "If you want to customize the customer user data, change the columns or add new ones to the ``customer_user`` table in the database."
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:273
+#: ../content/users-groups-roles/customer-users.rst:275
 msgid "For example, to add a new field for room number:"
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:275
+#: ../content/users-groups-roles/customer-users.rst:277
 msgid "Add a new column ``room`` to table ``customer_user``."
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:277
+#: ../content/users-groups-roles/customer-users.rst:279
 msgid "MySQL or MariaDB:"
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:283
+#: ../content/users-groups-roles/customer-users.rst:285
 msgid "PostgreSQL (from the ``/opt/otobo`` directory):"
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:289
-#: ../content/users-groups-roles/customer-users.rst:390
+#: ../content/users-groups-roles/customer-users.rst:291
+#: ../content/users-groups-roles/customer-users.rst:392
 msgid "Copy the ``$Self->{CustomerUser}`` section from ``Kernel/Config/Defaults.pm`` into ``Kernel/Config.pm``."
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:290
+#: ../content/users-groups-roles/customer-users.rst:292
 msgid "Add the new column to the ``Map`` array."
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:296
+#: ../content/users-groups-roles/customer-users.rst:298
 msgid "You can set the HTTP link target and link class (the last two keys) to ``undef`` in map array elements, if they are not to be used. These keys add ``target=\"\"`` and ``class=\"\"`` attributes to the HTTP link element, respectively. They are ignored if HTTP link is not set (it is ``''`` in this example)."
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:300
-#: ../content/users-groups-roles/customer-users.rst:405
+#: ../content/users-groups-roles/customer-users.rst:302
+#: ../content/users-groups-roles/customer-users.rst:407
 msgid "It is recommended to always use English words for names."
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:304
-#: ../content/users-groups-roles/customer-users.rst:409
+#: ../content/users-groups-roles/customer-users.rst:306
+#: ../content/users-groups-roles/customer-users.rst:411
 msgid "Names can be translated into other languages with custom translation files. See the `Custom Translation File <http://doc.otobo.org/doc/manual/developer/7.0/en/content/how-it-works/translations.html#custom-translation-file>`__ chapter in the developer manual."
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:308
+#: ../content/users-groups-roles/customer-users.rst:310
 msgid "LDAP"
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:310
+#: ../content/users-groups-roles/customer-users.rst:312
 msgid "If you have an LDAP directory with your customer user data, you can use it as the customer user back end. The example below shows the configuration of a LDAP customer user back end."
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:388
+#: ../content/users-groups-roles/customer-users.rst:390
 msgid "To activate and configure the LDAP back end:"
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:391
+#: ../content/users-groups-roles/customer-users.rst:393
 msgid "Remove the comments (``#`` characters) from the beginning of the lines."
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:393
+#: ../content/users-groups-roles/customer-users.rst:395
 msgid "If additional customer user attributes are stored in your LDAP directory, such as a manager name, a mobile phone number, or a department, this information can be displayed in OTOBO."
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:395
+#: ../content/users-groups-roles/customer-users.rst:397
 msgid "To display additional customer user attributes from LDAP directory:"
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:397
+#: ../content/users-groups-roles/customer-users.rst:399
 msgid "Expand the ``Map`` array in ``Kernel/Config.pm`` with the entries for these attributes."
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:413
+#: ../content/users-groups-roles/customer-users.rst:415
 #, fuzzy
 msgid "Multiple Customer User Back Ends"
 msgstr "客户用户可用"
 
-#: ../content/users-groups-roles/customer-users.rst:415
+#: ../content/users-groups-roles/customer-users.rst:417
 msgid "If you want to use more than one customer user data source, the ``CustomerUser`` configuration parameter should be expanded with a number, like ``CustomerUser1`` and ``CustomerUser2``."
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:417
+#: ../content/users-groups-roles/customer-users.rst:419
 msgid "The following configuration example shows usage of both a database and an LDAP customer user back end."
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:457
+#: ../content/users-groups-roles/customer-users.rst:459
 msgid "It is possible to integrate up to 10 different customer back ends. Use the :doc:`customer-users` screen to view or edit (assuming write access is enabled) all customer user data."
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:461
+#: ../content/users-groups-roles/customer-users.rst:463
 #, fuzzy
 msgid "Customer User Data in Dynamic Fields"
 msgstr "若要创建一个新动态字段："
 
-#: ../content/users-groups-roles/customer-users.rst:463
+#: ../content/users-groups-roles/customer-users.rst:465
 msgid "Sometimes it can be useful to also store customer user data directly in dynamic fields of a ticket, for example to create special statistics on this data."
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:465
+#: ../content/users-groups-roles/customer-users.rst:467
 msgid "The dynamic field values are set, when a ticket is created or when the customer user of a ticket is changed. The values of the dynamic fields are taken from the customer user data. This works for all back ends, but is especially useful for LDAP back ends."
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:467
+#: ../content/users-groups-roles/customer-users.rst:469
 msgid "To activate this optional feature:"
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:469
+#: ../content/users-groups-roles/customer-users.rst:471
 msgid "Activate the setting ``Ticket::EventModulePost###4100-DynamicFieldFromCustomerUser``."
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:470
+#: ../content/users-groups-roles/customer-users.rst:472
 msgid "Activate the setting ``DynamicFieldFromCustomerUser::Mapping``. This setting contains the configuration of which customer user field entry should be stored in which ticket dynamic field."
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:471
+#: ../content/users-groups-roles/customer-users.rst:473
 msgid "Create the dynamic fields, if the dynamic fields are not present in the system yet."
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:472
+#: ../content/users-groups-roles/customer-users.rst:474
 msgid "Enable the dynamic fields in setting ``Ticket::Frontend::AgentTicketFreeText###DynamicField``, so that they can be set manually."
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:476
+#: ../content/users-groups-roles/customer-users.rst:478
 msgid "The dynamic field must not be enabled in the following settings:"
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:478
+#: ../content/users-groups-roles/customer-users.rst:480
 msgid "``Ticket::Frontend::AgentTicketPhone###DynamicField``"
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:479
+#: ../content/users-groups-roles/customer-users.rst:481
 msgid "``Ticket::Frontend::AgentTicketEmail###DynamicField``"
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:480
+#: ../content/users-groups-roles/customer-users.rst:482
 msgid "``Ticket::Frontend::AgentTicketCustomer###DynamicField``"
 msgstr ""
 
-#: ../content/users-groups-roles/customer-users.rst:482
+#: ../content/users-groups-roles/customer-users.rst:484
 msgid "If they were, they would have precedence over the automatically set values."
 msgstr ""
 
@@ -11001,7 +11021,7 @@ msgstr "管理客户用户 ↔ 客户关联"
 
 #: ../content/users-groups-roles/customer-users-customers.rst:21
 #, fuzzy
-msgid "This module is for assigning a :term:`customer user` to additional :term:`customer` records. The primary customer is assigned via the :ref:`Customer User Settings`."
+msgid "This module is for assigning a :term:`customer user` to additional :term:`customer` records. The primary customer is assigned via the :ref:`customer-user-settings`."
 msgstr "该模块用于将一个 :term:`客户用户` 分配给其它的 :term:`客户` 记录。 主要客户通过 :ref:`Customer User Settings` 进行分配。"
 
 #: ../content/users-groups-roles/customer-users-customers.rst:23
