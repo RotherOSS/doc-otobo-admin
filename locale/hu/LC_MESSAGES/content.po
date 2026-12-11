@@ -8,7 +8,20 @@
 # Balázs Úr, 2014-2018
 # Martin Gruner <martin.gruner@otrs.com>, 2016-2018
 msgid ""
-msgstr "Project-Id-Version: OTRS\nReport-Msgid-Bugs-To: it@otobo.io\nPOT-Creation-Date: 2026-11-12 10:21+0000\nPO-Revision-Date: 2026-12-11 23:00+0000\nLast-Translator: Balázs Úr <balazs@urbalazs.hu>\nLanguage-Team: Hungarian <http://translate.otobo.org/projects/otobo-11-1/manuals/otobo-admin-manual/hu/>\nLanguage: hu\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 2026.9\nGenerated-By: Babel 2.4.0\n"
+msgstr ""
+"Project-Id-Version: OTRS\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-11 23:01+0000\n"
+"PO-Revision-Date: 2026-12-11 23:00+0000\n"
+"Last-Translator: Balázs Úr <balazs@urbalazs.hu>\n"
+"Language-Team: Hungarian <http://translate.otobo.org/projects/otobo-11-1/manuals/otobo-admin-manual/hu/>\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.9\n"
+"Generated-By: Babel 2.4.0\n"
 
 #: ../content/administration-area.rst:25
 #: ../content/administration-area/administration.rst:9
@@ -317,11 +330,11 @@ msgstr "Naptár beállításai"
 #: ../content/administration-area/administration/calendars.rst:72
 #: ../content/administration-area/administration/faq-category.rst:53
 #: ../content/administration-area/administration/sql-box.rst:51
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:68
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:70
 #: ../content/administration-area/communication-notifications/email-addresses.rst:85
 #: ../content/administration-area/communication-notifications/postmaster-filters.rst:57
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:83
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:64
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:85
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:66
 #: ../content/administration-area/processes-automation/access-control-lists.rst:107
 #: ../content/administration-area/processes-automation/dynamic-fields.rst:63
 #: ../content/administration-area/processes-automation/generic-agent.rst:93
@@ -329,7 +342,7 @@ msgstr "Naptár beállításai"
 #: ../content/administration-area/ticket-settings/attachments.rst:62
 #: ../content/administration-area/ticket-settings/auto-responses.rst:64
 #: ../content/administration-area/ticket-settings/priorities.rst:100
-#: ../content/administration-area/ticket-settings/queues.rst:110
+#: ../content/administration-area/ticket-settings/queues.rst:112
 #: ../content/administration-area/ticket-settings/salutations.rst:64
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:89
 #: ../content/administration-area/ticket-settings/services.rst:93
@@ -338,7 +351,7 @@ msgstr "Naptár beállításai"
 #: ../content/administration-area/ticket-settings/templates.rst:85
 #: ../content/administration-area/ticket-settings/types.rst:88
 #: ../content/administration-area/users-groups-roles/agents.rst:90
-#: ../content/administration-area/users-groups-roles/customer-users.rst:87
+#: ../content/administration-area/users-groups-roles/customer-users.rst:89
 #: ../content/administration-area/users-groups-roles/customers.rst:63
 #: ../content/administration-area/users-groups-roles/groups.rst:71
 #: ../content/administration-area/users-groups-roles/roles.rst:71
@@ -355,16 +368,16 @@ msgstr "Naptár neve \\*"
 
 #: ../content/administration-area/administration/calendars.rst:80
 #: ../content/administration-area/administration/faq-category.rst:57
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:85
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:87
 #: ../content/administration-area/communication-notifications/postmaster-filters.rst:75
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:81
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:83
 #: ../content/administration-area/processes-automation/access-control-lists.rst:111
 #: ../content/administration-area/processes-automation/generic-agent.rst:106
 #: ../content/administration-area/processes-automation/web-services.rst:146
 #: ../content/administration-area/ticket-settings/attachments.rst:66
 #: ../content/administration-area/ticket-settings/auto-responses.rst:68
 #: ../content/administration-area/ticket-settings/priorities.rst:104
-#: ../content/administration-area/ticket-settings/queues.rst:114
+#: ../content/administration-area/ticket-settings/queues.rst:116
 #: ../content/administration-area/ticket-settings/salutations.rst:68
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:93
 #: ../content/administration-area/ticket-settings/services.rst:97
@@ -419,16 +432,16 @@ msgstr "Írás, olvasás: a felhasználók magát a naptárat kezelhetik."
 
 #: ../content/administration-area/administration/calendars.rst:103
 #: ../content/administration-area/administration/system-maintenance.rst:100
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:120
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:122
 #: ../content/administration-area/communication-notifications/email-addresses.rst:115
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:138
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:116
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:140
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:118
 #: ../content/administration-area/processes-automation/access-control-lists.rst:129
 #: ../content/administration-area/processes-automation/dynamic-fields.rst:95
 #: ../content/administration-area/ticket-settings/attachments.rst:77
 #: ../content/administration-area/ticket-settings/auto-responses.rst:110
 #: ../content/administration-area/ticket-settings/priorities.rst:109
-#: ../content/administration-area/ticket-settings/queues.rst:206
+#: ../content/administration-area/ticket-settings/queues.rst:208
 #: ../content/administration-area/ticket-settings/salutations.rst:77
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:132
 #: ../content/administration-area/ticket-settings/services.rst:107
@@ -445,16 +458,16 @@ msgstr "Érvényesség \\*"
 #: ../content/administration-area/administration/calendars.rst:101
 #: ../content/administration-area/administration/faq-category.rst:69
 #: ../content/administration-area/administration/system-maintenance.rst:99
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:118
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:120
 #: ../content/administration-area/communication-notifications/email-addresses.rst:110
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:137
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:114
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:139
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:116
 #: ../content/administration-area/processes-automation/access-control-lists.rst:127
 #: ../content/administration-area/processes-automation/dynamic-fields.rst:94
 #: ../content/administration-area/ticket-settings/attachments.rst:76
 #: ../content/administration-area/ticket-settings/auto-responses.rst:109
 #: ../content/administration-area/ticket-settings/priorities.rst:109
-#: ../content/administration-area/ticket-settings/queues.rst:205
+#: ../content/administration-area/ticket-settings/queues.rst:207
 #: ../content/administration-area/ticket-settings/salutations.rst:76
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:131
 #: ../content/administration-area/ticket-settings/services.rst:106
@@ -463,7 +476,7 @@ msgstr "Érvényesség \\*"
 #: ../content/administration-area/ticket-settings/templates.rst:126
 #: ../content/administration-area/ticket-settings/types.rst:97
 #: ../content/administration-area/users-groups-roles/agents.rst:132
-#: ../content/administration-area/users-groups-roles/customer-users.rst:144
+#: ../content/administration-area/users-groups-roles/customer-users.rst:146
 #: ../content/administration-area/users-groups-roles/customers.rst:97
 #: ../content/administration-area/users-groups-roles/groups.rst:86
 #: ../content/administration-area/users-groups-roles/roles.rst:80
@@ -642,16 +655,16 @@ msgstr "GyIK kategória beállításai"
 
 #: ../content/administration-area/administration/faq-category.rst:59
 #: ../content/administration-area/administration/faq-language.rst:56
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:87
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:89
 #: ../content/administration-area/communication-notifications/postmaster-filters.rst:84
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:83
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:85
 #: ../content/administration-area/processes-automation/access-control-lists.rst:113
 #: ../content/administration-area/processes-automation/dynamic-fields.rst:80
 #: ../content/administration-area/processes-automation/web-services.rst:148
 #: ../content/administration-area/ticket-settings/attachments.rst:68
 #: ../content/administration-area/ticket-settings/auto-responses.rst:70
 #: ../content/administration-area/ticket-settings/priorities.rst:106
-#: ../content/administration-area/ticket-settings/queues.rst:116
+#: ../content/administration-area/ticket-settings/queues.rst:118
 #: ../content/administration-area/ticket-settings/salutations.rst:70
 #: ../content/administration-area/ticket-settings/signatures.rst:70
 #: ../content/administration-area/ticket-settings/states.rst:128
@@ -690,21 +703,21 @@ msgid "Comment \\*"
 msgstr "Megjegyzés \\*"
 
 #: ../content/administration-area/administration/faq-category.rst:73
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:90
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:92
 #: ../content/administration-area/communication-notifications/email-addresses.rst:118
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:141
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:86
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:143
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:88
 #: ../content/administration-area/processes-automation/access-control-lists.rst:116
 #: ../content/administration-area/ticket-settings/attachments.rst:80
 #: ../content/administration-area/ticket-settings/auto-responses.rst:113
-#: ../content/administration-area/ticket-settings/queues.rst:209
+#: ../content/administration-area/ticket-settings/queues.rst:211
 #: ../content/administration-area/ticket-settings/salutations.rst:80
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:135
 #: ../content/administration-area/ticket-settings/services.rst:110
 #: ../content/administration-area/ticket-settings/signatures.rst:80
 #: ../content/administration-area/ticket-settings/states.rst:152
 #: ../content/administration-area/ticket-settings/templates.rst:130
-#: ../content/administration-area/users-groups-roles/customer-users.rst:139
+#: ../content/administration-area/users-groups-roles/customer-users.rst:141
 #: ../content/administration-area/users-groups-roles/customers.rst:92
 #: ../content/administration-area/users-groups-roles/groups.rst:96
 #: ../content/administration-area/users-groups-roles/roles.rst:85
@@ -1759,8 +1772,8 @@ msgid "This option is available only, if ``CustomerGroupSupport`` setting is ena
 msgstr "Ez a lehetőség csak akkor érhető el, ha a ``CustomerGroupSupport`` beállítás engedélyezve van."
 
 #: ../content/administration-area/communication-notifications/admin-notification.rst:48
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:302
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:388
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:304
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:390
 #: ../content/administration-area/ticket-settings/auto-responses.rst:73
 msgid "Subject \\*"
 msgstr "Tárgy \\*"
@@ -1827,7 +1840,9 @@ msgid "Click on the *Add Notification* button in the left sidebar."
 msgstr "Kattintson az *Értesítés hozzáadása* gombra a bal oldalsávban."
 
 #: ../content/administration-area/communication-notifications/appointment-notifications.rst:33
-msgid "Fill in the required fields as explained in :ref:`Appointment Notification Settings`."
+#, fuzzy
+#| msgid "Fill in the required fields as explained in :ref:`Appointment Notification Settings`."
+msgid "Fill in the required fields as explained in :ref:`appointment-notification-settings`."
 msgstr "Töltse ki a szükséges mezőket, ahogy az :ref:`Appointment Notification Settings` szakaszban le van írva."
 
 #: ../content/administration-area/communication-notifications/appointment-notifications.rst:36
@@ -1839,7 +1854,9 @@ msgid "Click on an appointment notification in the list of appointment notificat
 msgstr "Kattintson egy időpont-értesítésre az időpont-értesítések listájában."
 
 #: ../content/administration-area/communication-notifications/appointment-notifications.rst:39
-msgid "Modify the fields as explained in :ref:`Appointment Notification Settings`."
+#, fuzzy
+#| msgid "Modify the fields as explained in :ref:`Appointment Notification Settings`."
+msgid "Modify the fields as explained in :ref:`appointment-notification-settings`."
 msgstr "Módosítsa a mezőket, ahogy az :ref:`Appointment Notification Settings` szakaszban le van írva."
 
 #: ../content/administration-area/communication-notifications/appointment-notifications.rst:42
@@ -1882,514 +1899,514 @@ msgstr "Kattintson a *Felülírja a meglévő értesítéseket?* jelölőnégyze
 msgid "Click on the *Import Notification configuration* button."
 msgstr "Kattintson az *Értesítés beállítások importálása* gombra."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:66
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:68
 msgid "Appointment Notification Settings"
 msgstr "Időpont-értesítési beállítások"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:73
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:75
 msgid "For an example, see the default appointment reminder notification which is included in a fresh OTOBO installation."
 msgstr "Példaként nézze meg az alapértelmezett időpont emlékeztető értesítést, amelyet egy friss OTOBO telepítés tartalmaz."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:77
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:79
 msgid "Basic Appointment Notification Settings"
 msgstr "Alapvető időpont-értesítési beállítások"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:82
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:84
 msgid "Appointment Notification Settings - Basic"
 msgstr "Időpont-értesítési beállítások – alapvető beállítások"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:91
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:93
 #: ../content/administration-area/communication-notifications/email-addresses.rst:118
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:143
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:87
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:145
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:89
 #: ../content/administration-area/processes-automation/access-control-lists.rst:117
 #: ../content/administration-area/ticket-settings/attachments.rst:80
 #: ../content/administration-area/ticket-settings/auto-responses.rst:115
-#: ../content/administration-area/ticket-settings/queues.rst:210
+#: ../content/administration-area/ticket-settings/queues.rst:212
 #: ../content/administration-area/ticket-settings/salutations.rst:82
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:136
 #: ../content/administration-area/ticket-settings/services.rst:111
 #: ../content/administration-area/ticket-settings/signatures.rst:82
 #: ../content/administration-area/ticket-settings/states.rst:154
 #: ../content/administration-area/ticket-settings/templates.rst:132
-#: ../content/administration-area/users-groups-roles/customer-users.rst:141
+#: ../content/administration-area/users-groups-roles/customer-users.rst:143
 #: ../content/administration-area/users-groups-roles/customers.rst:94
 #: ../content/administration-area/users-groups-roles/groups.rst:98
 #: ../content/administration-area/users-groups-roles/roles.rst:86
 msgid "Comment"
 msgstr "Megjegyzés"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:112
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:108
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:114
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:110
 msgid "Show in agent preferences"
 msgstr "Megjelenítés az ügyintézői beállításokban"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:94
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:90
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:96
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:92
 msgid "Define how the notification should be displayed in agent preferences. The following options are available:"
 msgstr "Határozza meg, hogy az értesítések hogyan jelenjenek meg az ügyintéző beállításaiban. A következő lehetőségek érhetők el:"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:99
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:101
 #: ../content/administration-area/communication-notifications/postmaster-filters.rst:91
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:95
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:97
 msgid "No"
 msgstr "Nem"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:98
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:94
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:100
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:96
 msgid "The notification won't be displayed in agent preferences. The notification is sent to all appropriate agents by the defined method."
 msgstr "Az értesítés nem lesz megjelenítve az ügyintéző beállításaiban. Az értesítés az összes megfelelő ügyintézőnek elküldésre kerül a meghatározott módszerrel."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:103
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:105
 #: ../content/administration-area/communication-notifications/postmaster-filters.rst:95
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:99
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:101
 msgid "Yes"
 msgstr "Igen"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:102
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:98
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:104
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:100
 msgid "The notification will be displayed in agent preferences for selection. The agents may opt-in or opt-out."
 msgstr "Az értesítés meg lesz jelenítve az ügyintéző beállításaiban. Az ügyintézők kiválaszthatják vagy törölhetik a beállítást."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:107
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:103
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:109
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:105
 msgid "Yes, but require at least one active notification method."
 msgstr "Igen, de legalább egy aktív értesítési módszert igényel."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:106
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:102
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:108
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:104
 msgid "The notification will be displayed in agent preferences, but require at least one active notification method. This is annotated by an asterisk next to the name."
 msgstr "Az értesítés meg lesz jelenítve az ügyintéző beállításaiban, de legalább egy bekapcsolt értesítési módszert igényel. Ezt a név mellett csillag magyarázza el."
 
 #: ../content/administration-area/communication-notifications/appointment-notifications.rst:0
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:112
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:114
 msgid "Personal Appointment Notification Settings"
 msgstr "Személyes időpont-értesítési beállítások"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:115
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:111
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:117
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:113
 msgid "Agent preferences tooltip"
 msgstr "Ügyintézői beállítások buboréksúgó"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:115
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:111
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:117
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:113
 msgid "This message will be shown on the agent preferences screen as a tooltip for this notification."
 msgstr "Ez az üzenet egy buboréksúgóként lesz megjelenítve az ügyintézői beállítások képernyőn ennél az értesítésnél."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:123
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:125
 msgid "Appointment Events"
 msgstr "Időpontesemények"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:128
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:130
 msgid "Appointment Notification Settings - Events"
 msgstr "Időpont-értesítési beállítások – események"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:154
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:156
 msgid "Event \\*"
 msgstr "Esemény \\*"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:131
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:133
 msgid "Here you can choose which events will trigger this notification. An additional appointment filter can be applied below to only send for appointments with certain criteria."
 msgstr "Itt választhatja ki, hogy mely események fogják aktiválni ezt az értesítést. Egy további időpontszűrő alkalmazható lent a csak egy bizonyos feltétellel rendelkező időpontoknál történő küldéshez."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:134
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:136
 msgid "Possible events are:"
 msgstr "A lehetséges események:"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:137
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:139
 msgid "``AppointmentCreate``"
 msgstr "``AppointmentCreate``"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:137
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:139
 msgid "Executed after an appointment has been created."
 msgstr "Azután kerül végrehajtásra, ha egy időpontot létrehoztak."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:140
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:142
 msgid "``AppointmentUpdate``"
 msgstr "``AppointmentUpdate``"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:140
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:142
 msgid "Executed after an appointment has been updated."
 msgstr "Azután kerül végrehajtásra, ha egy időpontot frissítettek."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:143
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:145
 msgid "``AppointmentDelete``"
 msgstr "``AppointmentDelete``"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:143
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:145
 msgid "Executed after an appointment has been deleted."
 msgstr "Azután kerül végrehajtásra, ha egy időpontot töröltek."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:147
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:149
 msgid "``AppointmentNotification``"
 msgstr "``AppointmentNotification``"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:146
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:148
 msgid "This is a special appointment event that will be executed by the OTOBO daemon in time. If an appointment contains a date/time value for notifications, as already described in this documentation, and such a notification date is reached, the OTOBO daemon will execute this kind of event for every related appointment separately."
 msgstr "Ez egy különleges időpontesemény, amelyet az OTOBO démon fog végrehajtani a megfelelő időben. Ha az időpont tartalmaz dátum és idő értéket az értesítésekhez, akkor amint az korábban bemutatásra került ebben a dokumentumban, és az adott értesítési dátumot elérte, az OTOBO démon végrehajtja az ilyen fajta eseményt külön-külön minden egyes érintett időpontnál."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:150
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:152
 msgid "``CalendarCreate``"
 msgstr "``CalendarCreate``"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:150
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:152
 msgid "Executed after a calendar has been created."
 msgstr "Azután kerül végrehajtásra, ha egy naptárat létrehoztak."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:154
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:156
 msgid "``CalendarUpdate``"
 msgstr "``CalendarUpdate``"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:153
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:155
 msgid "Executed after a calendar has been updated."
 msgstr "Azután kerül végrehajtásra, ha egy naptárat frissítettek."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:157
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:159
 msgid "Appointment Filter"
 msgstr "Időpont szűrő"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:162
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:164
 msgid "Appointment Notification Settings - Appointment Filter"
 msgstr "Időpont-értesítési beállítások – időpontszűrő"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:164
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:166
 msgid "This widget can optionally be used to narrow the list of appointments by matching configured values:"
 msgstr "Ez a felületei elem opcionálisan használható az időpontok listájának szűkítéséhez, ha azok illeszkednek a beállított értékekre:"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:167
-#: ../content/administration-area/ticket-settings/queues.rst:202
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:169
+#: ../content/administration-area/ticket-settings/queues.rst:204
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:102
 #: ../content/glossary.rst:14
 msgid "Calendar"
 msgstr "Naptár"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:167
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:169
 msgid "Select which calendar the related appointment needs to be part of."
 msgstr "Annak kiválasztása, hogy a kapcsolódó időpontnak mely naptár részének kell lennie."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:170
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:172
 #: ../content/administration-area/processes-automation/process-management.rst:318
 msgid "Title"
 msgstr "Cím"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:170
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:172
 msgid "Filter for a part or complete title of the appointment."
 msgstr "Szűrő az időpont címének egy részéhez vagy a teljes címhez."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:173
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:175
 msgid "Location"
 msgstr "Hely"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:173
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:175
 msgid "Filter for a part or complete location of the appointment."
 msgstr "Szűrő az időpont helyének egy részéhez vagy a teljes helyhez."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:177
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:179
 #: ../content/glossary.rst:61
 msgid "Resource"
 msgstr "Erőforrás"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:176
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:178
 msgid "Choose from a list of teams or resources assigned to the appointments."
 msgstr "Válasszon az időponthoz rendelt csapatok vagy erőforrások listájából."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:180
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:182
 msgid "Appointment Notification Recipients"
 msgstr "Időpont-értesítés címzettjei"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:185
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:187
 msgid "Appointment Notification Settings - Recipients"
 msgstr "Időpont-értesítési beállítások – címzettek"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:193
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:250
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:195
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:252
 msgid "Send to"
 msgstr "Küldés neki"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:188
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:237
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:190
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:239
 msgid "Select which agents should receive the notifications. Possible values are:"
 msgstr "Annak kiválasztása, hogy mely ügyintézőnek kell megkapnia az értesítéseket. A lehetséges értékek:"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:191
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:193
 msgid "Agent (resources), who are selected within the appointment"
 msgstr "Ügyintéző (erőforrások), aki az időponton belül ki lett jelölve"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:192
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:194
 msgid "All agents with (at least) read permission for the appointment (calendar)"
 msgstr "Az összes ügyintéző, akiknek (legalább) olvasási jogosultságuk van az időponthoz (naptárhoz)"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:193
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:195
 msgid "All agents with write permission for the appointment (calendar)"
 msgstr "Az összes ügyintéző, akiknek írási jogosultságuk van az időponthoz (naptárhoz)"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:196
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:253
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:198
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:255
 msgid "Send to these agents"
 msgstr "Küldés ezeknek az ügyintézőknek"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:196
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:253
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:198
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:255
 msgid "One or more agents can be selected who should receive the notifications."
 msgstr "Egy vagy több ügyintéző választható ki, akiknek meg kell kapniuk az értesítéseket."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:199
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:256
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:201
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:258
 msgid "Send to all group members (agents only)"
 msgstr "Küldés az összes csoporttagnak (csak ügyintézőknek)"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:199
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:256
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:201
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:258
 msgid "One or more groups can be selected whom agents should receive the notifications."
 msgstr "Egy vagy több csoport választható ki, amely ügyintézőinek meg kell kapniuk az értesítéseket."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:202
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:259
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:204
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:261
 msgid "Send to all role members"
 msgstr "Küldés az összes szereptagnak"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:202
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:259
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:204
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:261
 msgid "One or more roles can be selected whom agents should receive the notifications."
 msgstr "Egy vagy több szerep választható ki, amely ügyintézőinek meg kell kapniuk az értesítéseket."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:205
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:262
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:207
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:264
 msgid "Send on out of office"
 msgstr "Küldés irodán kívüli állapotban"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:205
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:262
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:207
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:264
 msgid "If this option is checked, the notification will be sent even if the agent is currently out of office."
 msgstr "Ha ez a lehetőség be van jelölve, az értesítés akkor is elküldésre kerül, ha az ügyintéző jelenleg irodán kívül van."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:212
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:269
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:214
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:271
 msgid "Once per day"
 msgstr "Naponta egyszer"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:208
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:210
 msgid "Notify users just once per day about a single appointment using a selected transport. If this is the first notification about an appointment, then the notification will be sent. If a notification was already sent before and this option is checked, the OTOBO daemon will check the time the last notification was sent. If there was no notification sent in the last 24 hours, the notification will be sent again."
 msgstr "A felhasználók értesítése csak egyszer egy nap egy önálló időpontról egy kiválasztott átvitel használatával. Ha ez az első értesítés egy időpontról, akkor az értesítés el lesz küldve. Ha már lett értesítés küldve korábban és ez a beállítás be van jelölve, akkor az OTOBO démon ellenőrzi annak az idejét, amikor az utolsó értesítés el lett küldve. Ha nem lett értesítés küldve az elmúlt 24 órában, akkor az értesítés ismét elküldésre kerül."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:215
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:217
 msgid "Appointment Notification Methods"
 msgstr "Időpont-értesítés módszerei"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:220
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:222
 msgid "Appointment Notification Settings - Notification Methods"
 msgstr "Időpont-értesítési beállítások – értesítési módszerek"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:224
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:314
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:226
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:316
 msgid "Enable this notification method"
 msgstr "Értesítési módszer engedélyezése"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:223
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:313
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:225
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:315
 msgid "Enable or disable this notification method. A notification method can be email, web view or SMS."
 msgstr "Ennek az értesítési módszernek az engedélyezése vagy letiltása. Egy értesítési módszer lehet e-mail, webnézet vagy SMS."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:228
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:230
 msgid "Active by default in agent preferences"
 msgstr "Alapértelmezetten bekapcsolva az ügyintézői beállításokban"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:227
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:229
 msgid "This is the default value for assigned recipient agents who didn't make a choice for this notification in their preferences yet. If the box is enabled, the notification will be sent to such agents."
 msgstr "Ez az alapértelmezett érték az olyan hozzárendelt címzett ügyintézőknél, akik még nem választottak ennél az értesítésnél a beállításaikban. Ha a doboz engedélyezve van, akkor az értesítés el lesz küldve az ilyen ügyintézőknek."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:232
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:318
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:234
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:320
 msgid "Additional recipient email addresses"
 msgstr "További címzett e-mail-címek"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:231
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:317
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:233
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:319
 msgid "Additional recipients can be added here. Use comma or semicolon to separate the email addresses."
 msgstr "További címzettek adhatók meg itt. Használjon vesszőt vagy pontosvesszőt az e-mail-címek elválasztásához."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:235
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:321
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:237
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:323
 msgid "Article visible for customer"
 msgstr "A bejegyzés látható az ügyfélnek"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:235
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:321
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:237
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:323
 msgid "An article will be created if the notification is sent to the customer or an additional email address."
 msgstr "Egy bejegyzés lesz létrehozva, ha az értesítés elküldésre került az ügyfélnek vagy egy további e-mail-címre."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:242
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:328
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:244
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:330
 msgid "Email template"
 msgstr "E-mail sablon"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:238
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:324
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:240
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:326
 msgid "Select which email template should be used for the notification."
 msgstr "Annak kiválasztása, hogy mely e-mail sablont kell használni az értesítésnél."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:242
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:328
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:244
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:330
 msgid "Additional email templates can be added by placing a ``.tt`` file into the folder ``<OTOBO_Home>/Kernel/Output/HTML/Templates/Standard/NotificationEvent/Email/``. See the existing email templates for an example."
 msgstr "További e-mail sablonok adhatók hozzá egy ``.tt`` fájl elhelyezésével az ``<OTOBO_Home>/Kernel/Output/HTML/Templates/Standard/NotificationEvent/Email/`` mappába. Példaként nézze meg a meglévő e-mail sablonokat."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:249
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:335
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:251
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:337
 msgid "Enable email security"
 msgstr "E-mail biztonság engedélyezése"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:245
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:331
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:247
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:333
 msgid "Checking this option will encrypt the notification email."
 msgstr "Ennek a lehetőségnek a bejelölésével titkosítani fogja az értesítés e-mailjét."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:249
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:281
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:335
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:367
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:251
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:283
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:337
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:369
 msgid "To use this feature, :doc:`pgp-keys` or :doc:`s-mime-certificates` need to be enabled."
 msgstr "A funkció használatához a :doc:`pgp-keys` vagy az :doc:`s-mime-certificates` engedélyezése szükséges."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:281
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:367
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:283
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:369
 msgid "Email security level"
 msgstr "E-mail biztonsági szint"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:252
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:338
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:254
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:340
 msgid "If *Enable email security* is checked, then this setting is activated. The following options are available:"
 msgstr "Ha az *E-mail biztonság engedélyezése* be van jelölve, akkor ez a beállítás aktiválva lesz. A következő lehetőségek érhetők el:"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:257
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:343
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:259
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:345
 msgid "PGP sign only"
 msgstr "Csak PGP aláírás"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:256
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:342
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:258
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:344
 msgid "Sign only the notification email with PGP key. If no PGP keys have been added to the system, this option is not visible."
 msgstr "Az értesítés e-mailjének csak aláírása PGP kulccsal. Ha nincsenek PGP kulcsok hozzáadva a rendszerhez, akkor ez a beállítás nem látható."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:261
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:347
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:263
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:349
 msgid "PGP encrypt only"
 msgstr "Csak PGP titkosítás"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:260
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:346
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:262
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:348
 msgid "Encrypt only the notification email with PGP key. If no PGP keys have been added to the system, this option is not visible."
 msgstr "Az értesítés e-mailjének csak titkosítása PGP kulccsal. Ha nincsenek PGP kulcsok hozzáadva a rendszerhez, akkor ez a beállítás nem látható."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:265
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:351
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:267
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:353
 msgid "PGP sign and encrypt"
 msgstr "PGP aláírás és titkosítás"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:264
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:350
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:266
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:352
 msgid "Sign and encrypt the notification email with PGP key. If no PGP keys have been added to the system, this option is not visible."
 msgstr "Az értesítés e-mailjének aláírása és titkosítása PGP kulccsal. Ha nincsenek PGP kulcsok hozzáadva a rendszerhez, akkor ez a beállítás nem látható."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:269
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:355
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:271
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:357
 msgid "SMIME sign only"
 msgstr "Csak S/MIME aláírás"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:268
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:354
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:270
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:356
 msgid "Sign only the notification email with S/MIME certificate. If no S/MIME certificates have been added to the system, this option is not visible."
 msgstr "Az értesítés e-mailjének csak aláírása S/MIME tanúsítvánnyal. Ha nincsenek S/MIME tanúsítványok hozzáadva a rendszerhez, akkor ez a beállítás nem látható."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:273
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:359
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:275
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:361
 msgid "SMIME encrypt only"
 msgstr "Csak S/MIME titkosítás"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:272
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:358
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:274
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:360
 msgid "Encrypt only the notification email with S/MIME certificate. If no S/MIME certificates have been added to the system, this option is not visible."
 msgstr "Az értesítés e-mailjének csak titkosítása S/MIME tanúsítvánnyal. Ha nincsenek S/MIME tanúsítványok hozzáadva a rendszerhez, akkor ez a beállítás nem látható."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:277
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:363
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:279
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:365
 msgid "SMIME sign and encrypt"
 msgstr "S/MIME aláírás és titkosítás"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:276
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:362
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:278
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:364
 msgid "Sign and encrypt the notification email with S/MIME certificate. If no S/MIME certificates have been added to the system, this option is not visible."
 msgstr "Az értesítés e-mailjének aláírása és titkosítása S/MIME tanúsítvánnyal. Ha nincsenek S/MIME tanúsítványok hozzáadva a rendszerhez, akkor ez a beállítás nem látható."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:284
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:370
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:286
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:372
 msgid "If signing key/certificate is missing"
 msgstr "Ha az aláíró kulcs vagy tanúsítvány hiányzik"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:284
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:370
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:286
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:372
 msgid "Select the method, that should be used if signing key or certificate is missing."
 msgstr "Annak a módszernek a kiválasztása, amelyet akkor kell használni, ha aláíró kulcs vagy tanúsítvány hiányzik."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:288
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:374
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:290
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:376
 msgid "If encryption key/certificate is missing:"
 msgstr "Ha a titkosító kulcs vagy tanúsítvány hiányzik:"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:287
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:373
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:289
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:375
 msgid "Select the method, that should be used if encryption key or certificate is missing."
 msgstr "Annak a módszernek a kiválasztása, amelyet akkor kell használni, ha titkosító kulcs vagy tanúsítvány hiányzik."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:291
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:293
 msgid "Appointment Notification Text"
 msgstr "Időpont-értesítés szövege"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:296
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:298
 msgid "Appointment Notification Settings - Notification Text"
 msgstr "Időpont-értesítési beállítások – értesítés szövege"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:298
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:384
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:300
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:386
 msgid "The main content of a notification can be added for each languages with localized subject and body text. It is also possible to define static text content mixed with OTOBO smart tags."
 msgstr "Egy értesítés fő tartalma hozzáadható minden egyes nyelvhez honosított tárggyal és törzsszöveggel. Lehetőség van a statikus szövegtartalom és az OTOBO intelligens címkék együttes használatára is."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:302
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:388
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:304
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:390
 msgid "The localized subject for a specific language."
 msgstr "A honosított tárgy egy adott nyelvhez."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:305
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:391
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:307
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:393
 msgid "Text \\*"
 msgstr "Szöveg \\*"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:305
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:391
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:307
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:393
 msgid "The localized body text for a specific language."
 msgstr "A honosított törzsszöveg egy adott nyelvhez."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:311
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:397
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:313
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:399
 msgid "Add new notification language"
 msgstr "Új értesítési nyelv hozzáadása"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:308
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:394
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:310
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:396
 msgid "Select which languages should be added to create localized notifications. The language of the customer or agent will be used as found in the customer and agent preferences. Secondarily, the system default language will be chosen. The fall back will always be English."
 msgstr "Annak kiválasztása, hogy mely nyelveket kell hozzáadni a honosított értesítések létrehozásához. Az ügyintéző vagy az ügyfél nyelve lesz használva, amely az ügyfél vagy az ügyintéző beállításaiban található. Másodsorban a rendszer nyelve lesz kiválasztva. A tartaléknyelv minden esetben az angol."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:315
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:401
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:317
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:403
 msgid "Deleting a language in ``DefaultUsedLanguages`` setting that already has a notification text here will make the notification text unusable. If a language is not present or enabled on the system, the corresponding notification text could be deleted if it is not needed anymore."
 msgstr "Ha kitöröl egy nyelvet a ``DefaultUsedLanguages`` beállításból, amelyhez létezik értesítési szöveg itt, akkor az használhatatlanná teszi az értesítést. Ha egy nyelv nincs jelen vagy nem érhető el a rendszeren, akkor a megfelelő értesítési szöveg törölhető, ha többé nincs rá szükség."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:320
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:329
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:322
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:331
 msgid "Appointment Notification Variables"
 msgstr "Időpont-értesítési változók"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:322
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:408
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:324
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:410
 #: ../content/administration-area/ticket-settings/auto-responses.rst:120
 #: ../content/administration-area/ticket-settings/salutations.rst:87
 #: ../content/administration-area/ticket-settings/signatures.rst:87
@@ -2397,12 +2414,12 @@ msgstr "Időpont-értesítési változók"
 msgid "Using variables in the text makes it possible to personalize messages. Variables, known as OTOBO tags, are replaced by OTOBO when generating the message. Find a list of available tags stems for this resource at the bottom of both add and edit screens."
 msgstr "A változók használata a szövegben lehetővé teszi az üzenetek személyre szabását. A változókat (vagy más néven OTOBO címkéket) az OTOBO ki fogja cserélni az üzenet előállításakor. Ezen erőforráshoz elérhető címketörzsek mind a hozzáadás, mind a szerkesztés képernyők alján megtalálhatók."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:331
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:333
 msgid "For example, the variable ``<OTOBO_APPOINTMENT_TITLE[20]>`` expands to the first 20 characters of the title allowing a template to include something like the following."
 msgstr "Például az ``<OTOBO_APPOINTMENT_TITLE[20]>`` változó a cím első 20 karakterét jeleníti meg, ha valami ilyesmit ad meg a sablonban."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:337
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:423
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:339
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:425
 #: ../content/administration-area/ticket-settings/auto-responses.rst:135
 #: ../content/administration-area/ticket-settings/salutations.rst:102
 #: ../content/administration-area/ticket-settings/signatures.rst:104
@@ -2535,7 +2552,9 @@ msgid "These addresses are just some examples, and you may have many more. Use t
 msgstr "Ezek a címek csak példák, de akár többel is rendelkezhet. Használja ezeket a csatornákat üzenetek fogadásához és küldéséhez, valamint a levelezőprogramokban is, így valaki gyakran a rossz e-mail-címmel küldi el az üzenetet."
 
 #: ../content/administration-area/communication-notifications/email-addresses.rst:16
-msgid "OTOBO manages as many email addresses for your teams as needed. All your email addresses, whether for sending or receiving, are kept and configured nicely in one place. In the :ref:`queue settings`, the correct address is always chosen preventing that someone working in multiple roles sends an email out with the wrong account."
+#, fuzzy
+#| msgid "OTOBO manages as many email addresses for your teams as needed. All your email addresses, whether for sending or receiving, are kept and configured nicely in one place. In the :ref:`queue settings`, the correct address is always chosen preventing that someone working in multiple roles sends an email out with the wrong account."
+msgid "OTOBO manages as many email addresses for your teams as needed. All your email addresses, whether for sending or receiving, are kept and configured nicely in one place. In the :ref:`queue-settings`, the correct address is always chosen preventing that someone working in multiple roles sends an email out with the wrong account."
 msgstr "Az OTOBO annyi e-mail-címet kezel a csapatnál, amennyi csak szükséges. Az összes e-mail-címe, legyen az küldéshez vagy fogadáshoz, egyetlen helyen van megfelelően nyilván tartva és beállítva. A :ref:`queue settings` szakaszban mindig a megfelelő e-mail-cím lesz kiválasztva, hogy ha valaki több szerepben is dolgozik, akkor megakadályozza, hogy rossz fiókkal küldje el az e-mailt."
 
 #: ../content/administration-area/communication-notifications/email-addresses.rst:20
@@ -2634,7 +2653,9 @@ msgid "The queue, to which the email address will be added as default email addr
 msgstr "A várólista, amelyhez az e-mail-cím hozzá lesz adva alapértelmezett e-mail-címként."
 
 #: ../content/administration-area/communication-notifications/email-addresses.rst:106
-msgid "This setting will apply if the email is distributed via the recipient address. This setting can be overridden by :doc:`postmaster-filters` or in the :ref:`Mail Account Settings` when *Dispatching by selected Queue* is chosen."
+#, fuzzy
+#| msgid "This setting will apply if the email is distributed via the recipient address. This setting can be overridden by :doc:`postmaster-filters` or in the :ref:`Mail Account Settings` when *Dispatching by selected Queue* is chosen."
+msgid "This setting will apply if the email is distributed via the recipient address. This setting can be overridden by :doc:`postmaster-filters` or in the :ref:`mail-account-settings` when *Dispatching by selected Queue* is chosen."
 msgstr "Ez a beállítás akkor lesz alkalmazva, ha az e-mail a címzett címén keresztül kerül terjesztésre. Ezt a beállítást felül lehet bírálni :doc:`postmaster-filters` használatával vagy a :ref:`Mail Account Settings` szakaszban leírtakkal, ha a *Szétválogatás a kiválasztott várólista szerint* van kiválasztva."
 
 #: ../content/administration-area/communication-notifications/email-addresses.rst:115
@@ -3263,7 +3284,9 @@ msgid "These headers must be manually injected into the mail by means not provid
 msgstr "Ezeket a fejléceket kézzel kell beszúrni a levélbe az OTOBO által nem biztosított eszközökkel. Az OTOBO az ``X-OTOBO`` fejléceket csak megbízható forrásoktól fogadja el."
 
 #: ../content/administration-area/communication-notifications/postmaster-filters.rst:217
-msgid "The :ref:`Mail Account Settings` defines the trust level."
+#, fuzzy
+#| msgid "The :ref:`Mail Account Settings` defines the trust level."
+msgid "The :ref:`mail-account-settings` defines the trust level."
 msgstr "A :ref:`Mail Account Settings` határozza meg a megbízható szintet."
 
 #: ../content/administration-area/communication-notifications/postmaster-filters.rst:221
@@ -3382,115 +3405,115 @@ msgstr "Levelezőfiók törlése képernyő"
 msgid "If several mail accounts are added to the system, a filter box is useful to find a particular mail account by just typing to filter."
 msgstr "Ha több levelezőfiók van hozzáadva a rendszerhez, akkor használja a szűrődobozt egy bizonyos levelezőfiók megkereséséhez azáltal, hogy egyszerűen begépeli a nevét a szűrőbe."
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:81
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:83
 msgid "Mail Account Settings"
 msgstr "Levelezőfiók beállításai"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:95
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:97
 #: ../content/administration-area/ticket-settings/auto-responses.rst:103
 #: ../content/administration-area/ticket-settings/templates.rst:111
 msgid "Type \\*"
 msgstr "Típus \\*"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:87
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:89
 msgid "There are different kind of protocols that are used for fetching mail. The following protocols are supported:"
 msgstr "Különböző típusú protokollok léteznek, amelyeket a levél lekéréséhez használnak. A következő protokollok támogatottak:"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:90
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:92
 msgid "IMAP"
 msgstr "IMAP"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:91
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:93
 msgid "IMAPS"
 msgstr "IMAPS"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:92
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:94
 msgid "IMAPTLS"
 msgstr "IMAPTLS"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:93
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:95
 msgid "POP3"
 msgstr "POP3"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:94
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:96
 msgid "POP3S"
 msgstr "POP3S"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:95
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:97
 msgid "POP3TLS"
 msgstr "POP3TLS"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:98
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:100
 #: ../content/administration-area/users-groups-roles/agents.rst:113
-#: ../content/administration-area/users-groups-roles/customer-users.rst:104
+#: ../content/administration-area/users-groups-roles/customer-users.rst:106
 msgid "Username \\*"
 msgstr "Felhasználónév \\*"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:98
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:100
 msgid "The username of the mail account."
 msgstr "A levelezőfiók felhasználóneve."
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:101
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:103
 msgid "Password \\*"
 msgstr "Jelszó \\*"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:101
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:103
 msgid "The password of the mail account."
 msgstr "A levelezőfiók jelszava."
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:106
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:108
 msgid "Host \\*"
 msgstr "Kiszolgáló \\*"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:104
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:106
 msgid "The host name of the mail account. Specify how the current article subject should be dealt with. The following methods are available:"
 msgstr "A levelezőfiók gépneve. Adja meg, hogy az aktuális bejegyzéstárgyat hogyan kell kezelni. A következő módszerek érhetők el:"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:110
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:112
 msgid "IMAP Folder"
 msgstr "IMAP mappa"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:109
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:111
 msgid "The folder in the mail account to be fetched. Other folders remain untouched."
 msgstr "A lekérendő mappa a levelezőfiókban. A többi mappa érintetlen marad."
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:117
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:119
 msgid "Trusted \\*"
 msgstr "Megbízható \\*"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:113
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:115
 msgid "If *Yes* is selected, any ``X-OTOBO`` headers attached to an incoming message are evaluated and executed. Because the ``X-OTOBO`` header can execute some actions in the ticket system, you should set this option to *Yes* only for known senders."
 msgstr "Ha *Igen* van kiválasztva, akkor egy bejövő üzenethez csatolt bármely ``X-OTOBO`` fejléc kiértékelésre és végrehajtásra kerül. Mivel az ``X-OTOBO`` fejléc végrehajthat néhány műveletet a jegyrendszeren, ezért csak az ismert küldőknél kell beállítania ezt a beállítást *Igen* értékre."
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:117
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:119
 msgid "The ``X-OTOBO`` headers are explained in the filter conditions of :doc:`postmaster-filters`."
 msgstr "Az ``X-OTOBO`` fejlécek a :doc:`postmaster-filters` fejezet szűrőfeltételeiben vannak bemutatva."
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:134
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:136
 msgid "Dispatching \\*"
 msgstr "Kézbesítés \\*"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:120
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:122
 msgid "The distribution of incoming messages can be controlled if they need to be sorted by queue or by the content of the *To:* field."
 msgstr "A bejövő üzenetek elosztása szabályozható, ha azokat a várólista vagy a *Címzett:* mező tartalma szerint szükséges szétválogatni."
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:130
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:132
 msgid "Dispatching by email To: field"
 msgstr "Szétválogatás az e-mail címzett mezője szerint"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:123
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:125
 msgid "The system checks if a queue is linked with the address in the *To:* field of the incoming mail. You can link an address to a queue in the :doc:`email-addresses` screen. If the address in the *To:* field is linked with a queue, the new message will be sorted into the linked queue. If no link is found between the address in the *To:* field and any queue, then the message flows into the *Raw* queue in the system, which is the postmaster default queue after a default installation."
 msgstr "A rendszer ellenőrzi, hogy egy várólista össze van-e kapcsolva a bejövő levél *Címzett:* mezőjében lévő címmel. Az :doc:`email-addresses` képernyőn kapcsolhat össze egy címet egy várólistával. Ha a *Címzett:* mezőben lévő cím össze van kapcsolva egy várólistával, akkor az új üzenet a hozzákapcsolt várólistába lesz rendezve. Ha nem található kapcsolat a *Címzett:* mezőben lévő cím és valamely várólista között, akkor az üzenet a rendszeren lévő *Raw* várólistába fog kerülni, amely az alapértelmezett levelezési várólista egy alapértelmezett telepítés után."
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:130
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:132
 msgid "The postmaster default queue can be changed in system configuration setting ``PostmasterDefaultQueue``."
 msgstr "Az alapértelmezett levelezési várólista a ``PostmasterDefaultQueue`` rendszerbeállítási lehetőségben változtatható meg."
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:134
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:136
 msgid "Dispatching by selected Queue"
 msgstr "Szétválogatás a kiválasztott várólista szerint"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:133
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:135
 msgid "All incoming messages will be sorted into the specified queue. The address where the mail was sent to is disregarded in this case."
 msgstr "Az összes bejövő üzenet a megadott várólistába lesz rendezve. Ebben az esetben figyelmen kívül lesz hagyva az a cím, ahová a levél el lett küldve."
 
@@ -3612,7 +3635,9 @@ msgid "To add a ticket notification:"
 msgstr "Egy jegyértesítés hozzáadásához:"
 
 #: ../content/administration-area/communication-notifications/ticket-notifications.rst:25
-msgid "Fill in the required fields as explained in :ref:`Ticket Notification Settings`."
+#, fuzzy
+#| msgid "Fill in the required fields as explained in :ref:`Ticket Notification Settings`."
+msgid "Fill in the required fields as explained in :ref:`ticket-notification-settings`."
 msgstr "Töltse ki a szükséges mezőket, ahogy a :ref:`Ticket Notification Settings` szakaszban le van írva."
 
 #: ../content/administration-area/communication-notifications/ticket-notifications.rst:28
@@ -3624,7 +3649,9 @@ msgid "Click on a ticket notification in the list of ticket notifications."
 msgstr "Kattintson egy jegyértesítésre a jegyértesítések listájában."
 
 #: ../content/administration-area/communication-notifications/ticket-notifications.rst:31
-msgid "Modify the fields as explained in :ref:`Ticket Notification Settings`."
+#, fuzzy
+#| msgid "Modify the fields as explained in :ref:`Ticket Notification Settings`."
+msgid "Modify the fields as explained in :ref:`ticket-notification-settings`."
 msgstr "Módosítsa a mezőket, ahogy a :ref:`Ticket Notification Settings` szakaszban le van írva."
 
 #: ../content/administration-area/communication-notifications/ticket-notifications.rst:34
@@ -3651,358 +3678,358 @@ msgstr "Bizonyos beállítások számszerű azonosítókként kerülnek exportá
 msgid "To import ticket notifications:"
 msgstr "Jegyértesítések importálásához:"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:62
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:64
 msgid "Ticket Notification Settings"
 msgstr "Jegyértesítési beállítások"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:69
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:71
 msgid "For an example, see a default ticket notification which is included in a fresh OTOBO installation."
 msgstr "Példaként nézzen meg egy alapértelmezett jegyértesítést, amelyet egy friss OTOBO telepítés tartalmaz."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:73
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:75
 msgid "Basic Ticket Notification Settings"
 msgstr "Alapvető jegyértesítési beállítások"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:78
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:80
 msgid "Ticket Notification Settings - Basic"
 msgstr "Jegyértesítési beállítások – alapvető beállítások"
 
 #: ../content/administration-area/communication-notifications/ticket-notifications.rst:0
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:108
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:110
 msgid "Personal Ticket Notification Settings"
 msgstr "Személyes jegyértesítési beállítások"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:119
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:121
 msgid "Events"
 msgstr "Események"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:124
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:126
 msgid "Ticket Notification Settings - Events"
 msgstr "Jegyértesítési beállítások – események"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:129
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:131
 msgid "Event"
 msgstr "Esemény"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:127
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:129
 msgid "Here you can choose which events will trigger this notification. An additional ticket filter can be applied below to only send for tickets with certain criteria."
 msgstr "Itt választhatja ki, hogy mely események fogják aktiválni ezt az értesítést. Egy további jegyszűrő alkalmazható lent a csak bizonyos feltétellel rendelkező jegyeknél történő küldéshez."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:132
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:134
 msgid "Ticket Filter [1]_"
 msgstr "Jegyszűrő [1]_"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:137
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:139
 msgid "Ticket Notification Settings - Ticket Filter"
 msgstr "Jegyértesítési beállítások – jegyszűrő"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:139
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:141
 msgid "This widget can optionally be used to narrow the list of tickets by matching configured values:"
 msgstr "Ez a felületei elem opcionálisan használható a jegyek listájának szűkítéséhez, ha azok illeszkednek a beállított értékekre:"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:143
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:145
 msgid "The values in this list can grow as your system grows. The more :doc:`../processes-automation/dynamic-fields` are and features you have in your system, the longer the list will be."
 msgstr "Az ebben a listában lévő értékek a rendszerrel együtt nőhetnek. Minél több :doc:`../processes-automation/dynamic-fields` és funkciók állnak rendelkezésre a rendszeren, annál hosszabb lesz a lista."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:147
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:149
 msgid "State"
 msgstr "Állapot"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:147
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:149
 msgid "Filter for a state of the ticket."
 msgstr "Szűrő a jegy állapotához."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:150
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:152
 msgid "Priority"
 msgstr "Prioritás"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:150
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:152
 msgid "Filter for a priority of the ticket."
 msgstr "Szűrő a jegy prioritásához."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:153
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:155
 msgid "Queue"
 msgstr "Várólista"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:153
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:155
 msgid "Filter for a queue in which the ticket is located."
 msgstr "Szűrő egy várólistához, amelyben a jegy található."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:156
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:158
 msgid "Lock"
 msgstr "Zárolás"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:156
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:158
 msgid "Filter for a lock state of the ticket."
 msgstr "Szűrő a jegy zárolási állapotához."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:159
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:161
 #: ../content/administration-area/customer-interface/customer-ticket-search.rst:7
 msgid "Customer ID"
 msgstr "Ügyfél-azonosító"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:159
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:161
 msgid "Filter for a customer ID of the ticket."
 msgstr "Szűrő a jegy ügyfél-azonosítójához."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:162
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:164
 msgid "Customer User ID"
 msgstr "Ügyfélfelhasználó-azonosító"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:162
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:164
 msgid "Filter for a customer user ID of the ticket."
 msgstr "Szűrő a jegy ügyfélfelhasználó-azonosítójához."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:167
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:169
 #: ../content/administration-area/processes-automation/dynamic-fields.rst:2
 msgid "Dynamic Fields"
 msgstr "Dinamikus mezők"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:165
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:167
 msgid "Filter for some dynamic fields added to the system. For the complete list of dynamic fields see the :doc:`../processes-automation/dynamic-fields` chapter."
 msgstr "Szűrő a rendszerhez hozzáadott néhány dinamikus mezőhöz. A dinamikus mezők teljes listájáért nézze meg a :doc:`../processes-automation/dynamic-fields` fejezetet."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:170
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:172
 msgid "Article Filter [1]_"
 msgstr "Bejegyzésszűrő [1]_"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:175
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:177
 msgid "Ticket Notification Settings - Article Filter"
 msgstr "Jegyértesítési beállítások – bejegyzésszűrő"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:179
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:181
 msgid "This widget works only if ``ArticleCreate`` or ``ArticleSend`` is selected in the *Events* widget."
 msgstr "Ez a felületi elem csak akkor működik, ha ``ArticleCreate`` vagy ``ArticleSend`` lett kiválasztva az *Események* felületi elemben."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:183
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:185
 msgid "Article sender type"
 msgstr "Bejegyzés küldő típus"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:182
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:184
 msgid "Filter for the sender type of the ticket. Possible values are *agent*, *system* or *customer*."
 msgstr "Szűrő a jegy küldőtípusához. A lehetséges értékek: *ügyintéző*, *rendszer* vagy *ügyfél*."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:187
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:189
 msgid "Customer visibility"
 msgstr "Ügyfél láthatóság"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:186
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:188
 msgid "Filter for the customer visibility. Possible values are *Invisible to customer* or *Visible to customer*."
 msgstr "Szűrő az ügyfél láthatósághoz. A lehetséges értékek: *Láthatatlan az ügyfélnek* vagy *Látható az ügyfélnek*."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:191
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:193
 msgid "Communication channel"
 msgstr "Kommunikációs csatorna"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:190
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:192
 msgid "Filter for the communication channel. Possible values are *Chat*, *Email*, *OTOBO*, *Phone* or *SMS*."
 msgstr "Szűrő a kommunikációs csatornákhoz. A lehetséges értékek: *Csevegés*, *E-mail*, *OTOBO*, *Telefon* vagy *SMS*."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:195
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:197
 msgid "Include attachments to notification"
 msgstr "Mellékletek felvétele az értesítésbe"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:194
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:196
 msgid "If *Yes* is selected, attachments will be included to notification. Selecting *No* will not use this feature."
 msgstr "Ha *Igen* lett kiválasztva, akkor a mellékleteket tartalmazni fogja az értesítés. A *Nem* választása nem fogja használni ezt a funkciót."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:198
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:200
 msgid "Attachment Name"
 msgstr "Melléklet neve"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:198
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:200
 msgid "Filter for attachment name."
 msgstr "Szűrő a melléklet nevéhez."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:201
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:203
 msgid "Bcc"
 msgstr "Rejtett másolat"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:201
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:203
 msgid "Filter for blind carbon copy field."
 msgstr "Szűrő a rejtett másolat mezőhöz."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:204
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:206
 msgid "Body"
 msgstr "Törzs"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:204
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:206
 msgid "Filter for body text."
 msgstr "Szűrő a törzs szövegéhez."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:207
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:209
 msgid "Cc"
 msgstr "Másolat"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:207
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:209
 msgid "Filter for carbon copy field."
 msgstr "Szűrő a másolat mezőhöz."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:210
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:212
 msgid "From"
 msgstr "Feladó"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:210
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:212
 msgid "Filter for the sender field."
 msgstr "Szűrő a küldő mezőhöz."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:213
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:215
 msgid "Subject"
 msgstr "Tárgy"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:213
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:215
 msgid "Filter for the subject field."
 msgstr "Szűrő a tárgy mezőhöz."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:216
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:218
 msgid "To"
 msgstr "Címzett"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:216
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:218
 msgid "Filter for the main recipients field."
 msgstr "Szűrő a fő címzettek mezőjéhez."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:219
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:221
 msgid "SMS phone number"
 msgstr "SMS telefonszám"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:219
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:221
 msgid "Filter for an SMS phone number."
 msgstr "Szűrő egy SMS telefonszámhoz."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:222
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:224
 msgid "SMS text"
 msgstr "SMS szöveg"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:222
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:224
 msgid "Filter for the SMS text."
 msgstr "Szűrő az SMS szövegéhez."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:226
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:228
 msgid "SMS transaction number"
 msgstr "SMS tranzakciószám"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:225
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:227
 msgid "Filter for an SMS transaction number."
 msgstr "Szűrő egy SMS tranzakciószámhoz."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:229
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:231
 msgid "Ticket Notification Recipients"
 msgstr "Jegyértesítés címzettjei"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:234
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:236
 msgid "Ticket Notification Settings - Recipients"
 msgstr "Jegyértesítési beállítások – címzettek"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:240
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:242
 msgid "Agent who created the ticket"
 msgstr "Az ügyintéző, aki létrehozta a jegyet"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:241
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:243
 msgid "Agent who is responsible for the ticket"
 msgstr "Az ügyintéző, aki a jegyért felelős"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:242
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:244
 msgid "Agent who owns the ticket"
 msgstr "Az ügyintéző, aki a jegy tulajdonosa"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:243
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:245
 msgid "All agents subscribed to both the ticket's queue and service"
 msgstr "A jegy várólistájára és szolgáltatására is feliratkozott összes ügyintéző"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:244
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:246
 msgid "All agents subscribed to the ticket's queue"
 msgstr "A jegy várólistájára feliratkozott összes ügyintéző"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:245
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:247
 msgid "All agents subscribed to the ticket's service"
 msgstr "A jegy szolgáltatására feliratkozott összes ügyintéző"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:246
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:248
 msgid "All agents watching the ticket"
 msgstr "A jegyet megfigyelő összes ügyintéző"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:247
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:249
 msgid "All agents with write permission for the ticket"
 msgstr "A jegyhez írási jogosultsággal rendelkező összes ügyintéző"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:248
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:250
 msgid "All recipients of the first article"
 msgstr "Az első bejegyzés összes címzettje"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:249
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:251
 msgid "All recipients of the last article"
 msgstr "Az utolsó bejegyzés összes címzettje"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:250
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:252
 msgid "Customer user of the ticket"
 msgstr "A jegy ügyfél-felhasználója"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:265
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:267
 msgid "Notify users just once per day about a single ticket using a selected transport. If this is the first notification about a ticket, then the notification will be sent. If a notification was already sent before and this option is checked, the OTOBO daemon will check the time the last notification was sent. If there was no notification sent in the last 24 hours, the notification will be sent again."
 msgstr "A felhasználók értesítése csak egyszer egy nap egy önálló jegyről egy kiválasztott átvitel használatával. Ha ez az első értesítés egy jegyről, akkor az értesítés el lesz küldve. Ha már lett értesítés küldve korábban és ez a beállítás be van jelölve, akkor az OTOBO démon ellenőrzi annak az idejét, amikor az utolsó értesítés el lett küldve. Ha nem lett értesítés küldve az elmúlt 24 órában, akkor az értesítés ismét elküldésre kerül."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:272
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:274
 msgid "Capability to Send Ticket Notifications Only During Working Hours"
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:274
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:276
 msgid "A new option has been added to the ticket notification settings. Now, within the recipient's section, an additional field named \"Calendar\" is displayed."
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:281
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:283
 #, fuzzy
 msgid "Recipient block configuration"
 msgstr "Beállítás"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:284
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:286
 msgid "This field allows for the selection of whether notifications should be sent to recipients during working hours or outside of them:"
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:286
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:288
 msgid "Selecting the option for working hours will result in notifications being sent only during the established work schedule."
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:292
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:294
 msgid "Option working hours"
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:295
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:297
 msgid "Conversely, choosing the non-working hours option will result in notifications being sent outside of the defined working hours."
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:301
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:303
 msgid "Option outside working hours"
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:305
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:307
 msgid "Ticket Notification Methods"
 msgstr "Jegyértesítési módszerek"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:310
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:312
 msgid "Ticket Notification Settings - Notification Methods"
 msgstr "Jegyértesítési beállítások – értesítési módszerek"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:377
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:379
 msgid "Notification Text"
 msgstr "Értesítési szöveg"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:382
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:384
 msgid "Ticket Notification Settings - Notification Text"
 msgstr "Jegyértesítési beállítások – értesítés szövege"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:406
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:415
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:408
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:417
 msgid "Ticket Notification Variables"
 msgstr "Jegyértesítési változók"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:417
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:419
 #: ../content/administration-area/ticket-settings/auto-responses.rst:129
 #: ../content/administration-area/ticket-settings/templates.rst:146
 msgid "For example, the variable ``<OTOBO_TICKET_TicketNumber>`` expands to the ticket number allowing a template to include something like the following."
 msgstr "Például az ``<OTOBO_TICKET_TicketNumber>`` változó a jegyszámot jeleníti meg, ha valami ilyesmit ad meg a sablonban."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:429
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:431
 msgid "Use of regular expressions as a filter do not work here."
 msgstr "Reguláris kifejezések szűrőként való használata itt nem működik."
 
@@ -7487,7 +7514,9 @@ msgid "Book Ordering - Activities"
 msgstr "Könyvrendelés – tevékenységek"
 
 #: ../content/administration-area/processes-automation/process-management.rst:624
-msgid "In the opened popup screen fill in the *Activity name* field and select *User task activity* from the *Activity type* drop-down."
+#, fuzzy
+#| msgid "In the opened popup screen fill in the *Activity name* field and select *User task activity* from the *Activity type* drop-down."
+msgid "In the opened popup screen fill in the *Activity name* field."
 msgstr "A megnyílt felugró képernyőn töltse ki a *Tevékenység neve* mezőt, és válassza ki a *Felhasználói feladat tevékenység* elemet a *Tevékenység típusa* legördülő listából."
 
 #: ../content/administration-area/processes-automation/process-management.rst:629
@@ -9221,188 +9250,188 @@ msgstr "Várólista-ellenőrzés párbeszédablak"
 msgid "If you change the name of a queue which is used in the system configuration, a validation check will warn you and give you the following options:"
 msgstr "Ha megváltoztatja egy olyan várólista nevét, amelyet a rendszerbeállításban használnak, akkor egy érvényesség-ellenőrzés figyelmeztetni fogja, és a következő lehetőségeket ajánlja fel:"
 
-#: ../content/administration-area/ticket-settings/queues.rst:108
+#: ../content/administration-area/ticket-settings/queues.rst:110
 msgid "Queue Settings"
 msgstr "Várólista beállításai"
 
-#: ../content/administration-area/ticket-settings/queues.rst:120
+#: ../content/administration-area/ticket-settings/queues.rst:122
 msgid "Sub-queue of"
 msgstr "Alvárólistája ennek"
 
-#: ../content/administration-area/ticket-settings/queues.rst:119
+#: ../content/administration-area/ticket-settings/queues.rst:121
 msgid "It is possible to add the new queue under an existing one as sub-queue. This will be displayed as *Parent Queue::Child Queue*."
 msgstr "Lehetőség van egy új várólistát egy meglévő várólista alá hozzáadni alvárólistaként. Ekkor ez *Szülő várólista::Gyermek várólista* formában lesz megjelenítve."
 
-#: ../content/administration-area/ticket-settings/queues.rst:124
+#: ../content/administration-area/ticket-settings/queues.rst:126
 msgid "Group \\*"
 msgstr "Csoport \\*"
 
-#: ../content/administration-area/ticket-settings/queues.rst:123
+#: ../content/administration-area/ticket-settings/queues.rst:125
 msgid "It is possible to limit access to the selected group. The group creates a permission link between the queue and an agent or a customer user."
 msgstr "Lehetőség van a hozzáférés korlátozásához a kijelölt csoportra. A csoport egy jogosultsági hivatkozást hoz létre a várólista és egy ügyintéző vagy egy ügyfél-felhasználó között."
 
-#: ../content/administration-area/ticket-settings/queues.rst:128
+#: ../content/administration-area/ticket-settings/queues.rst:130
 msgid "Unlock timeout minutes"
 msgstr "Feloldási időkorlát perc"
 
-#: ../content/administration-area/ticket-settings/queues.rst:127
+#: ../content/administration-area/ticket-settings/queues.rst:129
 msgid "Any ticket on open, which is locked, in this queue will automatically unlock after the set amount of minutes. The value *0* (default) means tickets in this queue remain locked."
 msgstr "Minden nyitott jegy, amely zárolva van ebben a várólistában, automatikusan feloldásra kerül a megadott perc letelte után. A *0* érték (alapértelmezett) azt jelenti, hogy a jegyek ebben a várólistában zárolva maradnak."
 
-#: ../content/administration-area/ticket-settings/queues.rst:135
+#: ../content/administration-area/ticket-settings/queues.rst:137
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:109
 msgid "Escalation - first response time (minutes)"
 msgstr "Eszkaláció – első válaszidő (perc)"
 
-#: ../content/administration-area/ticket-settings/queues.rst:131
+#: ../content/administration-area/ticket-settings/queues.rst:133
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:105
 msgid "The maximum amount of working time allowed before the agent contacts with the customer."
 msgstr "A megengedett legnagyobb mennyiségű munkaidő, mielőtt az ügyintéző kapcsolatba lép az ügyféllel."
 
-#: ../content/administration-area/ticket-settings/queues.rst:135
+#: ../content/administration-area/ticket-settings/queues.rst:137
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:109
 msgid "First response time will not trigger for an email ticket or telephone ticket created by an agent."
 msgstr "Az első válaszidő nem lesz aktiválva egy olyan e-mail jegynél vagy telefonos jegynél, amelyet egy ügyintéző hozott létre."
 
-#: ../content/administration-area/ticket-settings/queues.rst:138
-#: ../content/administration-area/ticket-settings/queues.rst:144
-#: ../content/administration-area/ticket-settings/queues.rst:155
+#: ../content/administration-area/ticket-settings/queues.rst:140
+#: ../content/administration-area/ticket-settings/queues.rst:146
+#: ../content/administration-area/ticket-settings/queues.rst:157
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:112
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:118
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:128
 msgid "Notify by"
 msgstr "Értesítés"
 
-#: ../content/administration-area/ticket-settings/queues.rst:138
-#: ../content/administration-area/ticket-settings/queues.rst:144
-#: ../content/administration-area/ticket-settings/queues.rst:154
+#: ../content/administration-area/ticket-settings/queues.rst:140
+#: ../content/administration-area/ticket-settings/queues.rst:146
+#: ../content/administration-area/ticket-settings/queues.rst:156
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:112
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:118
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:128
 msgid "Notify before time limit is reached (in percent)."
 msgstr ""
 
-#: ../content/administration-area/ticket-settings/queues.rst:141
+#: ../content/administration-area/ticket-settings/queues.rst:143
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:115
 msgid "Escalation - update time (minutes)"
 msgstr "Eszkaláció – frissítési idő (perc)"
 
-#: ../content/administration-area/ticket-settings/queues.rst:141
+#: ../content/administration-area/ticket-settings/queues.rst:143
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:115
 msgid "The maximum amount of working time allowed between the agent contacts with the customer."
 msgstr "A megengedett legnagyobb mennyiségű munkaidő, miközben az ügyintéző kapcsolatba lép az ügyféllel."
 
-#: ../content/administration-area/ticket-settings/queues.rst:151
+#: ../content/administration-area/ticket-settings/queues.rst:153
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:125
 msgid "Escalation - solution time (minutes)"
 msgstr "Eszkaláció – megoldási idő (perc)"
 
-#: ../content/administration-area/ticket-settings/queues.rst:147
+#: ../content/administration-area/ticket-settings/queues.rst:149
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:121
 msgid "The maximum amount of working time allowed until the ticket is marked as solved."
 msgstr "A megengedett legnagyobb mennyiségű munkaidő, amíg a jegy megoldottként kerül megjelölésre."
 
-#: ../content/administration-area/ticket-settings/queues.rst:151
+#: ../content/administration-area/ticket-settings/queues.rst:153
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:125
 msgid "Solution time will not reset if the ticket is reopened."
 msgstr "A megoldási idő nem lesz visszaállítva, ha a jegyet újranyitják."
 
-#: ../content/administration-area/ticket-settings/queues.rst:172
+#: ../content/administration-area/ticket-settings/queues.rst:174
 msgid "Follow up Option \\*"
 msgstr "Követés beállítás \\*"
 
-#: ../content/administration-area/ticket-settings/queues.rst:158
+#: ../content/administration-area/ticket-settings/queues.rst:160
 msgid "Specify the handling of a follow up on closed tickets. Possible values:"
 msgstr "Egy követő kezelésének meghatározása a lezárt jegyeknél. A lehetséges értékek:"
 
-#: ../content/administration-area/ticket-settings/queues.rst:162
+#: ../content/administration-area/ticket-settings/queues.rst:164
 msgid "new ticket"
 msgstr "új jegy"
 
-#: ../content/administration-area/ticket-settings/queues.rst:162
+#: ../content/administration-area/ticket-settings/queues.rst:164
 msgid "The follow up will create a new ticket."
 msgstr "A követő egy új jegyet fog létrehozni."
 
-#: ../content/administration-area/ticket-settings/queues.rst:165
+#: ../content/administration-area/ticket-settings/queues.rst:167
 msgid "possible"
 msgstr "lehetséges"
 
-#: ../content/administration-area/ticket-settings/queues.rst:165
+#: ../content/administration-area/ticket-settings/queues.rst:167
 msgid "The follow up will reopen the already closed ticket."
 msgstr "A követő újra fogja nyitni a már lezárt jegyet."
 
-#: ../content/administration-area/ticket-settings/queues.rst:168
+#: ../content/administration-area/ticket-settings/queues.rst:170
 msgid "reject"
 msgstr "elutasítás"
 
-#: ../content/administration-area/ticket-settings/queues.rst:168
+#: ../content/administration-area/ticket-settings/queues.rst:170
 msgid "The follow up will be rejected."
 msgstr "A követő el lesz utasítva."
 
-#: ../content/administration-area/ticket-settings/queues.rst:172
+#: ../content/administration-area/ticket-settings/queues.rst:174
 msgid "See :doc:`auto-responses` chapter for more information."
 msgstr "További információkért nézze meg az :doc:`auto-responses` fejezetet."
 
-#: ../content/administration-area/ticket-settings/queues.rst:181
+#: ../content/administration-area/ticket-settings/queues.rst:183
 msgid "Ticket lock after a follow up \\*"
 msgstr "Jegy zárolása egy követés után \\*"
 
-#: ../content/administration-area/ticket-settings/queues.rst:175
+#: ../content/administration-area/ticket-settings/queues.rst:177
 msgid "Only applicable if the *Follow up Option* is set to *possible*. Locks the previously closed ticket, upon reopening, to the last owner. This ensures that a follow up for a ticket is processed by the agent that has previously handled that ticket."
 msgstr "Csak akkor alkalmazható, ha a *Követés beállítás* mező *lehetséges* értékre van állítva. Zárolja a korábban lezárt jegyet az újranyitás után az utolsó tulajdonosnak. Ez biztosítja, hogy egy jegy követőjét az az ügyintéző dolgozza fel, aki korábban kezelte a jegyet."
 
-#: ../content/administration-area/ticket-settings/queues.rst:180
+#: ../content/administration-area/ticket-settings/queues.rst:182
 msgid "This does not take out-of-office into account. Use this setting with care to ensure or in combination with *Unlock timeout minutes*."
 msgstr "Ez nem veszi figyelembe az irodán kívüli állapotot. Óvatosan használja ezt a beállítást, hogy megbizonyosodjon róla, vagy használja a *Feloldási időkorlát perc* beállítással együtt."
 
-#: ../content/administration-area/ticket-settings/queues.rst:189
+#: ../content/administration-area/ticket-settings/queues.rst:191
 msgid "System address \\*"
 msgstr "Rendszercím \\*"
 
-#: ../content/administration-area/ticket-settings/queues.rst:184
+#: ../content/administration-area/ticket-settings/queues.rst:186
 msgid "Select one of the :doc:`../communication-notifications/email-addresses` as the sender identity for this queue."
 msgstr "Válasszon egyet a :doc:`../communication-notifications/email-addresses` közül a várólista küldőjének személyazonosságaként."
 
-#: ../content/administration-area/ticket-settings/queues.rst:188
+#: ../content/administration-area/ticket-settings/queues.rst:190
 msgid "This is an ID in the database. Making changes to the :doc:`../communication-notifications/email-addresses` can have adverse effects here."
 msgstr "Ez egy azonosító az adatbázisban. Az :doc:`../communication-notifications/email-addresses` esetén elvégzett változtatásoknak nem kívánt hatásai lehetnek itt."
 
-#: ../content/administration-area/ticket-settings/queues.rst:192
+#: ../content/administration-area/ticket-settings/queues.rst:194
 msgid "Default sign key"
 msgstr "Alapértelmezett aláíró kulcs"
 
-#: ../content/administration-area/ticket-settings/queues.rst:192
+#: ../content/administration-area/ticket-settings/queues.rst:194
 msgid "This is only active if :doc:`../communication-notifications/pgp-keys` or :doc:`../communication-notifications/s-mime-certificates` is enabled in the :doc:`../administration/system-configuration`. Choose the key to sign emails per default."
 msgstr "Ez csak akkor aktív, ha a :doc:`../communication-notifications/pgp-keys` vagy az :doc:`../communication-notifications/s-mime-certificates` engedélyezve vannak a :doc:`../administration/system-configuration` képernyőn. Válassza ki a kulcsot, amellyel alapértelmezetten aláírja az e-maileket."
 
-#: ../content/administration-area/ticket-settings/queues.rst:195
+#: ../content/administration-area/ticket-settings/queues.rst:197
 #: ../content/administration-area/ticket-settings/salutations.rst:73
 msgid "Salutation \\*"
 msgstr "Megszólítás \\*"
 
-#: ../content/administration-area/ticket-settings/queues.rst:195
+#: ../content/administration-area/ticket-settings/queues.rst:197
 msgid "Select one of the defined :doc:`salutations`."
 msgstr "Válasszon egyet a meghatározott :doc:`salutations` közül."
 
-#: ../content/administration-area/ticket-settings/queues.rst:198
+#: ../content/administration-area/ticket-settings/queues.rst:200
 #: ../content/administration-area/ticket-settings/signatures.rst:73
 msgid "Signature \\*"
 msgstr "Aláírás \\*"
 
-#: ../content/administration-area/ticket-settings/queues.rst:198
+#: ../content/administration-area/ticket-settings/queues.rst:200
 msgid "Select one of the defined :doc:`signatures`."
 msgstr "Válasszon egyet a meghatározott :doc:`signatures` közül."
 
-#: ../content/administration-area/ticket-settings/queues.rst:201
+#: ../content/administration-area/ticket-settings/queues.rst:203
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:101
 msgid "Select the calendar which defines working hours for this queue. Calendars are defined in the :doc:`../administration/system-configuration`."
 msgstr "Válassza ki azt a naptárat, amely meghatározza ennek a várólistának a munkaidejét. A naptárak a :doc:`../administration/system-configuration` képernyőn vannak meghatározva."
 
-#: ../content/administration-area/ticket-settings/queues.rst:212
+#: ../content/administration-area/ticket-settings/queues.rst:214
 msgid "Chat Channel"
 msgstr "Csevegőcsatorna"
 
-#: ../content/administration-area/ticket-settings/queues.rst:213
+#: ../content/administration-area/ticket-settings/queues.rst:215
 msgid "Chat channel that will be used for communication related to the tickets in this queue."
 msgstr "Csevegőcsatorna, amely az ebben a várólistában lévő jegyekkel kapcsolatos kommunikációhoz lesz használva."
 
@@ -9496,7 +9525,9 @@ msgid "Addressing customers must be done in a standardized way. Your customers m
 msgstr "Az ügyfelek megszólítását szabványos módon kell végezni. Az ügyfelek nem mindig külső ügyfelek, akik kevésbé hivatalos üdvözletet igényelnek."
 
 #: ../content/administration-area/ticket-settings/salutations.rst:7
-msgid "OTOBO provides you with the tools needed to create a standardized communication form for any one of your queues. As defined in the :ref:`Queue Settings`: :doc:`salutations`, :doc:`templates`, and :doc:`signatures` are combined to ensure a well formed standardized email communication."
+#, fuzzy
+#| msgid "OTOBO provides you with the tools needed to create a standardized communication form for any one of your queues. As defined in the :ref:`Queue Settings`: :doc:`salutations`, :doc:`templates`, and :doc:`signatures` are combined to ensure a well formed standardized email communication."
+msgid "OTOBO provides you with the tools needed to create a standardized communication form for any one of your queues. As defined in the :ref:`queue-settings`: :doc:`salutations`, :doc:`templates`, and :doc:`signatures` are combined to ensure a well formed standardized email communication."
 msgstr "Az OTOBO biztosítja a szükséges eszközöket egy szabványos kommunikációs forma létrehozásához a várólistái mindegyikénél. Ahogyan azt a :ref:`Queue Settings` meghatározzák: a :doc:`salutations`, a :doc:`templates` és az :doc:`signatures` egyesítve lesznek a jól kialakított szabványosított e-mail kommunikáció biztosításához."
 
 #: ../content/administration-area/ticket-settings/salutations.rst:10
@@ -9817,7 +9848,9 @@ msgid "Corporate identity and team information are essential in each communicati
 msgstr "A vállalati személyazonosság és a csapatinformáció elengedhetetlen minden kommunikációban. Az író alkalmazott neve és egyéb létfontosságú részletek, mint például a lemondó nyilatkozatok, a szükséges információk néhány példája, amelyet mellékelni kell az ügyféllel való kommunikációban."
 
 #: ../content/administration-area/ticket-settings/signatures.rst:7
-msgid "OTOBO provides you with the same tools here, as with :doc:`salutations`, to create a standardized communication form for any one of your queues. As defined in the :ref:`Queue Settings`: :doc:`salutations`, :doc:`templates`, and :doc:`signatures` are combined to ensure a well formed standardized email communication."
+#, fuzzy
+#| msgid "OTOBO provides you with the same tools here, as with :doc:`salutations`, to create a standardized communication form for any one of your queues. As defined in the :ref:`Queue Settings`: :doc:`salutations`, :doc:`templates`, and :doc:`signatures` are combined to ensure a well formed standardized email communication."
+msgid "OTOBO provides you with the same tools here, as with :doc:`salutations`, to create a standardized communication form for any one of your queues. As defined in the :ref:`queue-settings`: :doc:`salutations`, :doc:`templates`, and :doc:`signatures` are combined to ensure a well formed standardized email communication."
 msgstr "Az OTOBO ugyanazokat az eszközöket biztosítja itt is egy szabványos kommunikációs forma létrehozásához a várólistái mindegyikénél, mint a :doc:`salutations` esetén. Ahogyan azt a :ref:`Queue Settings` meghatározzák: a :doc:`salutations`, a :doc:`templates` és az :doc:`signatures` egyesítve lesznek a jól kialakított szabványosított e-mail kommunikáció biztosításához."
 
 #: ../content/administration-area/ticket-settings/signatures.rst:10
@@ -10751,22 +10784,22 @@ msgid "Agent Settings"
 msgstr "Ügyintéző beállításai"
 
 #: ../content/administration-area/users-groups-roles/agents.rst:95
-#: ../content/administration-area/users-groups-roles/customer-users.rst:92
+#: ../content/administration-area/users-groups-roles/customer-users.rst:94
 msgid "These are the default fields available for the internal database table."
 msgstr "Ezek a belső adatbázistáblánál elérhető alapértelmezett mezők."
 
 #: ../content/administration-area/users-groups-roles/agents.rst:98
-#: ../content/administration-area/users-groups-roles/customer-users.rst:95
+#: ../content/administration-area/users-groups-roles/customer-users.rst:97
 msgid "Title or salutation"
 msgstr "Titulus vagy megszólítás"
 
 #: ../content/administration-area/users-groups-roles/agents.rst:98
-#: ../content/administration-area/users-groups-roles/customer-users.rst:95
+#: ../content/administration-area/users-groups-roles/customer-users.rst:97
 msgid "Some name prefix can be added here like *Mr.*, *Dr.*, *Jr.*, etc."
 msgstr "Valamilyen név előtag adható meg itt, mint például *Mr.*, *Dr.*, *Ifj.*, stb."
 
 #: ../content/administration-area/users-groups-roles/agents.rst:101
-#: ../content/administration-area/users-groups-roles/customer-users.rst:98
+#: ../content/administration-area/users-groups-roles/customer-users.rst:100
 msgid "Firstname \\*"
 msgstr "Keresztnév \\*"
 
@@ -10775,7 +10808,7 @@ msgid "The first name of the agent."
 msgstr "Az ügyintéző keresztneve."
 
 #: ../content/administration-area/users-groups-roles/agents.rst:110
-#: ../content/administration-area/users-groups-roles/customer-users.rst:101
+#: ../content/administration-area/users-groups-roles/customer-users.rst:103
 msgid "Lastname \\*"
 msgstr "Vezetéknév \\*"
 
@@ -10794,7 +10827,7 @@ msgid "The username of the agent to login to the system."
 msgstr "Az ügyintéző felhasználóneve a rendszerre történő bejelentkezéshez."
 
 #: ../content/administration-area/users-groups-roles/agents.rst:117
-#: ../content/administration-area/users-groups-roles/customer-users.rst:108
+#: ../content/administration-area/users-groups-roles/customer-users.rst:110
 #: ../content/how-tos/migrate-email-oauth2-from-11-0-to-11-1.rst:85
 msgid "Password"
 msgstr "Jelszó"
@@ -10804,7 +10837,7 @@ msgid "The password of the agent. This will be auto-generated if left empty."
 msgstr "Az ügyintéző jelszava. Automatikusan lesz előállítva, ha üresen marad."
 
 #: ../content/administration-area/users-groups-roles/agents.rst:126
-#: ../content/administration-area/users-groups-roles/customer-users.rst:111
+#: ../content/administration-area/users-groups-roles/customer-users.rst:113
 msgid "Email \\*"
 msgstr "E-mail \\*"
 
@@ -10813,11 +10846,13 @@ msgid "The email address of the agent."
 msgstr "Az ügyintéző e-mail-címe."
 
 #: ../content/administration-area/users-groups-roles/agents.rst:124
-msgid "The email syntax and validity of an available MX record could prevent you from submitting this form. For some systems it may be acceptable to turn off these checks. See the :ref:`Agent Configuration Options`."
+#, fuzzy
+#| msgid "The email syntax and validity of an available MX record could prevent you from submitting this form. For some systems it may be acceptable to turn off these checks. See the :ref:`Agent Configuration Options`."
+msgid "The email syntax and validity of an available MX record could prevent you from submitting this form. For some systems it may be acceptable to turn off these checks. See the :ref:`agent-configuration-options`."
 msgstr "Az e-mail szintaxisa és az elérhető MX-rekord érvényessége megakadályozhatja az űrlap elküldésében. Néhány rendszernél elfogadható lehet ezeknek az ellenőrzéseknek a kikapcsolása. Nézze meg az :ref:`Agent Configuration Options` szakaszt."
 
 #: ../content/administration-area/users-groups-roles/agents.rst:129
-#: ../content/administration-area/users-groups-roles/customer-users.rst:124
+#: ../content/administration-area/users-groups-roles/customer-users.rst:126
 msgid "Mobile"
 msgstr "Mobiltelefon"
 
@@ -10833,136 +10868,142 @@ msgstr "Ügyintézői háttérprogram források"
 msgid "Agents can be read and synchronized from an Active Directory® or LDAP server."
 msgstr "Az ügyintézők beolvashatók és szinkronizálhatók Active Directory® vagy LDAP kiszolgáló használatával."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:142
+#: ../content/administration-area/users-groups-roles/agents.rst:144
 msgid "Agent Authentication Back End"
 msgstr "Ügyintézői hitelesítő háttérprogram"
 
-#: ../content/administration-area/users-groups-roles/agents.rst:144
+#: ../content/administration-area/users-groups-roles/agents.rst:146
 msgid "The users table houses your agent data per default. You may attach a directory server (LDAP/Active Directory) to your installation for authentication. To achieve this copy the following block from the ``Defaults.pm`` and paste it into the ``Config.pm``."
 msgstr "Alapértelmezetten a felhasználók tábla tárolja az ügyintéző adatait. A hitelesítéshez csatolhat egy könyvtárkiszolgálót (LDAP vagy Active Directory) a telepítéséhez. Ehhez másolja le a következő blokkot a ``Defaults.pm`` fájlból, és illessze be a ``Config.pm`` fájlba."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:207
-#: ../content/administration-area/users-groups-roles/agents.rst:341
+#: ../content/administration-area/users-groups-roles/agents.rst:209
+#: ../content/administration-area/users-groups-roles/agents.rst:347
 msgid "The minimum required to connect to a directory server is:"
 msgstr "A minimum követelmény egy könyvtárkiszolgálóhoz történő csatlakozáshoz:"
 
-#: ../content/administration-area/users-groups-roles/agents.rst:217
-#: ../content/administration-area/users-groups-roles/agents.rst:351
+#: ../content/administration-area/users-groups-roles/agents.rst:219
+#: ../content/administration-area/users-groups-roles/agents.rst:357
 msgid "``Host``"
 msgstr "``Host``"
 
-#: ../content/administration-area/users-groups-roles/agents.rst:217
-#: ../content/administration-area/users-groups-roles/agents.rst:351
+#: ../content/administration-area/users-groups-roles/agents.rst:219
+#: ../content/administration-area/users-groups-roles/agents.rst:357
 msgid "The DNS name or IP of your directory server."
 msgstr "A könyvtárkiszolgáló DNS-neve vagy IP-címe."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:220
-#: ../content/administration-area/users-groups-roles/agents.rst:354
+#: ../content/administration-area/users-groups-roles/agents.rst:222
+#: ../content/administration-area/users-groups-roles/agents.rst:360
 msgid "``BaseDN``"
 msgstr "``BaseDN``"
 
-#: ../content/administration-area/users-groups-roles/agents.rst:220
-#: ../content/administration-area/users-groups-roles/agents.rst:354
+#: ../content/administration-area/users-groups-roles/agents.rst:222
+#: ../content/administration-area/users-groups-roles/agents.rst:360
 msgid "The starting point in your directory tree."
 msgstr "A kezdőpont a könyvtárfában."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:227
-#: ../content/administration-area/users-groups-roles/agents.rst:361
+#: ../content/administration-area/users-groups-roles/agents.rst:229
+#: ../content/administration-area/users-groups-roles/agents.rst:367
 msgid "``UID``"
 msgstr "``UID``"
 
-#: ../content/administration-area/users-groups-roles/agents.rst:223
-#: ../content/administration-area/users-groups-roles/agents.rst:357
+#: ../content/administration-area/users-groups-roles/agents.rst:225
+#: ../content/administration-area/users-groups-roles/agents.rst:363
 msgid "The attribute used for login and identification."
 msgstr "A bejelentkezéshez és azonosításhoz használt attribútum."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:227
-#: ../content/administration-area/users-groups-roles/agents.rst:361
+#: ../content/administration-area/users-groups-roles/agents.rst:229
+#: ../content/administration-area/users-groups-roles/agents.rst:367
 msgid "This is ``sAMAccountName`` for an Active Directory."
 msgstr "Ez a ``sAMAccountName`` egy Active Directory használatakor."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:229
-#: ../content/administration-area/users-groups-roles/agents.rst:256
+#: ../content/administration-area/users-groups-roles/agents.rst:231
+#: ../content/administration-area/users-groups-roles/agents.rst:258
 msgid "To use multiple back ends, add an additional section of the example code to the ``Config.pm``. Please make sure to add a numeric value [1-9] to all settings to indicate which settings belong to which back end."
 msgstr "Több háttérprogram használatához adja hozzá a példakód szakaszát újra a ``Config.pm`` fájlhoz. Győződjön meg arról, hogy hozzáadott-e egy számszerű értéket [1-9] az összes beállításhoz, hogy jelezze, mely beállítások mely háttérprogramhoz tartoznak."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:247
+#: ../content/administration-area/users-groups-roles/agents.rst:249
 msgid "All back ends will are used in succession. The UID must be unique to all back ends, otherwise some side effects may occur."
 msgstr "Az összes háttérprogram sorrendben lesz használva. Az UID értékének egyedinek kell lennie az összes háttérprogramnál, különben mellékhatások fordulhatnak elő."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:250
-msgid "To synchronize with a specific directory server (see :ref:`Agent User Data` below), you must add the appropriate setting to your :ref:`Agent Authentication Back End`. To achieve this copy the following block from the ``Defaults.pm`` and paste it into the ``Config.pm``."
+#: ../content/administration-area/users-groups-roles/agents.rst:252
+#, fuzzy
+#| msgid "To synchronize with a specific directory server (see :ref:`Agent User Data` below), you must add the appropriate setting to your :ref:`Agent Authentication Back End`. To achieve this copy the following block from the ``Defaults.pm`` and paste it into the ``Config.pm``."
+msgid "To synchronize with a specific directory server (see :ref:`agent-user-data` below), you must add the appropriate setting to your :ref:`agent-authentication-back-end`. To achieve this copy the following block from the ``Defaults.pm`` and paste it into the ``Config.pm``."
 msgstr "Egy bizonyos könyvtárkiszolgálóval történő szinkronizáláshoz (lásd az :ref:`Agent User Data` szakaszt alább) hozzá kell adnia a megfelelő beállítást az :ref:`Agent Authentication Back End` beállításához. Ehhez másolja le a következő blokkot a ``Defaults.pm`` fájlból, és illessze be a ``Config.pm`` fájlba."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:262
-msgid "Reuse of an :ref:`Agent Synchronization Back End` is also possible."
+#: ../content/administration-area/users-groups-roles/agents.rst:264
+#, fuzzy
+#| msgid "Reuse of an :ref:`Agent Synchronization Back End` is also possible."
+msgid "Reuse of an :ref:`agent-synchronization-back-end` is also possible."
 msgstr "Egy :ref:`Agent Synchronization Back End` újrahasználata is lehetséges."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:269
+#: ../content/administration-area/users-groups-roles/agents.rst:271
 msgid "External Authentication with ``HTTPBasicAuth``"
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/agents.rst:271
+#: ../content/administration-area/users-groups-roles/agents.rst:273
 msgid "External authentication (e.g. Kerberos or LDAP based) can optionally be configured outside of OTOBO. Examples may include configuring NGINX to handle authentication and pass the user identity on to OTOBO. Two sources for passing the external user identity to OTOBO are supported using the ``HTTPBasicAuth`` authentication module:"
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/agents.rst:275
+#: ../content/administration-area/users-groups-roles/agents.rst:277
 msgid "The PSGI variable ``REMOTE_USER``. It is set by the web server itself after it has authenticated the request (e.g., Apache with ``mod_auth_gssapi`` in CGI, FCGI or ``mod_perl`` mode). A HTTP client can not supply this value, so it is always trusted."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/agents.rst:279
+#: ../content/administration-area/users-groups-roles/agents.rst:281
 msgid "The HTTP header ``Remote-User``. This is the only way a reverse proxy (e.g., NGINX, Apache ``mod_proxy``, or Traefik) can forward the identity of the requester. Because any HTTP client is able to set this header, it is ignored unless *BOTH* of the following are configured in ``Config.pm``:"
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/agents.rst:291
+#: ../content/administration-area/users-groups-roles/agents.rst:293
 msgid "The proxy *MUST* also remove any client supplied ``Remote-User`` header before adding its own. See ``scripts/nginx/templates/otobo_nginx-kerberos.conf.template`` and  ``scripts/apache2-httpd*.include.conf`` in `OTOBO on GitHub <https://github.com/RotherOSS/otobo>`_ for examples."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/agents.rst:296
+#: ../content/administration-area/users-groups-roles/agents.rst:300
 msgid "Agent Synchronization Back End"
 msgstr "Ügyintézői szinkronizációs háttérprogram"
 
-#: ../content/administration-area/users-groups-roles/agents.rst:298
+#: ../content/administration-area/users-groups-roles/agents.rst:302
 msgid "It is advisable to synchronize the agent data so that agents need not be manually added to the users table prior to authorization. Additionally, groups and roles can be added automatically using security objects of the directory server."
 msgstr "Ajánlott az ügyintézői adatok szinkronizálása, azért hogy az ügyintézőket ne kelljen kézzel hozzáadni a felhasználók táblájához az engedélyezés előtt. Ezenkívül a könyvtárkiszolgáló biztonsági objektumainak használatával csoportok és szerepek is automatikusan hozzáadhatók."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:303
+#: ../content/administration-area/users-groups-roles/agents.rst:309
 msgid "Agent User Data"
 msgstr "Ügyintézői felhasználó-adatok"
 
-#: ../content/administration-area/users-groups-roles/agents.rst:305
+#: ../content/administration-area/users-groups-roles/agents.rst:311
 msgid "Syncing user data upon login. To achieve this copy the following block from the ``Defaults.pm`` and paste it into the ``Config.pm``."
 msgstr "Felhasználói adatok szinkronizálása bejelentkezéskor. Ehhez másolja le a következő blokkot a ``Defaults.pm`` fájlból, és illessze be a ``Config.pm`` fájlba."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:365
-msgid "Multiple :ref:`Agent Synchronization Back End` blocks can be used. Please make sure to add a numeric value [1-9] to all settings to indicate which settings belong to which back end. Each ``AuthSyncModule`` must be explicitly used in an :ref:`Agent Authentication Back End`."
+#: ../content/administration-area/users-groups-roles/agents.rst:371
+#, fuzzy
+#| msgid "Multiple :ref:`Agent Synchronization Back End` blocks can be used. Please make sure to add a numeric value [1-9] to all settings to indicate which settings belong to which back end. Each ``AuthSyncModule`` must be explicitly used in an :ref:`Agent Authentication Back End`."
+msgid "Multiple :ref:`agent-synchronization-back-end` blocks can be used. Please make sure to add a numeric value [1-9] to all settings to indicate which settings belong to which back end. Each ``AuthSyncModule`` must be explicitly used in an :ref:`agent-authentication-back-end`."
 msgstr "Több :ref:`Agent Synchronization Back End` blokk is használható. Győződjön meg arról, hogy hozzáadott-e egy számszerű értéket [1-9] az összes beállításhoz, hogy jelezze, mely beállítások mely háttérprogramhoz tartoznak. Minden egyes ``AuthSyncModule`` beállítást kifejezetten használni kell egy :ref:`Agent Authentication Back End` beállításnál."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:371
+#: ../content/administration-area/users-groups-roles/agents.rst:377
 msgid "Agent Group Data"
 msgstr "Ügyintézői csoportadatok"
 
-#: ../content/administration-area/users-groups-roles/agents.rst:373
+#: ../content/administration-area/users-groups-roles/agents.rst:379
 msgid "It is possible to use security objects to synchronize users to OTOBO groups. To achieve this copy the following block from the ``Defaults.pm`` and paste it into the ``Config.pm``."
 msgstr "Lehetőség van biztonsági objektumok használatára a felhasználók és az OTOBO csoportok szinkronizálásához. Ehhez másolja le a következő blokkot a ``Defaults.pm`` fájlból, és illessze be a ``Config.pm`` fájlba."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:378
+#: ../content/administration-area/users-groups-roles/agents.rst:384
 msgid ":doc:`groups` must be available in OTOBO to use this feature."
 msgstr "A :doc:`groups` elérhetővé tétele szükséges az OTOBO-ban a funkció használatához."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:382
+#: ../content/administration-area/users-groups-roles/agents.rst:388
 msgid "Agent Role Data"
 msgstr "Ügyintézői szerepadatok"
 
-#: ../content/administration-area/users-groups-roles/agents.rst:384
+#: ../content/administration-area/users-groups-roles/agents.rst:390
 msgid "It is possible to use security objects to synchronize users to OTOBO roles. To achieve this copy the following block from the ``Defaults.pm`` and paste it into the ``Config.pm``."
 msgstr "Lehetőség van biztonsági objektumok használatára a felhasználók és az OTOBO szerepek szinkronizálásához. Ehhez másolja le a következő blokkot a ``Defaults.pm`` fájlból, és illessze be a ``Config.pm`` fájlba."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:389
+#: ../content/administration-area/users-groups-roles/agents.rst:395
 msgid ":doc:`roles` must be available in OTOBO to use this feature."
 msgstr "A :doc:`roles` elérhetővé tétele szükséges az OTOBO-ban a funkció használatához."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:393
+#: ../content/administration-area/users-groups-roles/agents.rst:401
 msgid "Agent Configuration Options"
 msgstr "Ügyintéző beállítási lehetőségei"
 
@@ -11388,274 +11429,274 @@ msgstr "Tényleges jogosultságok az ügyfél-felhasználónál felületi elem"
 msgid ":doc:`customer-users-groups` needs to be enabled to use this feature."
 msgstr "Az :doc:`customer-users-groups` engedélyezése szükséges a funkció használatához."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:85
+#: ../content/administration-area/users-groups-roles/customer-users.rst:87
 msgid "Customer User Settings"
 msgstr "Ügyfél-felhasználó beállításai"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:98
+#: ../content/administration-area/users-groups-roles/customer-users.rst:100
 msgid "The first name of the customer user."
 msgstr "Az ügyfél-felhasználó keresztneve."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:101
+#: ../content/administration-area/users-groups-roles/customer-users.rst:103
 msgid "The last name of the customer user."
 msgstr "Az ügyfél-felhasználó vezetékneve."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:104
+#: ../content/administration-area/users-groups-roles/customer-users.rst:106
 msgid "The username of the customer user to login to the system."
 msgstr "Az ügyfél-felhasználó felhasználóneve a rendszerre történő bejelentkezéshez."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:107
+#: ../content/administration-area/users-groups-roles/customer-users.rst:109
 msgid "The password of the customer user. This will be auto-generated if left empty."
 msgstr "Az ügyfél-felhasználó jelszava. Automatikusan lesz előállítva, ha üresen marad."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:111
+#: ../content/administration-area/users-groups-roles/customer-users.rst:113
 msgid "The email address of the customer user."
 msgstr "Az ügyfél-felhasználó e-mail-címe."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:115
+#: ../content/administration-area/users-groups-roles/customer-users.rst:117
 msgid "CustomerID \\*"
 msgstr "Ügyfél-azonosító \\*"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:114
+#: ../content/administration-area/users-groups-roles/customer-users.rst:116
 msgid "The ID of the customer company the customer user belongs to. Select a customer from the list of :doc:`customers`."
 msgstr "Az ügyfél-vállalat azonosítója, amelyhez az ügyfél-felhasználó tartozik. Válasszon egy ügyfelet az :doc:`customers` listájából."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:118
+#: ../content/administration-area/users-groups-roles/customer-users.rst:120
 msgid "Phone"
 msgstr "Telefon"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:118
+#: ../content/administration-area/users-groups-roles/customer-users.rst:120
 msgid "The phone number of the customer user."
 msgstr "Az ügyfél-felhasználó telefonszáma."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:121
+#: ../content/administration-area/users-groups-roles/customer-users.rst:123
 msgid "Fax"
 msgstr "Fax"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:121
+#: ../content/administration-area/users-groups-roles/customer-users.rst:123
 msgid "The fax number of the customer user."
 msgstr "Az ügyfél-felhasználó faxszáma."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:124
+#: ../content/administration-area/users-groups-roles/customer-users.rst:126
 msgid "The cellphone number of the customer user."
 msgstr "Az ügyfél-felhasználó mobiltelefonszáma."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:127
+#: ../content/administration-area/users-groups-roles/customer-users.rst:129
 #: ../content/administration-area/users-groups-roles/customers.rst:76
 msgid "Street"
 msgstr "Utca"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:127
+#: ../content/administration-area/users-groups-roles/customer-users.rst:129
 #: ../content/administration-area/users-groups-roles/customers.rst:76
 msgid "The street name of the customer."
 msgstr "Az ügyfél utcaneve."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:130
+#: ../content/administration-area/users-groups-roles/customer-users.rst:132
 #: ../content/administration-area/users-groups-roles/customers.rst:79
 msgid "Zip"
 msgstr "Irányítószám"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:130
+#: ../content/administration-area/users-groups-roles/customer-users.rst:132
 #: ../content/administration-area/users-groups-roles/customers.rst:79
 msgid "The zip code of the customer."
 msgstr "Az ügyfél postai irányítószáma."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:133
+#: ../content/administration-area/users-groups-roles/customer-users.rst:135
 #: ../content/administration-area/users-groups-roles/customers.rst:82
 msgid "City"
 msgstr "Város"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:133
+#: ../content/administration-area/users-groups-roles/customer-users.rst:135
 #: ../content/administration-area/users-groups-roles/customers.rst:82
 msgid "The headquarter city of the customer."
 msgstr "Az ügyfél székhelyének települése."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:136
+#: ../content/administration-area/users-groups-roles/customer-users.rst:138
 #: ../content/administration-area/users-groups-roles/customers.rst:86
 msgid "Country"
 msgstr "Ország"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:136
+#: ../content/administration-area/users-groups-roles/customer-users.rst:138
 msgid "The country of the customer user."
 msgstr "Az ügyfél-felhasználó országa."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:146
+#: ../content/administration-area/users-groups-roles/customer-users.rst:148
 #: ../content/administration-area/users-groups-roles/customers.rst:98
 msgid "Valid \\*"
 msgstr "Érvényes \\*"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:150
+#: ../content/administration-area/users-groups-roles/customer-users.rst:152
 msgid "It is possible to assign multiple customers to customer users via the :doc:`customer-users-customers` screen."
 msgstr "Lehetőség van több ügyfelet rendelni az ügyfél-felhasználókhoz az :doc:`customer-users-customers` képernyőn keresztül."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:154
+#: ../content/administration-area/users-groups-roles/customer-users.rst:156
 msgid "Customer User Back Ends"
 msgstr "Ügyfél-felhasználói háttérprogramok"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:156
+#: ../content/administration-area/users-groups-roles/customer-users.rst:158
 msgid "The system works with many customer user data attributes such as username, email address, phone number, etc. These attributes are displayed in both the agent and the external interface, and also used for the authentication of customer users."
 msgstr "A rendszer számos ügyfél-felhasználói adatattribútummal dolgozik, mint például felhasználónév, e-mail-cím, telefonszám, stb. Ezek az attribútumok mind az ügyintézői, mind a külső felületen megjelennek, és az ügyfél-felhasználók hitelesítéséhez is használják."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:159
+#: ../content/administration-area/users-groups-roles/customer-users.rst:161
 msgid "Customer data used or displayed within the system is highly customizable. The user login and the email address are always needed for customer authentication."
 msgstr "A rendszeren belül használt vagy megjelenített ügyféladatok nagymértékben személyre szabhatók. A felhasználó bejelentkezési nevére és e-mail-címére mindig szükség van az ügyfél hitelesítéséhez."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:162
+#: ../content/administration-area/users-groups-roles/customer-users.rst:164
 msgid "You can use two types of customer back end: database or LDAP. If you already have another customer back end (e.g. SAP), it is possible to write a module that uses it."
 msgstr "Kétféle típusú ügyfél-háttérprogramot használhat: adatbázis vagy LDAP. Ha már van egy másik ügyfél-háttérprogramja (például SAP), akkor lehetséges egy olyan modul írása, amely azt használja."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:165
+#: ../content/administration-area/users-groups-roles/customer-users.rst:167
 msgid "The administrator interface does not support the configuration of external back ends. Administrators need to edit the file ``Kernel/Config.pm`` by copying and pasting code snippets from ``Kernel/Config/Defaults.pm`` manually."
 msgstr "Az adminisztrátori felület nem támogatja a külső háttérprogramok beállítását. Az adminisztrátoroknak kézzel kell a ``Kernel/Config.pm`` fájlt szerkeszteniük a ``Kernel/Config/Defaults.pm`` fájlból történő kódrészletek másolásával és beillesztésével."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:170
+#: ../content/administration-area/users-groups-roles/customer-users.rst:172
 msgid "Do not modify the file ``Kernel/Config/Defaults.pm``, it will be overwritten after upgrading the system! Copy and paste the code snippets into ``Kernel/Config.pm`` instead."
 msgstr "Ne módosítsa a ``Kernel/Config/Defaults.pm`` fájlt, mert a rendszer frissítése után felül lesz írva! Ehelyett inkább másolja le és illessze be a kódrészleteket a ``Kernel/Config.pm`` fájlba."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:174
+#: ../content/administration-area/users-groups-roles/customer-users.rst:176
 msgid "Database"
 msgstr "Adatbázis"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:176
+#: ../content/administration-area/users-groups-roles/customer-users.rst:178
 msgid "This is the default customer user back end for new installations. The example below shows the configuration of a database customer back end, which uses customer user data stored in the database table ``customer_user``."
 msgstr "Ez az alapértelmezett ügyfél-felhasználói háttérprogram az új telepítéseknél. A lenti példa egy olyan adatbázis ügyfél-háttérprogram beállítását mutatja be, amely a ``customer_user`` adatbázis-táblában tárolt ügyfél-felhasználói adatokat használja."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:297
+#: ../content/administration-area/users-groups-roles/customer-users.rst:299
 msgid "If you want to customize the customer user data, change the columns or add new ones to the ``customer_user`` table in the database."
 msgstr "Ha személyre szeretné szabni az ügyfél-felhasználói adatokat, akkor változtassa meg az oszlopokat vagy adjon hozzá újakat az adatbázisban lévő ``customer_user`` táblához."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:299
+#: ../content/administration-area/users-groups-roles/customer-users.rst:301
 msgid "For example, to add a new field for room number:"
 msgstr "Például egy új mező hozzáadásához a szobaszám esetén:"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:301
+#: ../content/administration-area/users-groups-roles/customer-users.rst:303
 msgid "Add a new column ``room`` to table ``customer_user``."
 msgstr "Adjon hozzá egy új ``room`` oszlopot a ``customer_user`` táblához."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:303
+#: ../content/administration-area/users-groups-roles/customer-users.rst:305
 msgid "MySQL or MariaDB:"
 msgstr "MySQL vagy MariaDB:"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:309
+#: ../content/administration-area/users-groups-roles/customer-users.rst:311
 msgid "PostgreSQL (from the ``/opt/otobo`` directory):"
 msgstr "PostgreSQL (az ``/opt/otobo`` könyvtárból):"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:315
-#: ../content/administration-area/users-groups-roles/customer-users.rst:421
+#: ../content/administration-area/users-groups-roles/customer-users.rst:317
+#: ../content/administration-area/users-groups-roles/customer-users.rst:423
 msgid "Copy the ``$Self->{CustomerUser}`` section from ``Kernel/Config/Defaults.pm`` into ``Kernel/Config.pm``."
 msgstr "Másolja át a ``$Self->{CustomerUser}`` szakaszt a ``Kernel/Config/Defaults.pm`` fájlból a ``Kernel/Config.pm`` fájlba."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:316
+#: ../content/administration-area/users-groups-roles/customer-users.rst:318
 msgid "Add the new column to the ``Map`` array."
 msgstr "Adja hozzá az új oszlopot a ``Map`` tömbhöz."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:322
+#: ../content/administration-area/users-groups-roles/customer-users.rst:324
 msgid "You can set the HTTP link target and link class (the last two keys) to ``undef`` in map array elements, if they are not to be used. These keys add ``target=\"\"`` and ``class=\"\"`` attributes to the HTTP link element, respectively. They are ignored if HTTP link is not set (it is ``''`` in this example)."
 msgstr "Beállíthatja a HTTP hivatkozás célját és a hivatkozás osztályát (az utolsó két kulcsot) ``undef`` értékre a leképezési tömb elemeiben, ha nem tervezi használni azokat. Ezek a kulcsok adják hozzá a ``target=\"\"`` és ``class=\"\"`` attribútumokat a HTTP hivatkozás elemhez. Figyelmen kívül lesznek hagyva, ha a HTTP hivatkozás nincs beállítva (ez most ``''`` ebben a példában)."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:328
-#: ../content/administration-area/users-groups-roles/customer-users.rst:436
+#: ../content/administration-area/users-groups-roles/customer-users.rst:330
+#: ../content/administration-area/users-groups-roles/customer-users.rst:438
 msgid "It is recommended to always use English words for names."
 msgstr "Ajánlott mindig angol szavakat használni a neveknél."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:332
-#: ../content/administration-area/users-groups-roles/customer-users.rst:440
+#: ../content/administration-area/users-groups-roles/customer-users.rst:334
+#: ../content/administration-area/users-groups-roles/customer-users.rst:442
 msgid "Names can be translated into other languages with custom translation files. See the `Custom Translation File <https://doc.otobo.org/manual/dev/11.1/en/content/how-it-works/translations.html#custom-translation-file>`__ chapter in the Developer Manual."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:337
+#: ../content/administration-area/users-groups-roles/customer-users.rst:339
 msgid "LDAP"
 msgstr "LDAP"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:339
+#: ../content/administration-area/users-groups-roles/customer-users.rst:341
 msgid "If you have an LDAP directory with your customer user data, you can use it as the customer user back end. The example below shows the configuration of a LDAP customer user back end."
 msgstr "Ha rendelkezik olyan LDAP könyvtárral, amely a felhasználói adatokat tárolja, akkor használhatja azt ügyfél-felhasználói háttérprogramként. A lenti példa egy LDAP ügyfél-felhasználói háttérprogram beállítását mutatja be."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:419
+#: ../content/administration-area/users-groups-roles/customer-users.rst:421
 msgid "To activate and configure the LDAP back end:"
 msgstr "Az LDAP háttérprogram bekapcsolásához és beállításához:"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:422
+#: ../content/administration-area/users-groups-roles/customer-users.rst:424
 msgid "Remove the comments (``#`` characters) from the beginning of the lines."
 msgstr "Távolítsa el a megjegyzéseket (a ``#`` karaktereket) a sorok elejéről."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:424
+#: ../content/administration-area/users-groups-roles/customer-users.rst:426
 msgid "If additional customer user attributes are stored in your LDAP directory, such as a manager name, a mobile phone number, or a department, this information can be displayed in OTOBO."
 msgstr "Ha további ügyfél-felhasználói attribútumok is vannak az LDAP könyvtárban tárolva, mint például igazgató neve, mobiltelefonszám vagy részleg, akkor ezek az információk is megjeleníthetők az OTOBO-ban."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:426
+#: ../content/administration-area/users-groups-roles/customer-users.rst:428
 msgid "To display additional customer user attributes from LDAP directory:"
 msgstr "Az LDAP könyvtárból történő további ügyfél-felhasználói attribútumok megjelenítéséhez:"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:428
+#: ../content/administration-area/users-groups-roles/customer-users.rst:430
 msgid "Expand the ``Map`` array in ``Kernel/Config.pm`` with the entries for these attributes."
 msgstr "Bővítse ki a ``Kernel/Config.pm`` fájlban lévő ``Map`` tömböt ezeknek az attribútumoknak a bejegyzéseivel."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:445
+#: ../content/administration-area/users-groups-roles/customer-users.rst:447
 msgid "Multiple Customer User Back Ends"
 msgstr "Több ügyfél-felhasználói háttérprogram"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:447
+#: ../content/administration-area/users-groups-roles/customer-users.rst:449
 msgid "If you want to use more than one customer user data source, the ``CustomerUser`` configuration parameter should be expanded with a number, like ``CustomerUser1`` and ``CustomerUser2``."
 msgstr "Ha egynél több ügyfél-felhasználói adatforrást szeretne használni, akkor a ``CustomerUser`` beállítási paramétert ki kell egészíteni egy számmal, mint például ``CustomerUser1`` és ``CustomerUser2``."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:449
+#: ../content/administration-area/users-groups-roles/customer-users.rst:451
 msgid "The following configuration example shows usage of both a database and an LDAP customer user back end."
 msgstr "A következő beállítási példa az adatbázis és az LDAP ügyfél-felhasználói háttérprogram együttes használatát mutatja be."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:489
+#: ../content/administration-area/users-groups-roles/customer-users.rst:491
 msgid "It is possible to integrate up to 10 different customer back ends. Use the :doc:`customer-users` screen to view or edit (assuming write access is enabled) all customer user data."
 msgstr "Lehetőség van legfeljebb 10 különböző ügyfél-háttérprogram integrálására. Használja az :doc:`customer-users` képernyőt az összes ügyfél-felhasználói adat megtekintéséhez vagy szerkesztéséhez (feltételezve, hogy az írási hozzáférés engedélyezve van)."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:494
+#: ../content/administration-area/users-groups-roles/customer-users.rst:496
 msgid "Customer User Data in Dynamic Fields"
 msgstr "Ügyfél-felhasználói adatok dinamikus mezőkben"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:496
+#: ../content/administration-area/users-groups-roles/customer-users.rst:498
 msgid "Sometimes it can be useful to also store customer user data directly in dynamic fields of a ticket, for example to create special statistics on this data."
 msgstr "Néha hasznos lehet az ügyfél-felhasználó adatait közvetlenül egy jegy dinamikus mezőiben is eltárolni, például különleges statisztikák létrehozásához ezekről az adatokról."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:498
+#: ../content/administration-area/users-groups-roles/customer-users.rst:500
 msgid "The dynamic field values are set, when a ticket is created or when the customer user of a ticket is changed. The values of the dynamic fields are taken from the customer user data. This works for all back ends, but is especially useful for LDAP back ends."
 msgstr "A dinamikus mező értékei akkor lesznek beállítva, ha egy jegy létrejön vagy ha egy jegy ügyfél-felhasználóját megváltoztatják. A dinamikus mezők értékei az ügyfél-felhasználói adatokból lesznek kivéve. Ez működik az összes háttérprogramnál, de különösen LDAP háttérprogramoknál hasznos."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:502
+#: ../content/administration-area/users-groups-roles/customer-users.rst:504
 msgid "To activate this optional feature:"
 msgstr "Az opcionális funkció bekapcsolásához:"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:504
+#: ../content/administration-area/users-groups-roles/customer-users.rst:506
 msgid "Activate the setting ``Ticket::EventModulePost###4100-DynamicFieldFromCustomerUser``."
 msgstr "Kapcsolja be a ``Ticket::EventModulePost###4100-DynamicFieldFromCustomerUser`` beállítást."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:505
+#: ../content/administration-area/users-groups-roles/customer-users.rst:507
 msgid "Activate the setting ``DynamicFieldFromCustomerUser::Mapping``. This setting contains the configuration of which customer user field entry should be stored in which ticket dynamic field."
 msgstr "Kapcsolja be a ``DynamicFieldFromCustomerUser::Mapping`` beállítást. Ez a beállítás tartalmazza azokat a beállításokat, hogy mely ügyfél-felhasználói mező bejegyzését kell eltárolni a jegy melyik dinamikus mezőjében."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:507
+#: ../content/administration-area/users-groups-roles/customer-users.rst:509
 msgid "Create the dynamic fields, if the dynamic fields are not present in the system yet."
 msgstr "Hozza létre a dinamikus mezőket, ha a dinamikus mezők még nincsenek jelen a rendszeren."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:508
+#: ../content/administration-area/users-groups-roles/customer-users.rst:510
 msgid "Enable the dynamic fields in setting ``Ticket::Frontend::AgentTicketFreeText###DynamicField``, so that they can be set manually."
 msgstr "Engedélyezze a dinamikus mezőket a ``Ticket::Frontend::AgentTicketFreeText###DynamicField`` beállításban, úgy hogy azok kézzel állíthatók be."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:513
+#: ../content/administration-area/users-groups-roles/customer-users.rst:515
 msgid "The dynamic field must not be enabled in the following settings:"
 msgstr "A dinamikus mezőt tilos engedélyezni a következő beállításokban:"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:515
+#: ../content/administration-area/users-groups-roles/customer-users.rst:517
 msgid "``Ticket::Frontend::AgentTicketPhone###DynamicField``"
 msgstr "``Ticket::Frontend::AgentTicketPhone###DynamicField``"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:516
+#: ../content/administration-area/users-groups-roles/customer-users.rst:518
 msgid "``Ticket::Frontend::AgentTicketEmail###DynamicField``"
 msgstr "``Ticket::Frontend::AgentTicketEmail###DynamicField``"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:517
+#: ../content/administration-area/users-groups-roles/customer-users.rst:519
 msgid "``Ticket::Frontend::AgentTicketCustomer###DynamicField``"
 msgstr "``Ticket::Frontend::AgentTicketCustomer###DynamicField``"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:519
+#: ../content/administration-area/users-groups-roles/customer-users.rst:521
 msgid "If they were, they would have precedence over the automatically set values."
 msgstr "Ha engedélyezve lennének, akkor elsőbbségük lenne az automatikusan beállított értékekkel szemben."
 
@@ -11685,7 +11726,7 @@ msgstr "Ügyfél-felhasználók ↔ Ügyfelek kapcsolatainak kezelése"
 
 #: ../content/administration-area/users-groups-roles/customer-users-customers.rst:25
 #, fuzzy
-msgid "This module is for assigning a :term:`customer user` to additional :term:`customer` records. The primary customer is assigned via the :ref:`Customer User Settings`."
+msgid "This module is for assigning a :term:`customer user` to additional :term:`customer` records. The primary customer is assigned via the :ref:`customer-user-settings`."
 msgstr "Ez a modul azért készült, hogy egy :term:`ügyfél-felhasználó` további :term:`ügyfél` bejegyzésekhez legyen hozzárendelhető. Az elsődleges ügyfél az :ref:`Customer User Settings` szakaszban leírtak szerint van hozzárendelve."
 
 #: ../content/administration-area/users-groups-roles/customer-users-customers.rst:28
