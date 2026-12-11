@@ -36,7 +36,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OTOBO\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-10 10:10+0000\n"
+"POT-Creation-Date: 2026-12-11 23:01+0000\n"
 "PO-Revision-Date: 2026-11-06 11:59+0000\n"
 "Last-Translator: Jasmin Hammes <jasmin.hammes@rother-oss.com>\n"
 "Language-Team: German <http://translate.otobo.org/projects/manual-otobo-administration/admin-manual-otobo-11/de/>\n"
@@ -324,11 +324,11 @@ msgstr "Kalendereinstellungen"
 #: ../content/administration-area/administration/calendars.rst:72
 #: ../content/administration-area/administration/faq-category.rst:53
 #: ../content/administration-area/administration/sql-box.rst:51
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:68
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:70
 #: ../content/administration-area/communication-notifications/email-addresses.rst:85
 #: ../content/administration-area/communication-notifications/postmaster-filters.rst:57
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:80
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:64
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:82
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:66
 #: ../content/administration-area/processes-automation/access-control-lists.rst:107
 #: ../content/administration-area/processes-automation/dynamicfields.rst:63
 #: ../content/administration-area/processes-automation/generic-agent.rst:74
@@ -336,7 +336,7 @@ msgstr "Kalendereinstellungen"
 #: ../content/administration-area/ticket-settings/attachments.rst:62
 #: ../content/administration-area/ticket-settings/auto-responses.rst:64
 #: ../content/administration-area/ticket-settings/priorities.rst:100
-#: ../content/administration-area/ticket-settings/queues.rst:82
+#: ../content/administration-area/ticket-settings/queues.rst:84
 #: ../content/administration-area/ticket-settings/salutations.rst:64
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:70
 #: ../content/administration-area/ticket-settings/services.rst:70
@@ -345,7 +345,7 @@ msgstr "Kalendereinstellungen"
 #: ../content/administration-area/ticket-settings/templates.rst:66
 #: ../content/administration-area/ticket-settings/types.rst:69
 #: ../content/administration-area/users-groups-roles/agents.rst:90
-#: ../content/administration-area/users-groups-roles/customer-users.rst:87
+#: ../content/administration-area/users-groups-roles/customer-users.rst:89
 #: ../content/administration-area/users-groups-roles/customers.rst:63
 #: ../content/administration-area/users-groups-roles/groups.rst:52
 #: ../content/administration-area/users-groups-roles/roles.rst:52
@@ -362,16 +362,16 @@ msgstr "Kalendername \\*"
 
 #: ../content/administration-area/administration/calendars.rst:80
 #: ../content/administration-area/administration/faq-category.rst:57
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:85
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:87
 #: ../content/administration-area/communication-notifications/postmaster-filters.rst:75
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:81
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:83
 #: ../content/administration-area/processes-automation/access-control-lists.rst:111
 #: ../content/administration-area/processes-automation/generic-agent.rst:87
 #: ../content/administration-area/processes-automation/web-services.rst:136
 #: ../content/administration-area/ticket-settings/attachments.rst:66
 #: ../content/administration-area/ticket-settings/auto-responses.rst:68
 #: ../content/administration-area/ticket-settings/priorities.rst:104
-#: ../content/administration-area/ticket-settings/queues.rst:86
+#: ../content/administration-area/ticket-settings/queues.rst:88
 #: ../content/administration-area/ticket-settings/salutations.rst:68
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:74
 #: ../content/administration-area/ticket-settings/services.rst:74
@@ -426,16 +426,16 @@ msgstr "Lesen/Schreiben: Benutzer können die Kalender an sich verwalten."
 
 #: ../content/administration-area/administration/calendars.rst:103
 #: ../content/administration-area/administration/system-maintenance.rst:100
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:120
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:122
 #: ../content/administration-area/communication-notifications/email-addresses.rst:115
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:135
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:116
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:137
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:118
 #: ../content/administration-area/processes-automation/access-control-lists.rst:129
 #: ../content/administration-area/processes-automation/dynamicfields.rst:95
 #: ../content/administration-area/ticket-settings/attachments.rst:77
 #: ../content/administration-area/ticket-settings/auto-responses.rst:110
 #: ../content/administration-area/ticket-settings/priorities.rst:109
-#: ../content/administration-area/ticket-settings/queues.rst:178
+#: ../content/administration-area/ticket-settings/queues.rst:180
 #: ../content/administration-area/ticket-settings/salutations.rst:77
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:113
 #: ../content/administration-area/ticket-settings/services.rst:84
@@ -452,16 +452,16 @@ msgstr "Gültigkeit \\*"
 #: ../content/administration-area/administration/calendars.rst:101
 #: ../content/administration-area/administration/faq-category.rst:69
 #: ../content/administration-area/administration/system-maintenance.rst:99
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:118
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:120
 #: ../content/administration-area/communication-notifications/email-addresses.rst:110
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:134
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:114
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:136
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:116
 #: ../content/administration-area/processes-automation/access-control-lists.rst:127
 #: ../content/administration-area/processes-automation/dynamicfields.rst:94
 #: ../content/administration-area/ticket-settings/attachments.rst:76
 #: ../content/administration-area/ticket-settings/auto-responses.rst:109
 #: ../content/administration-area/ticket-settings/priorities.rst:109
-#: ../content/administration-area/ticket-settings/queues.rst:177
+#: ../content/administration-area/ticket-settings/queues.rst:179
 #: ../content/administration-area/ticket-settings/salutations.rst:76
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:112
 #: ../content/administration-area/ticket-settings/services.rst:83
@@ -470,7 +470,7 @@ msgstr "Gültigkeit \\*"
 #: ../content/administration-area/ticket-settings/templates.rst:107
 #: ../content/administration-area/ticket-settings/types.rst:78
 #: ../content/administration-area/users-groups-roles/agents.rst:131
-#: ../content/administration-area/users-groups-roles/customer-users.rst:144
+#: ../content/administration-area/users-groups-roles/customer-users.rst:146
 #: ../content/administration-area/users-groups-roles/customers.rst:97
 #: ../content/administration-area/users-groups-roles/groups.rst:67
 #: ../content/administration-area/users-groups-roles/roles.rst:61
@@ -650,9 +650,9 @@ msgstr "Einstellungen für FAQ-Kategorien"
 
 #: ../content/administration-area/administration/faq-category.rst:59
 #: ../content/administration-area/administration/faq-language.rst:56
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:87
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:89
 #: ../content/administration-area/communication-notifications/postmaster-filters.rst:84
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:83
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:85
 #: ../content/administration-area/processes-automation/access-control-lists.rst:113
 #: ../content/administration-area/processes-automation/dynamicfields.rst:80
 #: ../content/administration-area/processes-automation/dynamicfields.rst:465
@@ -660,7 +660,7 @@ msgstr "Einstellungen für FAQ-Kategorien"
 #: ../content/administration-area/ticket-settings/attachments.rst:68
 #: ../content/administration-area/ticket-settings/auto-responses.rst:70
 #: ../content/administration-area/ticket-settings/priorities.rst:106
-#: ../content/administration-area/ticket-settings/queues.rst:88
+#: ../content/administration-area/ticket-settings/queues.rst:90
 #: ../content/administration-area/ticket-settings/salutations.rst:70
 #: ../content/administration-area/ticket-settings/signatures.rst:70
 #: ../content/administration-area/ticket-settings/states.rst:128
@@ -699,21 +699,21 @@ msgid "Comment \\*"
 msgstr "Comment \\*"
 
 #: ../content/administration-area/administration/faq-category.rst:73
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:90
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:92
 #: ../content/administration-area/communication-notifications/email-addresses.rst:118
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:138
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:86
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:140
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:88
 #: ../content/administration-area/processes-automation/access-control-lists.rst:116
 #: ../content/administration-area/ticket-settings/attachments.rst:80
 #: ../content/administration-area/ticket-settings/auto-responses.rst:113
-#: ../content/administration-area/ticket-settings/queues.rst:181
+#: ../content/administration-area/ticket-settings/queues.rst:183
 #: ../content/administration-area/ticket-settings/salutations.rst:80
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:116
 #: ../content/administration-area/ticket-settings/services.rst:87
 #: ../content/administration-area/ticket-settings/signatures.rst:80
 #: ../content/administration-area/ticket-settings/states.rst:152
 #: ../content/administration-area/ticket-settings/templates.rst:111
-#: ../content/administration-area/users-groups-roles/customer-users.rst:139
+#: ../content/administration-area/users-groups-roles/customer-users.rst:141
 #: ../content/administration-area/users-groups-roles/customers.rst:92
 #: ../content/administration-area/users-groups-roles/groups.rst:77
 #: ../content/administration-area/users-groups-roles/roles.rst:66
@@ -2507,8 +2507,8 @@ msgid "This option is available only, if ``CustomerGroupSupport`` setting is ena
 msgstr ""
 
 #: ../content/administration-area/communication-notifications/admin-notification.rst:48
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:302
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:388
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:304
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:390
 #: ../content/administration-area/ticket-settings/auto-responses.rst:73
 msgid "Subject \\*"
 msgstr "Betreff \\*"
@@ -2576,7 +2576,9 @@ msgid "Click on the *Add Notification* button in the left sidebar."
 msgstr "Klicken Sie in der linken Seitenleiste auf die Schaltfläche *Benachrichtigung hinzufügen*."
 
 #: ../content/administration-area/communication-notifications/appointment-notifications.rst:33
-msgid "Fill in the required fields as explained in :ref:`Appointment Notification Settings`."
+#, fuzzy
+#| msgid "Fill in the required fields as explained in :ref:`Appointment Notification Settings`."
+msgid "Fill in the required fields as explained in :ref:`appointment-notification-settings`."
 msgstr "Füllen Sie die erforderlichen Felder aus, wie unter :ref:`Appointment Notification Settings` beschrieben."
 
 #: ../content/administration-area/communication-notifications/appointment-notifications.rst:36
@@ -2588,7 +2590,9 @@ msgid "Click on an appointment notification in the list of appointment notificat
 msgstr "Klicken Sie auf eine Terminbenachrichtigung in der Liste mit den Terminbenachrichtigungen."
 
 #: ../content/administration-area/communication-notifications/appointment-notifications.rst:39
-msgid "Modify the fields as explained in :ref:`Appointment Notification Settings`."
+#, fuzzy
+#| msgid "Modify the fields as explained in :ref:`Appointment Notification Settings`."
+msgid "Modify the fields as explained in :ref:`appointment-notification-settings`."
 msgstr "Ändern Sie die Felder wie unter :ref:`Appointment Notification Settings` beschrieben."
 
 #: ../content/administration-area/communication-notifications/appointment-notifications.rst:42
@@ -2631,516 +2635,516 @@ msgstr "Klicken Sie auf das Kontrollkästchen *Bestehende Benachrichtigungen üb
 msgid "Click on the *Import Notification configuration* button."
 msgstr "Klicken Sie auf die Schaltfläche *Benachrichtigungs-Konfiguration importieren*."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:66
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:68
 msgid "Appointment Notification Settings"
 msgstr "Einstellungen für Terminbenachrichtigungen"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:73
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:75
 msgid "For an example, see the default appointment reminder notification which is included in a fresh OTOBO installation."
 msgstr "Ein Beispiel dafür ist die standardmäßige Benachrichtigung zur Erinnerung an Termine, die in einer neuen OTOBO-Installation enthalten ist."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:77
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:79
 msgid "Basic Appointment Notification Settings"
 msgstr "Grundlegende Einstellungen für Terminbenachrichtigugen"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:82
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:84
 msgid "Appointment Notification Settings - Basic"
 msgstr "Terminbenachrichtigungen - Grundlegende Einstellungen"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:91
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:93
 #: ../content/administration-area/communication-notifications/email-addresses.rst:118
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:140
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:87
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:142
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:89
 #: ../content/administration-area/processes-automation/access-control-lists.rst:117
 #: ../content/administration-area/ticket-settings/attachments.rst:80
 #: ../content/administration-area/ticket-settings/auto-responses.rst:115
-#: ../content/administration-area/ticket-settings/queues.rst:182
+#: ../content/administration-area/ticket-settings/queues.rst:184
 #: ../content/administration-area/ticket-settings/salutations.rst:82
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:117
 #: ../content/administration-area/ticket-settings/services.rst:88
 #: ../content/administration-area/ticket-settings/signatures.rst:82
 #: ../content/administration-area/ticket-settings/states.rst:154
 #: ../content/administration-area/ticket-settings/templates.rst:113
-#: ../content/administration-area/users-groups-roles/customer-users.rst:141
+#: ../content/administration-area/users-groups-roles/customer-users.rst:143
 #: ../content/administration-area/users-groups-roles/customers.rst:94
 #: ../content/administration-area/users-groups-roles/groups.rst:79
 #: ../content/administration-area/users-groups-roles/roles.rst:67
 msgid "Comment"
 msgstr "Kommentar"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:112
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:108
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:114
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:110
 msgid "Show in agent preferences"
 msgstr "In Agenteinstellungen anzeigen"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:94
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:90
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:96
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:92
 msgid "Define how the notification should be displayed in agent preferences. The following options are available:"
 msgstr "Legen Sie fest, wie die Benachrichtigung in den Agenteneinstellungen angezeigt wird. Die folgenden Optionen sind verfügbar:"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:99
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:101
 #: ../content/administration-area/communication-notifications/postmaster-filters.rst:91
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:95
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:97
 msgid "No"
 msgstr "Nein"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:98
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:94
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:100
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:96
 msgid "The notification won't be displayed in agent preferences. The notification is sent to all appropriate agents by the defined method."
 msgstr "Die Benachrichtigung wird in den Agenteneinstellungen nicht angezeigt. Die Benachrichtigung wird über die definierte Methode an alle zuständigen Bearbeiter gesendet."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:103
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:105
 #: ../content/administration-area/communication-notifications/postmaster-filters.rst:95
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:99
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:101
 msgid "Yes"
 msgstr "Ja"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:102
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:98
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:104
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:100
 msgid "The notification will be displayed in agent preferences for selection. The agents may opt-in or opt-out."
 msgstr "Die Benachrichtigung wird in den Agenteneinstellungen zur Auswahl angezeigt. Die Agenten können sich an- oder abmelden."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:107
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:103
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:109
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:105
 msgid "Yes, but require at least one active notification method."
 msgstr "Ja, aber mindestens eine Benachrichtigungsmethode muss aktiviert sein."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:106
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:102
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:108
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:104
 msgid "The notification will be displayed in agent preferences, but require at least one active notification method. This is annotated by an asterisk next to the name."
 msgstr "Die Benachrichtigung wird in den Agenteneinstellungen angezeigt, erfordert aber mindestens eine aktivierte Benachrichtigungsmethode. Dies ist durch ein Sternchen neben dem Namen gekennzeichnet."
 
 #: ../content/administration-area/communication-notifications/appointment-notifications.rst:0
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:112
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:114
 msgid "Personal Appointment Notification Settings"
 msgstr "Persönliche Einstellungen - Benachrichtigungseinstellungen"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:115
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:111
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:117
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:113
 msgid "Agent preferences tooltip"
 msgstr "Kurzinfo für die persönlichen Agenten-Einstellungen"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:115
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:111
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:117
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:113
 msgid "This message will be shown on the agent preferences screen as a tooltip for this notification."
 msgstr "Diese Nachricht wird als Kurzinfo für diese Benachrichtigung im Einstellungsbildschirm der Agenten-Einstellungen angezeigt."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:123
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:125
 msgid "Appointment Events"
 msgstr "Ereignisse"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:128
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:130
 msgid "Appointment Notification Settings - Events"
 msgstr "Terminbenachrichtung-Einstellungen - Ereignisse"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:154
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:156
 #, fuzzy
 msgid "Event \\*"
 msgstr "Text \\*"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:131
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:133
 msgid "Here you can choose which events will trigger this notification. An additional appointment filter can be applied below to only send for appointments with certain criteria."
 msgstr "Hier können Sie auswählen, welche Ereignisse diese Benachrichtigung auslösen. Ein zusätzlicher Terminfilter kann weiter unten eingestellt werden, um die Benachrichtigungen nur für Termine mit bestimmten Merkmalen zu versenden."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:134
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:136
 msgid "Possible events are:"
 msgstr "Mögliche Ereignisse sind:"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:137
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:139
 msgid "``AppointmentCreate``"
 msgstr "``AppointmentCreate``"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:137
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:139
 msgid "Executed after an appointment has been created."
 msgstr "Wird ausgeführt, wenn ein Termin erstellt wurde."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:140
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:142
 msgid "``AppointmentUpdate``"
 msgstr "``AppointmentUpdate``"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:140
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:142
 msgid "Executed after an appointment has been updated."
 msgstr "Wird ausgeführt, wenn ein Termin aktualisiert wurde."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:143
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:145
 msgid "``AppointmentDelete``"
 msgstr "``AppointmentDelete``"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:143
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:145
 msgid "Executed after an appointment has been deleted."
 msgstr "Wird ausgeführt, wenn ein Termin gelöscht wurde."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:147
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:149
 msgid "``AppointmentNotification``"
 msgstr "``AppointmentNotification``"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:146
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:148
 msgid "This is a special appointment event that will be executed by the OTOBO daemon in time. If an appointment contains a date/time value for notifications, as already described in this documentation, and such a notification date is reached, the OTOBO daemon will execute this kind of event for every related appointment separately."
 msgstr "Dies ist ein besonderes Terminereignis, das vom OTOBO-Daemon rechtzeitig ausgeführt wird. Wenn ein Termin einen Datums-/Uhrzeitwert für Benachrichtigungen enthält, wie bereits in dieser Dokumentation beschrieben, und ein solches Benachrichtigungsdatum erreicht ist, führt der OTOBO-Daemon diese Art von Ereignis für jeden zugehörigen Termin separat aus."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:150
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:152
 msgid "``CalendarCreate``"
 msgstr "``CalendarCreate``"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:150
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:152
 msgid "Executed after a calendar has been created."
 msgstr "Wird ausgeführt, wenn ein Kalender erstellt wurde."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:154
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:156
 msgid "``CalendarUpdate``"
 msgstr "``CalendarUpdate``"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:153
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:155
 msgid "Executed after a calendar has been updated."
 msgstr "Wird ausgeführt, wenn ein Kalender aktualisiert wurde."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:157
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:159
 msgid "Appointment Filter"
 msgstr "Terminfilter"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:162
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:164
 msgid "Appointment Notification Settings - Appointment Filter"
 msgstr "Terminbenachrichtung-Einstellungen - Terminfilter"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:164
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:166
 msgid "This widget can optionally be used to narrow the list of appointments by matching configured values:"
 msgstr "Dieses Widget kann optional verwendet werden, um die Liste der Termine durch Abgleich der konfigurierten Werte einzuschränken:"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:167
-#: ../content/administration-area/ticket-settings/queues.rst:174
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:169
+#: ../content/administration-area/ticket-settings/queues.rst:176
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:83
 #: ../content/glossary.rst:14
 msgid "Calendar"
 msgstr "Kalender"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:167
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:169
 msgid "Select which calendar the related appointment needs to be part of."
 msgstr "Wählen Sie aus, zu welchem Kalender der zugehörige Termin gehören soll."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:170
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:172
 #: ../content/administration-area/processes-automation/process-management.rst:214
 msgid "Title"
 msgstr "Titel"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:170
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:172
 msgid "Filter for a part or complete title of the appointment."
 msgstr "Filtern Sie nach einem Teil oder vollständigen Titel des Termins."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:173
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:175
 msgid "Location"
 msgstr "Standort"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:173
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:175
 msgid "Filter for a part or complete location of the appointment."
 msgstr "Filtern Sie nach einem Teil oder einem kompletten Ort des Termins."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:177
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:179
 #: ../content/glossary.rst:61
 msgid "Resource"
 msgstr "Resource"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:176
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:178
 msgid "Choose from a list of teams or resources assigned to the appointments."
 msgstr "Wählen Sie aus einer Liste von Teams oder Ressourcen, die den Terminen zugeordnet sind."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:180
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:182
 msgid "Appointment Notification Recipients"
 msgstr "Terminbenachrichtigungen Empfänger"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:185
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:187
 msgid "Appointment Notification Settings - Recipients"
 msgstr "Terminbenachrichtigung-Einstellungen - Empfänger"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:193
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:250
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:195
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:252
 msgid "Send to"
 msgstr "Senden an"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:188
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:237
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:190
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:239
 msgid "Select which agents should receive the notifications. Possible values are:"
 msgstr "Wählen Sie, welche Agenten eine Benachrichtigung erhalten sollen. Mögliche Werte sind:"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:191
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:193
 msgid "Agent (resources), who are selected within the appointment"
 msgstr "Agenten (Ressourcen), welche innerhalb des Termins ausgewählt werden"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:192
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:194
 msgid "All agents with (at least) read permission for the appointment (calendar)"
 msgstr "Alle Agenten mit (mindestens) Leseberechtigung für den Termin(kalender)"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:193
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:195
 msgid "All agents with write permission for the appointment (calendar)"
 msgstr "Alle Agenten mit Schreibberechtigung für den Termin(kalender)"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:196
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:253
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:198
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:255
 msgid "Send to these agents"
 msgstr "An diese Agenten senden"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:196
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:253
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:198
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:255
 msgid "One or more agents can be selected who should receive the notifications."
 msgstr "Es können ein oder mehrere Agenten ausgewählt werden, die die Benachrichtigungen erhalten sollen."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:199
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:256
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:201
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:258
 msgid "Send to all group members (agents only)"
 msgstr "An alle Gruppenmitglieder senden (gilt nur für Agenten)"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:199
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:256
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:201
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:258
 msgid "One or more groups can be selected whom agents should receive the notifications."
 msgstr "Es können eine oder mehrere Gruppen ausgewählt werden, deren Agenten die Benachrichtigungen erhalten sollen."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:202
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:259
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:204
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:261
 msgid "Send to all role members"
 msgstr "An alle Rollenmitglieder senden"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:202
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:259
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:204
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:261
 msgid "One or more roles can be selected whom agents should receive the notifications."
 msgstr "Es können eine oder mehrere Rollen ausgewählt werden, deren Agenten die Benachrichtigungen erhalten sollen."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:205
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:262
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:207
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:264
 msgid "Send on out of office"
 msgstr "Trotz „nicht im Büro“ senden"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:205
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:262
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:207
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:264
 msgid "If this option is checked, the notification will be sent even if the agent is currently out of office."
 msgstr "Wenn diese Option gesetzt ist, wird die Benachrichtigung gesendet, auch wenn der Agent „nicht im Büro“ aktiviert hat."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:212
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:269
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:214
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:271
 msgid "Once per day"
 msgstr "Einmal pro Tag"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:208
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:210
 msgid "Notify users just once per day about a single appointment using a selected transport. If this is the first notification about an appointment, then the notification will be sent. If a notification was already sent before and this option is checked, the OTOBO daemon will check the time the last notification was sent. If there was no notification sent in the last 24 hours, the notification will be sent again."
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:215
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:217
 msgid "Appointment Notification Methods"
 msgstr "Methoden zur Terminbenachrichtigung"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:220
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:222
 msgid "Appointment Notification Settings - Notification Methods"
 msgstr "Terminbenachrichtigung-Einstellungen - Methoden"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:224
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:314
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:226
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:316
 msgid "Enable this notification method"
 msgstr "Diese Benachrichtigungsart aktivieren"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:223
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:313
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:225
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:315
 msgid "Enable or disable this notification method. A notification method can be email, web view or SMS."
 msgstr "Aktivieren oder deaktivieren Sie einer der Benachrichtigungsmethoden. Eine Benachrichtigungsmethode kann E-Mail, Webansicht oder SMS sein."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:228
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:230
 #, fuzzy
 msgid "Active by default in agent preferences"
 msgstr "In Agenteinstellungen anzeigen"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:227
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:229
 msgid "This is the default value for assigned recipient agents who didn't make a choice for this notification in their preferences yet. If the box is enabled, the notification will be sent to such agents."
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:232
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:318
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:234
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:320
 msgid "Additional recipient email addresses"
 msgstr "Zusätzliche Empfänger - E-Mail-Adressen"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:231
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:317
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:233
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:319
 msgid "Additional recipients can be added here. Use comma or semicolon to separate the email addresses."
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:235
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:321
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:237
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:323
 msgid "Article visible for customer"
 msgstr "Artikel sichtbar für Kunde"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:235
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:321
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:237
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:323
 msgid "An article will be created if the notification is sent to the customer or an additional email address."
 msgstr "Ein Artikel wird erstellt, wenn die Benachrichtigung an den Kunden oder an eine zusätzliche E-Mail-Adresse versendet wird."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:242
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:328
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:244
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:330
 msgid "Email template"
 msgstr "E-Mail-Vorlage"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:238
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:324
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:240
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:326
 msgid "Select which email template should be used for the notification."
 msgstr "Wählen Sie, welche E-Mail-Vorlage für die Benachrichtigung genutzt werden soll."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:242
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:328
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:244
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:330
 msgid "Additional email templates can be added by placing a ``.tt`` file into the folder ``<OTOBO_Home>/Kernel/Output/HTML/Templates/Standard/NotificationEvent/Email/``. See the existing email templates for an example."
 msgstr "Zusätzliche Vorlagen für E-Mails können durch Platzieren einer ``tt``-Datei in das Verzeichnis ``<OTOBO_Home>/Kernel/Output/HTML/Templates/Standard/NotificationEvent/Email/`` hinzugefügt werden. Schauen Sie in den existierenden Vorlagen nach einem Beispiel."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:249
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:335
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:251
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:337
 msgid "Enable email security"
 msgstr "E-Mail-Sicherheit aktivieren"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:245
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:331
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:247
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:333
 msgid "Checking this option will encrypt the notification email."
 msgstr "Wenn Sie diese Option aktivieren, wird die Benachrichtigungs-E-Mail verschlüsselt."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:249
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:281
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:335
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:367
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:251
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:283
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:337
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:369
 msgid "To use this feature, :doc:`pgp-keys` or :doc:`s-mime-certificates` need to be enabled."
 msgstr "Damit diese Funktion genutzt werden kann, muss :doc:`pgp-keys` or :doc:`s-mime-certificates` aktiviert sein."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:281
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:367
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:283
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:369
 msgid "Email security level"
 msgstr "E-Mail-Sicherheitsstufe"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:252
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:338
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:254
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:340
 msgid "If *Enable email security* is checked, then this setting is activated. The following options are available:"
 msgstr "Wenn *E-Mail-Sicherheitsstufe* aktiviert ist, wird diese Einstellung aktiviert. Die folgenden Optionen stehen zur Verfügung:"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:257
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:343
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:259
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:345
 msgid "PGP sign only"
 msgstr "Nur PGP-Signierung"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:256
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:342
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:258
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:344
 msgid "Sign only the notification email with PGP key. If no PGP keys have been added to the system, this option is not visible."
 msgstr "Die Benachrichtigungs-E-Mail nur mit PGP-Schlüssel signieren. Wenn dem System keine PGP-Schlüssel hinzugefügt wurden, ist diese Option nicht sichtbar."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:261
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:347
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:263
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:349
 msgid "PGP encrypt only"
 msgstr "Nur PGP-Verschlüsselung"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:260
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:346
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:262
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:348
 msgid "Encrypt only the notification email with PGP key. If no PGP keys have been added to the system, this option is not visible."
 msgstr "Die Benachrichtigungs-E-Mail nur mit PGP-Schlüssel verschlüsseln. Wenn dem System keine PGP-Schlüssel hinzugefügt wurden, ist diese Option nicht sichtbar."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:265
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:351
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:267
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:353
 msgid "PGP sign and encrypt"
 msgstr "PGP-Signierung und -Verschlüsselung"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:264
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:350
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:266
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:352
 msgid "Sign and encrypt the notification email with PGP key. If no PGP keys have been added to the system, this option is not visible."
 msgstr "Die Benachrichtigungs-E-mail mit dem PGP-Schlüssel signieren und verschlüsseln. Wenn dem System keine PGP-Schlüssel hinzugefügt wurden, ist diese Option nicht sichtbar."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:269
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:355
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:271
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:357
 msgid "SMIME sign only"
 msgstr "Nur SMIME-Signierung"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:268
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:354
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:270
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:356
 msgid "Sign only the notification email with S/MIME certificate. If no S/MIME certificates have been added to the system, this option is not visible."
 msgstr "Die Benachrichtigungs-E-Mail nur mit S/MIME-Zertifikat signieren. Wenn dem System keine S/MIME-Zertifikate hinzugefügt wurden, ist diese Option nicht sichtbar."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:273
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:359
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:275
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:361
 msgid "SMIME encrypt only"
 msgstr "Nur SMIME-Verschlüsselung"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:272
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:358
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:274
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:360
 msgid "Encrypt only the notification email with S/MIME certificate. If no S/MIME certificates have been added to the system, this option is not visible."
 msgstr "Die Benachrichtigungs-E-Mail nur mit S/MIME-Zertifikat verschlüsseln. Wenn dem System keine S/MIME-Zertifikate hinzugefügt wurden, ist diese Option nicht sichtbar."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:277
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:363
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:279
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:365
 msgid "SMIME sign and encrypt"
 msgstr "SMIME-Signierung und -Verschlüsselung"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:276
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:362
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:278
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:364
 msgid "Sign and encrypt the notification email with S/MIME certificate. If no S/MIME certificates have been added to the system, this option is not visible."
 msgstr "Die Benachrichtigungs-E-mail mit dem S/MIME-Zertifikat signieren und verschlüsseln. Wenn dem System keine S/MIME-Zertifikate hinzugefügt wurden, ist diese Option nicht sichtbar."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:284
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:370
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:286
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:372
 msgid "If signing key/certificate is missing"
 msgstr "Wenn Schlüssel/Zertifikat zum Signieren fehlen"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:284
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:370
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:286
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:372
 msgid "Select the method, that should be used if signing key or certificate is missing."
 msgstr "Wählen Sie die Methode aus, die verwendet werden soll, wenn der Signierschlüssel oder das Zertifikat fehlt."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:288
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:374
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:290
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:376
 msgid "If encryption key/certificate is missing:"
 msgstr "Wenn Signierschlüssel und Zertifikat fehlen:"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:287
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:373
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:289
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:375
 msgid "Select the method, that should be used if encryption key or certificate is missing."
 msgstr "Wählen Sie die Methode aus, die verwendet werden soll, wenn der Signierschlüssel oder das Zertifikat fehlt."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:291
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:293
 msgid "Appointment Notification Text"
 msgstr "Terminbenachrichtigungs-Text"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:296
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:298
 msgid "Appointment Notification Settings - Notification Text"
 msgstr "Terminbenachrichtigungen-Einstellungen - Benachrichtigungstext"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:298
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:384
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:300
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:386
 msgid "The main content of a notification can be added for each languages with localized subject and body text. It is also possible to define static text content mixed with OTOBO smart tags."
 msgstr "Der Hauptinhalt einer Benachrichtigung kann für jede Sprache mit lokalisiertem Betreff und Fließtext hinzugefügt werden. Es ist auch möglich, statische Textinhalte gemischt mit OTOBO-Tags zu definieren."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:302
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:388
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:304
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:390
 msgid "The localized subject for a specific language."
 msgstr "Der lokalisierte Betreff für eine spezifische Sprache."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:305
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:391
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:307
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:393
 msgid "Text \\*"
 msgstr "Text \\*"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:305
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:391
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:307
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:393
 msgid "The localized body text for a specific language."
 msgstr "Der lokalisierte Inhalt für eine spezifische Sprache."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:311
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:397
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:313
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:399
 msgid "Add new notification language"
 msgstr "Neue Sprache für Benachrichtigungen hinzufügen"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:308
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:394
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:310
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:396
 msgid "Select which languages should be added to create localized notifications. The language of the customer or agent will be used as found in the customer and agent preferences. Secondarily, the system default language will be chosen. The fall back will always be English."
 msgstr "Wählen Sie aus, welche Sprachen hinzugefügt werden sollen, um lokalisierte Benachrichtigungen zu erstellen. Die Sprache des Kunden oder Agenten wird verwendet, wie sie in den Kunden und Agentenpräferenzen zu finden ist. In zweiter Linie wird die Standardsprache des Systems gewählt. Der Rückgriff wird immer auf Englisch erfolgen."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:315
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:401
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:317
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:403
 msgid "Deleting a language in ``DefaultUsedLanguages`` setting that already has a notification text here will make the notification text unusable. If a language is not present or enabled on the system, the corresponding notification text could be deleted if it is not needed anymore."
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:320
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:329
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:322
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:331
 msgid "Appointment Notification Variables"
 msgstr "Variablen für Terminbenachrichtigungen"
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:322
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:408
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:324
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:410
 #: ../content/administration-area/ticket-settings/auto-responses.rst:120
 #: ../content/administration-area/ticket-settings/salutations.rst:87
 #: ../content/administration-area/ticket-settings/signatures.rst:87
@@ -3149,12 +3153,12 @@ msgstr "Variablen für Terminbenachrichtigungen"
 msgid "Using variables in the text makes it possible to personalize messages. Variables, known as OTOBO tags, are replaced by OTOBO when generating the message. Find a list of available tags stems for this resource at the bottom of both add and edit screens."
 msgstr "Die Verwendung von Variablen im Text ermöglicht es, Nachrichten zu personalisieren. Variablen, so genannte OTOBO-Tags, werden beim Erstellen der Nachricht durch OTOBO mit Inhalt befüllt. Eine Liste der verfügbaren Tags für diese Ressource finden Sie in den Widgets zum Hinzufügen und Bearbeiten unter *Tag Referenz*."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:331
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:333
 msgid "For example, the variable ``<OTOBO_APPOINTMENT_TITLE[20]>`` expands to the first 20 characters of the title allowing a template to include something like the following."
 msgstr "Die Variable ``<OTOBO_APPOINTMENT_TITLE[20]>`` enthält bspw. die ersten 20 Zeichen des Titels, so dass eine Vorlage etwa Folgendes enthalten kann."
 
-#: ../content/administration-area/communication-notifications/appointment-notifications.rst:337
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:423
+#: ../content/administration-area/communication-notifications/appointment-notifications.rst:339
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:425
 #: ../content/administration-area/ticket-settings/auto-responses.rst:135
 #: ../content/administration-area/ticket-settings/salutations.rst:102
 #: ../content/administration-area/ticket-settings/signatures.rst:104
@@ -3289,7 +3293,9 @@ msgid "These addresses are just some examples, and you may have many more. Use t
 msgstr "Diese Adressen sind nur einige Beispiele, und Sie haben vielleicht noch viel mehr. Sie verwenden diese Kanäle zum Empfangen und Senden von Nachrichten. In E-Mail-Clients kann es passieren, dass man mit der falschen Adresse sendet."
 
 #: ../content/administration-area/communication-notifications/email-addresses.rst:16
-msgid "OTOBO manages as many email addresses for your teams as needed. All your email addresses, whether for sending or receiving, are kept and configured nicely in one place. In the :ref:`queue settings`, the correct address is always chosen preventing that someone working in multiple roles sends an email out with the wrong account."
+#, fuzzy
+#| msgid "OTOBO manages as many email addresses for your teams as needed. All your email addresses, whether for sending or receiving, are kept and configured nicely in one place. In the :ref:`queue settings`, the correct address is always chosen preventing that someone working in multiple roles sends an email out with the wrong account."
+msgid "OTOBO manages as many email addresses for your teams as needed. All your email addresses, whether for sending or receiving, are kept and configured nicely in one place. In the :ref:`queue-settings`, the correct address is always chosen preventing that someone working in multiple roles sends an email out with the wrong account."
 msgstr "OTOBO verwaltet so viele E-Mail-Adressen für Ihre Teams wie nötig. Alle Ihre E-Mail-Adressen, ob zum Senden oder Empfangen, sind an einem Ort gespeichert und gut konfiguriert. In den :ref:`queue settings` wird immer die richtige Adresse gewählt, um zu verhindern, dass jemand, der in mehreren Rollen arbeitet, eine E-Mail mit dem falschen Konto versendet."
 
 #: ../content/administration-area/communication-notifications/email-addresses.rst:20
@@ -3388,7 +3394,9 @@ msgid "The queue, to which the email address will be added as default email addr
 msgstr "Die Queue, zu der die E-Mail-Adresse als Standard E-Mail-Adresse hinzugefügt werden soll."
 
 #: ../content/administration-area/communication-notifications/email-addresses.rst:106
-msgid "This setting will apply if the email is distributed via the recipient address. This setting can be overridden by :doc:`postmaster-filters` or in the :ref:`Mail Account Settings` when *Dispatching by selected Queue* is chosen."
+#, fuzzy
+#| msgid "This setting will apply if the email is distributed via the recipient address. This setting can be overridden by :doc:`postmaster-filters` or in the :ref:`Mail Account Settings` when *Dispatching by selected Queue* is chosen."
+msgid "This setting will apply if the email is distributed via the recipient address. This setting can be overridden by :doc:`postmaster-filters` or in the :ref:`mail-account-settings` when *Dispatching by selected Queue* is chosen."
 msgstr "Diese Einstellung gilt, wenn die E-Mail über die Empfängeradresse verbreitet wird. Diese Einstellung kann durch :doc:`postmaster-filters` oder in den :ref:`Mail Account Settings` überschrieben werden, wenn *Verteilung nach ausgewählter Queue* ausgewählt ist."
 
 #: ../content/administration-area/communication-notifications/email-addresses.rst:115
@@ -3826,7 +3834,9 @@ msgid "These headers must be manually injected into the mail by means not provid
 msgstr "Diese Header müssen manuell mit Mitteln, die nicht von OTOBO vorgesehen sind, in die Mail eingefügt werden. OTOBO akzeptiert nur ``X-OTOBO`` Header von vertrauenswürdigen Quellen."
 
 #: ../content/administration-area/communication-notifications/postmaster-filters.rst:213
-msgid "The :ref:`Mail Account Settings` defines the trust level."
+#, fuzzy
+#| msgid "The :ref:`Mail Account Settings` defines the trust level."
+msgid "The :ref:`mail-account-settings` defines the trust level."
 msgstr "Die :ref:`Mail Account Settings` definieren die Vertrauensstufe."
 
 #: ../content/administration-area/communication-notifications/postmaster-filters.rst:217
@@ -3944,243 +3954,243 @@ msgstr "E-Mail-Konten löschen"
 msgid "If several mail accounts are added to the system, a filter box is useful to find a particular mail account by just typing to filter."
 msgstr "Wenn dem System mehrere E-Mail-Konten hinzugefügt werden, können Sie in der Filterbox nach einem bestimmten E-Mail-Konto suchen."
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:78
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:80
 msgid "Mail Account Settings"
 msgstr "Einstellungen für E-Mail-Konten"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:92
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:94
 #: ../content/administration-area/processes-automation/dynamicfields.rst:511
 #: ../content/administration-area/ticket-settings/auto-responses.rst:103
 #: ../content/administration-area/ticket-settings/templates.rst:92
 msgid "Type \\*"
 msgstr "Typ \\*"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:84
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:86
 msgid "There are different kind of protocols that are used for fetching mail. The following protocols are supported:"
 msgstr "Es gibt unterschiedliche Protokolle für das Abholen von E-Mails. Folgende Protokolle werden unterstützt:"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:87
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:89
 msgid "IMAP"
 msgstr "IMAP"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:88
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:90
 msgid "IMAPS"
 msgstr "IMAPS"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:89
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:91
 msgid "IMAPTLS"
 msgstr "IMAPTLS"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:90
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:92
 msgid "POP3"
 msgstr "POP3"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:91
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:93
 msgid "POP3S"
 msgstr "POP3S"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:92
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:94
 msgid "POP3TLS"
 msgstr "POP3TLS"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:95
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:97
 #: ../content/administration-area/users-groups-roles/agents.rst:112
-#: ../content/administration-area/users-groups-roles/customer-users.rst:104
+#: ../content/administration-area/users-groups-roles/customer-users.rst:106
 msgid "Username \\*"
 msgstr "Benutzername \\*"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:95
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:97
 msgid "The username of the mail account."
 msgstr "Der Benutzername des E-Mailkontos."
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:98
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:100
 #: ../content/administration-area/processes-automation/dynamicfields.rst:539
 msgid "Password \\*"
 msgstr "Passwort \\*"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:98
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:100
 msgid "The password of the mail account."
 msgstr "Das Passwort des E-Mailkontos."
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:103
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:105
 msgid "Host \\*"
 msgstr "Host \\*"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:101
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:103
 msgid "The host name of the mail account. Specify how the current article subject should be dealt with. The following methods are available:"
 msgstr "Der Hostname des E-Mailkontos. Geben Sie an, wie mit dem aktuellen Artikelbetreff verfahren werden soll. Die folgenden Methoden stehen zur Verfügung:"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:107
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:109
 msgid "IMAP Folder"
 msgstr "IMAP-Ordner"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:106
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:108
 msgid "The folder in the mail account to be fetched. Other folders remain untouched."
 msgstr "Der Ordner im E-Mailkonto, von dem die E-Mail abgeholt werden soll. Andere Ordner werden ignoriert."
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:114
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:116
 #, fuzzy
 msgid "Trusted \\*"
 msgstr "Vertrauenswürdig"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:110
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:112
 msgid "If *Yes* is selected, any ``X-OTOBO`` headers attached to an incoming message are evaluated and executed. Because the ``X-OTOBO`` header can execute some actions in the ticket system, you should set this option to *Yes* only for known senders."
 msgstr "Wenn *Ja* ausgewählt ist, werden alle ``X-OTOBO`` Header, die an eine eingehende Nachricht angehängt sind, ausgewertet und ausgeführt. Da der ``X-OTOBO`` Header einige Aktionen im Ticketsystem ausführen kann, sollten Sie diese Option nur für bekannte Absender auf *Ja* setzen."
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:114
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:116
 msgid "The ``X-OTOBO`` headers are explained in the filter conditions of :doc:`postmaster-filters`."
 msgstr "Die ``X-OTOBO`` Header werden im Abschnitt :doc:`postmaster-filters` näher erläutert."
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:131
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:133
 #, fuzzy
 msgid "Dispatching \\*"
 msgstr "Verteilung"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:117
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:119
 msgid "The distribution of incoming messages can be controlled if they need to be sorted by queue or by the content of the *To:* field."
 msgstr "Die Verteilung der eingehenden Nachrichten kann gesteuert werden, wenn sie nach der Queue oder dem Inhalt des Feldes *Zu:* sortiert werden müssen."
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:127
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:129
 #, fuzzy
 msgid "Dispatching by email To: field"
 msgstr "Verteilung über das *An*-Feld einer E-Mail"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:120
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:122
 msgid "The system checks if a queue is linked with the address in the *To:* field of the incoming mail. You can link an address to a queue in the :doc:`email-addresses` screen. If the address in the *To:* field is linked with a queue, the new message will be sorted into the linked queue. If no link is found between the address in the *To:* field and any queue, then the message flows into the *Raw* queue in the system, which is the postmaster default queue after a default installation."
 msgstr "Das System prüft, ob eine Queue mit der Adresse im *An:*-Feld der eingehenden E-Mail verknüpft ist. Sie können Adressen mit Queues im Bereich :doc:`email-addresses` verknüpfen. Wenn die Adresse im *An:*-Feld mit einer Queue verknüpft ist, wird die neue Nachricht in die verknüpfte Queue sortiert. Wenn keine Verbindung zwischen der Adresse im *An:*-Feld und einer Queue gefunden wird, geht die Nachricht in die Queue *Raw* im System, die nach einer Standardinstallation die Standard-Queue des Postmasters ist."
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:127
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:129
 #, fuzzy
 msgid "The postmaster default queue can be changed in system configuration setting ``PostmasterDefaultQueue``."
 msgstr "Die Standardqueue für den Postmaster kann in :sysconfig:`PostmasterDefaultQueue <core.html#postmasterdefaultqueue>` geändert werden."
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:131
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:133
 msgid "Dispatching by selected Queue"
 msgstr "Verteilung durch ausgewählte Queue"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:130
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:132
 msgid "All incoming messages will be sorted into the specified queue. The address where the mail was sent to is disregarded in this case."
 msgstr "Alle eingehenden Nachrichten werden in die angegebene Queue sortiert. Die Adresse, an die die E-Mail geschickt wurde, wird in diesem Fall nicht berücksichtigt."
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:143
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:145
 #, fuzzy
 msgid "POP3 and IMAP OAuth2 Authentification"
 msgstr "So importieren Sie Ticket-Benachrichtungen:"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:145
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:147
 msgid "Authentication via OAuth2 / OpenID Connect is possible by using an additional package in OTOBO."
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:147
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:149
 msgid "Please install the package **MailAccount-OAuth2** in the OTOBO package management."
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:151
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:153
 msgid "After installing the package sometimes a restart of the OTOBO webserver or container is needed."
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:155
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:157
 #, fuzzy
 msgid "Azure Configuration"
 msgstr "Konfiguration"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:157
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:159
 msgid "Go to https://azure.microsoft.com/en-us"
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:159
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:161
 msgid "**In the next step switch to ``Azure Active Directory`` and add a new ``Enterprise Application``:**"
 msgstr ""
 
 #: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:-1
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:203
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:215
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:205
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:217
 #, fuzzy
 msgid "OAuth2 Azure Configuration"
 msgstr "Konfiguration"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:167
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:169
 msgid "**Create your own application**"
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:172
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:174
 msgid "**Assign a name to the app**"
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:177
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:179
 msgid "**The mailbox user must be assigned to the application. You will need the Application ID lateron in OTOBO (Attention, the application ID of the \"Enterprise APP\" may differ from that of the \"Application Registration\". In this case, please use the Application/Client ID of the registration.).**"
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:183
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:185
 msgid "**You will also need the domain's tenant ID**"
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:188
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:190
 msgid "**In the next step you have to add a new app in App registration.**"
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:193
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:195
 msgid "**Create a Redirect URL of type Web and a secret client key.**"
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:195
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:197
 msgid "Redirect URL = https://OTOBO_FQDN/otobo/index.pl?Action=AdminMailAccount"
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:203
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:205
 msgid "Please add a new client secret and note the value (not the secret id) as we need it later. It will only appear during the creation and you will not be able to see it afterwards anymore. Apparently Microsoft only allows a time of validity for two years max."
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:210
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:212
 msgid "**Switch to ``API permissions`` and add ``IMAP.AccessAsUser.All`` and ``POP.AccessAsUser.All``**"
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:215
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:217
 msgid "Please click on \"Add permission\" and choose Microsoft Graph, then new delegated permissions in the bar on the right. If Microsoft Graph is no show up as like in the screenshot."
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:218
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:220
 msgid "**The Azure configuration is now complete. Please check whether port 143 and 993 are enabled.**"
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:223
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:225
 #, fuzzy
 msgid "OTOBO OAuth2 Configuration"
 msgstr "Konfiguration"
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:225
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:227
 msgid "Please switch to the ``OTOBO Admin Interface -> System Configuration`` now and enable the profile / option ``OAuth2::MailAccount::Profiles###Custom1``."
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:227
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:229
 msgid "In the next step, add the ApplicationID/ClientID and the Client secret (You need the value, not the secret id):"
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:232
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:234
 msgid "In the option ``OAuth2::MailAccount::Providers###MicrosoftAzure``, please adjust the provider. For ``AuthURL`` and ``TokenURL``, the path **\"common\"** must be replaced by the TenantID."
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:238
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:240
 msgid "Now the desired profile can be selected under Admin -> PostMaster Mail Account."
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:243
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:245
 msgid "When you save your settings, you will be redirected to the Active Directory login. If everything works as it is supposed to, you are redirected to the mail account overview after logging in and there is the corresponding mailbox. Of course, it says IMAPOAuth2 and not IMAPS."
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:249
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:251
 msgid "it is important that you log in with the account that owns the mailbox. Otherwise errors can occur. Sometimes it is helpful to use a private tab for this."
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:253
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:255
 msgid "You can check on the console if fetching mails from the newly created account is successful:"
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:259
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:261
 msgid "Or for a Docker installation:"
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:267
+#: ../content/administration-area/communication-notifications/postmaster-mail-accounts.rst:269
 msgid "Add ``--debug`` for more verbosity"
 msgstr ""
 
@@ -4305,7 +4315,9 @@ msgid "To add a ticket notification:"
 msgstr "So fügen Sie eine Ticket-Benachrichtigung hinzu"
 
 #: ../content/administration-area/communication-notifications/ticket-notifications.rst:25
-msgid "Fill in the required fields as explained in :ref:`Ticket Notification Settings`."
+#, fuzzy
+#| msgid "Fill in the required fields as explained in :ref:`Ticket Notification Settings`."
+msgid "Fill in the required fields as explained in :ref:`ticket-notification-settings`."
 msgstr "Füllen Sie die benötigten Felder aus, wie in :ref:`Ticket Notification Settings` beschrieben."
 
 #: ../content/administration-area/communication-notifications/ticket-notifications.rst:28
@@ -4317,7 +4329,9 @@ msgid "Click on a ticket notification in the list of ticket notifications."
 msgstr "Klicken Sie in der Liste mit den Ticket-Benachrichtigungen auf eine Ticket-Benachrichtigung."
 
 #: ../content/administration-area/communication-notifications/ticket-notifications.rst:31
-msgid "Modify the fields as explained in :ref:`Ticket Notification Settings`."
+#, fuzzy
+#| msgid "Modify the fields as explained in :ref:`Ticket Notification Settings`."
+msgid "Modify the fields as explained in :ref:`ticket-notification-settings`."
 msgstr "Ändern Sie die Felder wie unter :ref:`Ticket Notification Settings` beschrieben."
 
 #: ../content/administration-area/communication-notifications/ticket-notifications.rst:34
@@ -4345,365 +4359,365 @@ msgstr "Bestimmte Einstellungen werden als numerische IDs exportiert und brechen
 msgid "To import ticket notifications:"
 msgstr "So importieren Sie Ticket-Benachrichtungen:"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:62
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:64
 msgid "Ticket Notification Settings"
 msgstr "Ticket-Benachrichtigungseinstellungen"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:69
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:71
 msgid "For an example, see a default ticket notification which is included in a fresh OTOBO installation."
 msgstr "Ein Beispiel dafür ist die standardmäßige Ticket-Benachrichtigung, die in einer neuen OTOBO-Installation enthalten ist."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:73
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:75
 msgid "Basic Ticket Notification Settings"
 msgstr "Grundlegende Ticket-Benachrichtigungseinstellungen"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:78
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:80
 msgid "Ticket Notification Settings - Basic"
 msgstr "Grundlegende Ticket-Benachrichtigungseinstellungen"
 
 #: ../content/administration-area/communication-notifications/ticket-notifications.rst:0
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:108
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:110
 msgid "Personal Ticket Notification Settings"
 msgstr "Persönliche Ticket-Benachrichtigungseinstellungen"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:119
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:121
 msgid "Events"
 msgstr "Ereignisse"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:124
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:126
 msgid "Ticket Notification Settings - Events"
 msgstr "Ticket-Benachrichtigungseinstellungen - Ereignisse"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:129
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:131
 msgid "Event"
 msgstr "Ereignis"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:127
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:129
 msgid "Here you can choose which events will trigger this notification. An additional ticket filter can be applied below to only send for tickets with certain criteria."
 msgstr "Hier können Sie auswählen, welche Ereignisse diese Benachrichtigung auslösen sollen. Ein zusätzlicher Ticket-Filter kann unten angewendet werden, um nur Tickets mit bestimmten Kriterien zu versenden."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:132
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:134
 msgid "Ticket Filter [1]_"
 msgstr "Ticket-Filter [1]_"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:137
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:139
 msgid "Ticket Notification Settings - Ticket Filter"
 msgstr "Ticket-Benachrichtigungseinstellungen - Ticket-Filter"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:139
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:141
 msgid "This widget can optionally be used to narrow the list of tickets by matching configured values:"
 msgstr "Dieses Widget kann optional verwendet werden, um die Liste der Tickets durch Abgleich der konfigurierten Werte einzugrenzen:"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:143
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:145
 #, fuzzy
 #| msgid "The values in this list can grow as your system grows. The more :doc:`../processes-automation/dynamic-fields` are and features you have in your system, the longer the list will be."
 msgid "The values in this list can grow as your system grows. The more :doc:`../processes-automation/dynamicfields` are and features you have in your system, the longer the list will be."
 msgstr "Die Werte in dieser Liste können mit dem Wachstum Ihres Systems wachsen. Je mehr :doc:`../processes-automation/dynamic-fields` und Features Sie in Ihrem System haben, desto länger wird die Liste sein."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:147
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:149
 msgid "State"
 msgstr "Status"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:147
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:149
 msgid "Filter for a state of the ticket."
 msgstr "Filtert nach einem Status des Tickets."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:150
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:152
 msgid "Priority"
 msgstr "Priorität"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:150
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:152
 msgid "Filter for a priority of the ticket."
 msgstr "Filtert nach der Priorität des Tickets."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:153
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:155
 msgid "Queue"
 msgstr "Queue"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:153
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:155
 msgid "Filter for a queue in which the ticket is located."
 msgstr "Filtert nach einer Queue, in der sich das Ticket befindet."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:156
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:158
 msgid "Lock"
 msgstr "Sperren"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:156
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:158
 msgid "Filter for a lock state of the ticket."
 msgstr "Filtert nach dem Sperrstatus eines Tickets."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:159
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:161
 msgid "Customer ID"
 msgstr "Kundennummer"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:159
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:161
 msgid "Filter for a customer ID of the ticket."
 msgstr "Filtert nach einer Kundennummer für ein Ticket."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:162
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:164
 msgid "Customer User ID"
 msgstr "Kundenbenutzerkennung"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:162
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:164
 msgid "Filter for a customer user ID of the ticket."
 msgstr "Filtert nach einer Kundenbenutzerkennung für ein Ticket."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:167
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:169
 #: ../content/administration-area/processes-automation/dynamicfields.rst:2
 msgid "Dynamic Fields"
 msgstr "Dynamische Felder"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:165
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:167
 #, fuzzy
 #| msgid "Filter for some dynamic fields added to the system. For the complete list of dynamic fields see the :doc:`../processes-automation/dynamic-fields` chapter."
 msgid "Filter for some dynamic fields added to the system. For the complete list of dynamic fields see the :doc:`../processes-automation/dynamicfields` chapter."
 msgstr "Filtert nach einigen Dynamischen Feldern, die dem System hinzugefügt wurden. Für die komplette Liste der Dynamischen Felder finden Sie im Kapitel :doc:`../processes-automation/dynamic-fields`."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:170
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:172
 msgid "Article Filter [1]_"
 msgstr "Artikelfilter [1]_"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:175
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:177
 msgid "Ticket Notification Settings - Article Filter"
 msgstr "Ticket-Benachrichtigungseinstellungen - Artikelfilter"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:179
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:181
 msgid "This widget works only if ``ArticleCreate`` or ``ArticleSend`` is selected in the *Events* widget."
 msgstr "Dieses Widget ist nur aktiv, wenn im Widget *Ereignisse* ``ArticleCreate`` oder ``ArticleSend`` gewählt wurde."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:183
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:185
 msgid "Article sender type"
 msgstr "Sender-Typ des Artikels"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:182
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:184
 msgid "Filter for the sender type of the ticket. Possible values are *agent*, *system* or *customer*."
 msgstr "Filtert nach dem Sender-Typ des Tickets. Mögliche Werte sind *Agent*, *System* oder *Kunde*."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:187
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:189
 msgid "Customer visibility"
 msgstr "Sichtbarkeit für Kunden"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:186
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:188
 #, fuzzy
 msgid "Filter for the customer visibility. Possible values are *Invisible to customer* or *Visible to customer*."
 msgstr "Filtert nach Sichtbarkeit für den Kunden. Mögliche Werte sind *Agent*, *System* oder *Kunde*. Mögliche Werte sind *Sichtbar für Kunde* oder *Unsichtbar für Kunde*."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:191
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:193
 msgid "Communication channel"
 msgstr "Kommunikations-Kanal"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:190
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:192
 msgid "Filter for the communication channel. Possible values are *Chat*, *Email*, *OTOBO*, *Phone* or *SMS*."
 msgstr "Filtert nach dem Kommunikations-Kanal. Mögliche Werte sind *Chat* , *E-Mail* , *OTOBO* , *Telefon* oder *SMS*."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:195
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:197
 msgid "Include attachments to notification"
 msgstr "Anhänge an Benachrichtigung anfügen"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:194
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:196
 msgid "If *Yes* is selected, attachments will be included to notification. Selecting *No* will not use this feature."
 msgstr "Wenn *Ja* ausgewählt ist, werden Anhänge in die Benachrichtigung angefügt. Wenn *Nein* ausgewählt wird, werden keine Anhänge in die Benachrichtigung angefügt."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:198
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:200
 msgid "Attachment Name"
 msgstr "Name des Anhangs"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:198
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:200
 msgid "Filter for attachment name."
 msgstr "Filtert nach dem Namen des Anhangs."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:201
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:203
 msgid "Bcc"
 msgstr "Bcc"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:201
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:203
 #, fuzzy
 msgid "Filter for blind carbon copy field."
 msgstr "Filtert nach *Bcc*-Feld."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:204
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:206
 msgid "Body"
 msgstr "Text"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:204
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:206
 msgid "Filter for body text."
 msgstr "Filtert nach Text."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:207
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:209
 msgid "Cc"
 msgstr "Cc"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:207
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:209
 #, fuzzy
 msgid "Filter for carbon copy field."
 msgstr "Filter nach dem *Cc*-Feld."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:210
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:212
 msgid "From"
 msgstr "Von"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:210
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:212
 msgid "Filter for the sender field."
 msgstr "Filtert nach dem Sender-Feld."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:213
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:215
 msgid "Subject"
 msgstr "Betreff"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:213
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:215
 msgid "Filter for the subject field."
 msgstr "Filtert nach dem Betreff-Feld."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:216
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:218
 msgid "To"
 msgstr "An"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:216
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:218
 msgid "Filter for the main recipients field."
 msgstr "Filtert nach den Hauptempfängern."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:219
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:221
 msgid "SMS phone number"
 msgstr "SMS-Telefonnummer"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:219
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:221
 msgid "Filter for an SMS phone number."
 msgstr "Filtert nach der SMS-Telefonnummer."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:222
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:224
 msgid "SMS text"
 msgstr "SMS-Text"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:222
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:224
 msgid "Filter for the SMS text."
 msgstr "Filtert nach dem SMS-Text."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:226
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:228
 msgid "SMS transaction number"
 msgstr "SMS-Transaktionsnummer"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:225
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:227
 msgid "Filter for an SMS transaction number."
 msgstr "Filtert nach der SMS-Transaktionsnummer."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:229
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:231
 msgid "Ticket Notification Recipients"
 msgstr "Ticket-Benachrichtigungsempfänger"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:234
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:236
 msgid "Ticket Notification Settings - Recipients"
 msgstr "Ticket-Benachrichtigungseinstellungen - Empfänger"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:240
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:242
 msgid "Agent who created the ticket"
 msgstr "Agent, der das Ticket erstellt hat"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:241
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:243
 msgid "Agent who is responsible for the ticket"
 msgstr "Agent, der Verantortlicher für ein Ticket ist"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:242
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:244
 msgid "Agent who owns the ticket"
 msgstr "Agent, der Besitzer des Tickets ist"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:243
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:245
 msgid "All agents subscribed to both the ticket's queue and service"
 msgstr "Alle Agenten, die sowohl Queue als auch Service des Tickets abonniert haben"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:244
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:246
 msgid "All agents subscribed to the ticket's queue"
 msgstr "Alle Agenten, die die Queue des Tickets abonniert haben"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:245
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:247
 msgid "All agents subscribed to the ticket's service"
 msgstr "Alle Agenten, die den Service des Tickets abonniert haben"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:246
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:248
 #, fuzzy
 msgid "All agents watching the ticket"
 msgstr "Alle Agenten, die Beobachter des Tickets sind."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:247
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:249
 msgid "All agents with write permission for the ticket"
 msgstr "Alle Agenten mit Schreibberechtigung für das Ticket"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:248
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:250
 msgid "All recipients of the first article"
 msgstr "Alle Empfänger des ersten Artikels"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:249
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:251
 msgid "All recipients of the last article"
 msgstr "Alle Empfänger des letzten Artikels"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:250
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:252
 msgid "Customer user of the ticket"
 msgstr "Kundenbenutzer des Tickets"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:265
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:267
 msgid "Notify users just once per day about a single ticket using a selected transport. If this is the first notification about a ticket, then the notification will be sent. If a notification was already sent before and this option is checked, the OTOBO daemon will check the time the last notification was sent. If there was no notification sent in the last 24 hours, the notification will be sent again."
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:272
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:274
 msgid "Capability to Send Ticket Notifications Only During Working Hours"
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:274
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:276
 msgid "A new option has been added to the ticket notification settings. Now, within the recipient's section, an additional field named \"Calendar\" is displayed."
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:281
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:283
 #, fuzzy
 msgid "Recipient block configuration"
 msgstr "Konfiguration"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:284
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:286
 msgid "This field allows for the selection of whether notifications should be sent to recipients during working hours or outside of them:"
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:286
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:288
 msgid "Selecting the option for working hours will result in notifications being sent only during the established work schedule."
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:292
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:294
 msgid "Option working hours"
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:295
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:297
 msgid "Conversely, choosing the non-working hours option will result in notifications being sent outside of the defined working hours."
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:301
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:303
 msgid "Option outside working hours"
 msgstr ""
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:305
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:307
 msgid "Ticket Notification Methods"
 msgstr "Benachrichtigungsoptionen"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:310
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:312
 msgid "Ticket Notification Settings - Notification Methods"
 msgstr "Ticket-Benachrichtigungseinstellungen - Benachrichtigungsoptionen"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:377
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:379
 msgid "Notification Text"
 msgstr "Benachrichtigungstext"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:382
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:384
 msgid "Ticket Notification Settings - Notification Text"
 msgstr "Ticket-Benachrichtigungseinstellungen - Benachrichtungstext"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:406
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:415
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:408
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:417
 msgid "Ticket Notification Variables"
 msgstr "Ticket-Benachrichtigungsvariablen"
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:417
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:419
 #: ../content/administration-area/ticket-settings/auto-responses.rst:129
 #: ../content/administration-area/ticket-settings/templates.rst:127
 msgid "For example, the variable ``<OTOBO_TICKET_TicketNumber>`` expands to the ticket number allowing a template to include something like the following."
 msgstr "Die Variable ``<OTOBO_TICKET_TicketNumber>`` beinhaltet beispielsweise die Ticketnummer, so dass eine Vorlage etwa Folgendes enthalten kann."
 
-#: ../content/administration-area/communication-notifications/ticket-notifications.rst:429
+#: ../content/administration-area/communication-notifications/ticket-notifications.rst:431
 msgid "Use of regular expressions as a filter do not work here."
 msgstr "Die Verwendung von regulären Ausdrücken als Filter funktioniert hier nicht."
 
@@ -8880,190 +8894,190 @@ msgstr "Dialog Validierungsprüfung"
 msgid "If you change the name of a queue which is used in the system configuration, a validation check will warn you and give you the following options:"
 msgstr "Wenn Sie den Namen einer Queue ändern, die in der Systemkonfiguration verwendet wird, warnt Sie eine Validierungsprüfung und gibt Ihnen die folgenden Optionen:"
 
-#: ../content/administration-area/ticket-settings/queues.rst:80
+#: ../content/administration-area/ticket-settings/queues.rst:82
 msgid "Queue Settings"
 msgstr "Queue-Einstellungen"
 
-#: ../content/administration-area/ticket-settings/queues.rst:92
+#: ../content/administration-area/ticket-settings/queues.rst:94
 msgid "Sub-queue of"
 msgstr "Unter-Queue von"
 
-#: ../content/administration-area/ticket-settings/queues.rst:91
+#: ../content/administration-area/ticket-settings/queues.rst:93
 msgid "It is possible to add the new queue under an existing one as sub-queue. This will be displayed as *Parent Queue::Child Queue*."
 msgstr "Es ist möglich, die neue Queue als Unter-Queue einer existierenden Queue hinzuzufügen. Das wird als *Eltern Queue::Kind Queue* angezeigt."
 
-#: ../content/administration-area/ticket-settings/queues.rst:96
+#: ../content/administration-area/ticket-settings/queues.rst:98
 msgid "Group \\*"
 msgstr "Gruppe \\*"
 
-#: ../content/administration-area/ticket-settings/queues.rst:95
+#: ../content/administration-area/ticket-settings/queues.rst:97
 msgid "It is possible to limit access to the selected group. The group creates a permission link between the queue and an agent or a customer user."
 msgstr "Es ist möglich, den Zugriff auf die ausgewählte Gruppe zu beschränken. Die Gruppe erstellt einen Berechtigungs-Link zwischen der Queue und einem Agenten oder einem Kundenbenutzer."
 
-#: ../content/administration-area/ticket-settings/queues.rst:100
+#: ../content/administration-area/ticket-settings/queues.rst:102
 msgid "Unlock timeout minutes"
 msgstr "Freigabe-Zeitintervall Minuten"
 
-#: ../content/administration-area/ticket-settings/queues.rst:99
+#: ../content/administration-area/ticket-settings/queues.rst:101
 msgid "Any ticket on open, which is locked, in this queue will automatically unlock after the set amount of minutes. The value *0* (default) means tickets in this queue remain locked."
 msgstr "Jedes Ticket beim Öffnen, das in dieser Queue gesperrt ist, wird nach der eingestellten Anzahl von Minuten automatisch entsperrt. Der Wert *0* (Standard) bedeutet, dass Tickets in dieser Queue gesperrt bleiben."
 
-#: ../content/administration-area/ticket-settings/queues.rst:107
+#: ../content/administration-area/ticket-settings/queues.rst:109
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:90
 msgid "Escalation - first response time (minutes)"
 msgstr "Eskalation - Zeit für erste Reaktion (Minuten)"
 
-#: ../content/administration-area/ticket-settings/queues.rst:103
+#: ../content/administration-area/ticket-settings/queues.rst:105
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:86
 msgid "The maximum amount of working time allowed before the agent contacts with the customer."
 msgstr "Die maximal erlaubte Arbeitszeit, in der ein Agent mit dem Kunden erstmals nach einer Anfrage in Kontakt tritt."
 
-#: ../content/administration-area/ticket-settings/queues.rst:107
+#: ../content/administration-area/ticket-settings/queues.rst:109
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:90
 msgid "First response time will not trigger for an email ticket or telephone ticket created by an agent."
 msgstr "Die Zeit für die erste Reaktion wird nicht für ein E-Mail-Ticket oder ein Telefon-Ticket ausgelöst, das von einem Agenten erstellt wurde."
 
-#: ../content/administration-area/ticket-settings/queues.rst:110
-#: ../content/administration-area/ticket-settings/queues.rst:116
-#: ../content/administration-area/ticket-settings/queues.rst:127
+#: ../content/administration-area/ticket-settings/queues.rst:112
+#: ../content/administration-area/ticket-settings/queues.rst:118
+#: ../content/administration-area/ticket-settings/queues.rst:129
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:93
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:99
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:109
 msgid "Notify by"
 msgstr ""
 
-#: ../content/administration-area/ticket-settings/queues.rst:110
-#: ../content/administration-area/ticket-settings/queues.rst:116
-#: ../content/administration-area/ticket-settings/queues.rst:126
+#: ../content/administration-area/ticket-settings/queues.rst:112
+#: ../content/administration-area/ticket-settings/queues.rst:118
+#: ../content/administration-area/ticket-settings/queues.rst:128
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:93
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:99
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:109
 msgid "Notify before time limit is reached (in percent)."
 msgstr ""
 
-#: ../content/administration-area/ticket-settings/queues.rst:113
+#: ../content/administration-area/ticket-settings/queues.rst:115
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:96
 msgid "Escalation - update time (minutes)"
 msgstr "Eskalation - Aktualisierungszeit (Minuten)"
 
-#: ../content/administration-area/ticket-settings/queues.rst:113
+#: ../content/administration-area/ticket-settings/queues.rst:115
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:96
 msgid "The maximum amount of working time allowed between the agent contacts with the customer."
 msgstr "Die maximal erlaubte Arbeitszeit, innerhalb der ein Agent eine Aktualisierung vornimmt."
 
-#: ../content/administration-area/ticket-settings/queues.rst:123
+#: ../content/administration-area/ticket-settings/queues.rst:125
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:106
 msgid "Escalation - solution time (minutes)"
 msgstr "Eskalation - Lösungszeit (Minuten)"
 
-#: ../content/administration-area/ticket-settings/queues.rst:119
+#: ../content/administration-area/ticket-settings/queues.rst:121
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:102
 msgid "The maximum amount of working time allowed until the ticket is marked as solved."
 msgstr "Die maximal erlaubte Arbeitszeit, innerhalb der das Ticket als \"erfolgreich\" markiert wird."
 
-#: ../content/administration-area/ticket-settings/queues.rst:123
+#: ../content/administration-area/ticket-settings/queues.rst:125
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:106
 msgid "Solution time will not reset if the ticket is reopened."
 msgstr "Die Lösungszeit wird nicht zurückgesetzt, wenn ein Ticket neu geöffnet wird."
 
-#: ../content/administration-area/ticket-settings/queues.rst:144
+#: ../content/administration-area/ticket-settings/queues.rst:146
 msgid "Follow up Option \\*"
 msgstr "Nachfrage-Option \\*"
 
-#: ../content/administration-area/ticket-settings/queues.rst:130
+#: ../content/administration-area/ticket-settings/queues.rst:132
 msgid "Specify the handling of a follow up on closed tickets. Possible values:"
 msgstr "Legt das Verhalten bei einer Rückmeldung für geschlossene Tickets fest. Mögliche Werte sind:"
 
-#: ../content/administration-area/ticket-settings/queues.rst:134
+#: ../content/administration-area/ticket-settings/queues.rst:136
 msgid "new ticket"
 msgstr "neues Ticket"
 
-#: ../content/administration-area/ticket-settings/queues.rst:134
+#: ../content/administration-area/ticket-settings/queues.rst:136
 msgid "The follow up will create a new ticket."
 msgstr "Die Rückmeldung erstellt ein neues Ticket."
 
-#: ../content/administration-area/ticket-settings/queues.rst:137
+#: ../content/administration-area/ticket-settings/queues.rst:139
 msgid "possible"
 msgstr "möglich"
 
-#: ../content/administration-area/ticket-settings/queues.rst:137
+#: ../content/administration-area/ticket-settings/queues.rst:139
 msgid "The follow up will reopen the already closed ticket."
 msgstr "Die Rückmeldung öffnet ein bereits geschlossenes Ticket nochmal."
 
-#: ../content/administration-area/ticket-settings/queues.rst:140
+#: ../content/administration-area/ticket-settings/queues.rst:142
 msgid "reject"
 msgstr "ablehnen"
 
-#: ../content/administration-area/ticket-settings/queues.rst:140
+#: ../content/administration-area/ticket-settings/queues.rst:142
 #, fuzzy
 msgid "The follow up will be rejected."
 msgstr "Die Rückmeldung erstellt ein neues Ticket."
 
-#: ../content/administration-area/ticket-settings/queues.rst:144
+#: ../content/administration-area/ticket-settings/queues.rst:146
 #, fuzzy
 msgid "See :doc:`auto-responses` chapter for more information."
 msgstr "Die Rückmeldung wird abgelehnt. Lesen Sie dazu :doc:`auto-responses` für mehr Informationen."
 
-#: ../content/administration-area/ticket-settings/queues.rst:153
+#: ../content/administration-area/ticket-settings/queues.rst:155
 msgid "Ticket lock after a follow up \\*"
 msgstr "Ticket sperren nach einer Rückmeldung \\*"
 
-#: ../content/administration-area/ticket-settings/queues.rst:147
+#: ../content/administration-area/ticket-settings/queues.rst:149
 msgid "Only applicable if the *Follow up Option* is set to *possible*. Locks the previously closed ticket, upon reopening, to the last owner. This ensures that a follow up for a ticket is processed by the agent that has previously handled that ticket."
 msgstr "Nur anwendbar, wenn die *Rückmeldung Option* auf *möglich* gesetzt ist. Sperrt das zuvor geschlossene Ticket bei Wiedereröffnung für den letzten Besitzer. Dadurch wird sichergestellt, dass eine Rückmeldung für ein Ticket von dem Agenten bearbeitet wird, der dieses Ticket zuvor bearbeitet hat."
 
-#: ../content/administration-area/ticket-settings/queues.rst:152
+#: ../content/administration-area/ticket-settings/queues.rst:154
 msgid "This does not take out-of-office into account. Use this setting with care to ensure or in combination with *Unlock timeout minutes*."
 msgstr "Abwesenheiten werden dabei nicht berücksichtigt. Verwenden Sie diese Einstellung mit Bedacht, um sicherzustellen, dass es sich um eine Zeitüberschreitung handelt oder in Kombination mit *Entsperrzeit-Minuten*."
 
-#: ../content/administration-area/ticket-settings/queues.rst:161
+#: ../content/administration-area/ticket-settings/queues.rst:163
 msgid "System address \\*"
 msgstr "Systemadressen \\*"
 
-#: ../content/administration-area/ticket-settings/queues.rst:156
+#: ../content/administration-area/ticket-settings/queues.rst:158
 msgid "Select one of the :doc:`../communication-notifications/email-addresses` as the sender identity for this queue."
 msgstr "Wählen Sie eine der :doc:`../communication-notifications/email-addresses` als Identität für den Sender in dieser Queue."
 
-#: ../content/administration-area/ticket-settings/queues.rst:160
+#: ../content/administration-area/ticket-settings/queues.rst:162
 msgid "This is an ID in the database. Making changes to the :doc:`../communication-notifications/email-addresses` can have adverse effects here."
 msgstr "Das ist eine ID in der Datenbank. Änderungen an :doc:`../communication-notifications/email-addresses` kann hier negative Auswirkungen haben."
 
-#: ../content/administration-area/ticket-settings/queues.rst:164
+#: ../content/administration-area/ticket-settings/queues.rst:166
 msgid "Default sign key"
 msgstr "Standardschlüssel zum Signieren"
 
-#: ../content/administration-area/ticket-settings/queues.rst:164
+#: ../content/administration-area/ticket-settings/queues.rst:166
 msgid "This is only active if :doc:`../communication-notifications/pgp-keys` or :doc:`../communication-notifications/s-mime-certificates` is enabled in the :doc:`../administration/system-configuration`. Choose the key to sign emails per default."
 msgstr "Das ist nur aktiv, wenn :doc:`../communication-notifications/pgp-keys` oder :doc:`../communication-notifications/s-mime-certificates` in der :doc:`../administration/system-configuration` aktiviert ist. Wählen Sie den Standardschlüssel zum Signieren von E-Mails."
 
-#: ../content/administration-area/ticket-settings/queues.rst:167
+#: ../content/administration-area/ticket-settings/queues.rst:169
 #: ../content/administration-area/ticket-settings/salutations.rst:73
 msgid "Salutation \\*"
 msgstr "Anrede \\*"
 
-#: ../content/administration-area/ticket-settings/queues.rst:167
+#: ../content/administration-area/ticket-settings/queues.rst:169
 msgid "Select one of the defined :doc:`salutations`."
 msgstr "Wählt eine der definierten :doc:`salutations`."
 
-#: ../content/administration-area/ticket-settings/queues.rst:170
+#: ../content/administration-area/ticket-settings/queues.rst:172
 #: ../content/administration-area/ticket-settings/signatures.rst:73
 msgid "Signature \\*"
 msgstr "Signatur \\*"
 
-#: ../content/administration-area/ticket-settings/queues.rst:170
+#: ../content/administration-area/ticket-settings/queues.rst:172
 msgid "Select one of the defined :doc:`signatures`."
 msgstr "Wählt eine der definierten :doc:`signatures`."
 
-#: ../content/administration-area/ticket-settings/queues.rst:173
+#: ../content/administration-area/ticket-settings/queues.rst:175
 #: ../content/administration-area/ticket-settings/service-level-agreements.rst:82
 msgid "Select the calendar which defines working hours for this queue. Calendars are defined in the :doc:`../administration/system-configuration`."
 msgstr "Wählt den Kalender aus, der die Arbeitszeiten für diese Queue definiert. Kalender können in der :doc:`../administration/system-configuration` definiert werden."
 
-#: ../content/administration-area/ticket-settings/queues.rst:184
+#: ../content/administration-area/ticket-settings/queues.rst:186
 msgid "Chat Channel"
 msgstr "Chat-Kanal"
 
-#: ../content/administration-area/ticket-settings/queues.rst:185
+#: ../content/administration-area/ticket-settings/queues.rst:187
 msgid "Chat channel that will be used for communication related to the tickets in this queue."
 msgstr "Chat-Kanal, der für die Kommunikation zu Tickets in dieser Queue verwendet wird."
 
@@ -9162,7 +9176,9 @@ msgid "Addressing customers must be done in a standardized way. Your customers m
 msgstr "Die Anreden an Kunden müssen standardisiert erfolgen. Manche Kunden sind möglicherweise nicht immer externe Kunden, die eine weniger formelle Anrede benötigen."
 
 #: ../content/administration-area/ticket-settings/salutations.rst:7
-msgid "OTOBO provides you with the tools needed to create a standardized communication form for any one of your queues. As defined in the :ref:`Queue Settings`: :doc:`salutations`, :doc:`templates`, and :doc:`signatures` are combined to ensure a well formed standardized email communication."
+#, fuzzy
+#| msgid "OTOBO provides you with the tools needed to create a standardized communication form for any one of your queues. As defined in the :ref:`Queue Settings`: :doc:`salutations`, :doc:`templates`, and :doc:`signatures` are combined to ensure a well formed standardized email communication."
+msgid "OTOBO provides you with the tools needed to create a standardized communication form for any one of your queues. As defined in the :ref:`queue-settings`: :doc:`salutations`, :doc:`templates`, and :doc:`signatures` are combined to ensure a well formed standardized email communication."
 msgstr "OTOBO stellt Ihnen die notwendigen Werkzeuge zur Verfügung, um für jede Ihrer Queues ein standardisiertes Kommunikationsformular zu erstellen. Wie in den :ref:`Queue Settings` definiert, werden :doc:`salutations`, :doc:`templates` und :doc:`signatures` kombiniert, um eine gut gestaltete, standardisierte E-Mail-Kommunikation zu gewährleisten."
 
 #: ../content/administration-area/ticket-settings/salutations.rst:10
@@ -9410,7 +9426,9 @@ msgid "Corporate identity and team information are essential in each communicati
 msgstr "Corporate Identity und Team-Informationen sind in jeder Kommunikation unerlässlich. Der Name des Mitarbeiters, der schreibt, und andere wichtige Details wie Haftungsausschlüsse sind einige Beispiele für notwendige Informationen, die in die Kommunikation mit dem Kunden einbezogen werden müssen."
 
 #: ../content/administration-area/ticket-settings/signatures.rst:7
-msgid "OTOBO provides you with the same tools here, as with :doc:`salutations`, to create a standardized communication form for any one of your queues. As defined in the :ref:`Queue Settings`: :doc:`salutations`, :doc:`templates`, and :doc:`signatures` are combined to ensure a well formed standardized email communication."
+#, fuzzy
+#| msgid "OTOBO provides you with the same tools here, as with :doc:`salutations`, to create a standardized communication form for any one of your queues. As defined in the :ref:`Queue Settings`: :doc:`salutations`, :doc:`templates`, and :doc:`signatures` are combined to ensure a well formed standardized email communication."
+msgid "OTOBO provides you with the same tools here, as with :doc:`salutations`, to create a standardized communication form for any one of your queues. As defined in the :ref:`queue-settings`: :doc:`salutations`, :doc:`templates`, and :doc:`signatures` are combined to ensure a well formed standardized email communication."
 msgstr "OTOBO stellt Ihnen hier die gleichen Werkzeuge zur Verfügung wie bei :doc:`salutations`, um eine standardisierte Kommunikationsform für jede Ihrer Queues zu erstellen. Wie in den :ref:`Queue Settings` definiet, werden :doc:`salutations`, :doc:`templates` und :doc:`signatures` kombiniert, um eine gut gestaltete, standardisierte E-Mail-Kommunikation zu gewährleisten."
 
 #: ../content/administration-area/ticket-settings/signatures.rst:10
@@ -10244,23 +10262,23 @@ msgid "Agent Settings"
 msgstr "Einstellungen für Agenten"
 
 #: ../content/administration-area/users-groups-roles/agents.rst:95
-#: ../content/administration-area/users-groups-roles/customer-users.rst:92
+#: ../content/administration-area/users-groups-roles/customer-users.rst:94
 msgid "These are the default fields available for the internal database table."
 msgstr "Dies sind die Standardfelder, die für die interne Datenbank-Tabelle zur Verfügung stehen."
 
 #: ../content/administration-area/users-groups-roles/agents.rst:98
-#: ../content/administration-area/users-groups-roles/customer-users.rst:95
+#: ../content/administration-area/users-groups-roles/customer-users.rst:97
 msgid "Title or salutation"
 msgstr "Titel oder Anrede"
 
 #: ../content/administration-area/users-groups-roles/agents.rst:98
-#: ../content/administration-area/users-groups-roles/customer-users.rst:95
+#: ../content/administration-area/users-groups-roles/customer-users.rst:97
 #, fuzzy
 msgid "Some name prefix can be added here like *Mr.*, *Dr.*, *Jr.*, etc."
 msgstr "Hier können einige Präfixe, wie bspw. *Dr.* oder *Prof.* etc. hinzugefügt werden."
 
 #: ../content/administration-area/users-groups-roles/agents.rst:101
-#: ../content/administration-area/users-groups-roles/customer-users.rst:98
+#: ../content/administration-area/users-groups-roles/customer-users.rst:100
 msgid "Firstname \\*"
 msgstr "Vorname \\*"
 
@@ -10269,7 +10287,7 @@ msgid "The first name of the agent."
 msgstr "Der Vorname eines Agenten."
 
 #: ../content/administration-area/users-groups-roles/agents.rst:109
-#: ../content/administration-area/users-groups-roles/customer-users.rst:101
+#: ../content/administration-area/users-groups-roles/customer-users.rst:103
 msgid "Lastname \\*"
 msgstr "Nachname \\*"
 
@@ -10288,7 +10306,7 @@ msgid "The username of the agent to login to the system."
 msgstr "Der Benutzername des Agenten, der sich am System anmeldet."
 
 #: ../content/administration-area/users-groups-roles/agents.rst:116
-#: ../content/administration-area/users-groups-roles/customer-users.rst:108
+#: ../content/administration-area/users-groups-roles/customer-users.rst:110
 msgid "Password"
 msgstr "Passwort"
 
@@ -10297,7 +10315,7 @@ msgid "The password of the agent. This will be auto-generated if left empty."
 msgstr "Das Passwort des Agenten. Wird automatisch generiert, wenn das Feld leer gelassen wird."
 
 #: ../content/administration-area/users-groups-roles/agents.rst:125
-#: ../content/administration-area/users-groups-roles/customer-users.rst:111
+#: ../content/administration-area/users-groups-roles/customer-users.rst:113
 msgid "Email \\*"
 msgstr "E-Mail \\*"
 
@@ -10306,11 +10324,13 @@ msgid "The email address of the agent."
 msgstr "Die E-Mail-Adresse des Agenten."
 
 #: ../content/administration-area/users-groups-roles/agents.rst:123
-msgid "The email syntax and validity of an available MX record could prevent you from submitting this form. For some systems it may be acceptable to turn off these checks. See the :ref:`Agent Configuration Options`."
+#, fuzzy
+#| msgid "The email syntax and validity of an available MX record could prevent you from submitting this form. For some systems it may be acceptable to turn off these checks. See the :ref:`Agent Configuration Options`."
+msgid "The email syntax and validity of an available MX record could prevent you from submitting this form. For some systems it may be acceptable to turn off these checks. See the :ref:`agent-configuration-options`."
 msgstr "Die E-Mail-Syntax und die Gültigkeit eines verfügbaren MX-Eintrags können verhindern, dass Sie dieses Formular absenden. Für einige Systeme kann es akzeptabel sein, diese Prüfungen zu deaktivieren. Siehe :ref:`Agent Configuration Options`."
 
 #: ../content/administration-area/users-groups-roles/agents.rst:128
-#: ../content/administration-area/users-groups-roles/customer-users.rst:124
+#: ../content/administration-area/users-groups-roles/customer-users.rst:126
 msgid "Mobile"
 msgstr "Mobiltelefon"
 
@@ -10326,138 +10346,144 @@ msgstr "Backend-Quellen für Agenten"
 msgid "Agents can be read and synchronized from an Active Directory® or LDAP server."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/agents.rst:142
+#: ../content/administration-area/users-groups-roles/agents.rst:144
 msgid "Agent Authentication Back End"
 msgstr "Agenten-Authentifizierungs-Backend"
 
-#: ../content/administration-area/users-groups-roles/agents.rst:144
+#: ../content/administration-area/users-groups-roles/agents.rst:146
 #, fuzzy
 msgid "The users table houses your agent data per default. You may attach a directory server (LDAP/Active Directory) to your installation for authentication. To achieve this copy the following block from the ``Defaults.pm`` and paste it into the ``Config.pm``."
 msgstr "Die Tabelle ``users`` enthält standardmäßig Ihre Agentendaten. Sie können einen Verzeichnis-Server (LDAP/Active Directory) zur Authentifizierung an Ihre Installation anhängen. Um dies zu erreichen, kopieren Sie den folgenden Block aus der ``Defaults.pm`` und fügen ihn in die ``Config.pm`` ein."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:207
-#: ../content/administration-area/users-groups-roles/agents.rst:343
+#: ../content/administration-area/users-groups-roles/agents.rst:209
+#: ../content/administration-area/users-groups-roles/agents.rst:349
 msgid "The minimum required to connect to a directory server is:"
 msgstr "Das Minimum, das für die Verbindung zu einem Verzeichnis-Server erforderlich ist, sind:"
 
-#: ../content/administration-area/users-groups-roles/agents.rst:217
-#: ../content/administration-area/users-groups-roles/agents.rst:353
+#: ../content/administration-area/users-groups-roles/agents.rst:219
+#: ../content/administration-area/users-groups-roles/agents.rst:359
 msgid "``Host``"
 msgstr "``Host``"
 
-#: ../content/administration-area/users-groups-roles/agents.rst:217
-#: ../content/administration-area/users-groups-roles/agents.rst:353
+#: ../content/administration-area/users-groups-roles/agents.rst:219
+#: ../content/administration-area/users-groups-roles/agents.rst:359
 msgid "The DNS name or IP of your directory server."
 msgstr "Der DNS-Name oder die IP Ihres Verzeichnis-Servers."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:220
-#: ../content/administration-area/users-groups-roles/agents.rst:356
+#: ../content/administration-area/users-groups-roles/agents.rst:222
+#: ../content/administration-area/users-groups-roles/agents.rst:362
 msgid "``BaseDN``"
 msgstr "``BaseDN``"
 
-#: ../content/administration-area/users-groups-roles/agents.rst:220
-#: ../content/administration-area/users-groups-roles/agents.rst:356
+#: ../content/administration-area/users-groups-roles/agents.rst:222
+#: ../content/administration-area/users-groups-roles/agents.rst:362
 msgid "The starting point in your directory tree."
 msgstr "Der Startpunkt in Ihrem Verzeichnisbaum."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:227
-#: ../content/administration-area/users-groups-roles/agents.rst:363
+#: ../content/administration-area/users-groups-roles/agents.rst:229
+#: ../content/administration-area/users-groups-roles/agents.rst:369
 msgid "``UID``"
 msgstr "``UID``"
 
-#: ../content/administration-area/users-groups-roles/agents.rst:223
-#: ../content/administration-area/users-groups-roles/agents.rst:359
+#: ../content/administration-area/users-groups-roles/agents.rst:225
+#: ../content/administration-area/users-groups-roles/agents.rst:365
 msgid "The attribute used for login and identification."
 msgstr "Das Attribut, das für die Anmeldung und Identifizierung verwendet wird."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:227
-#: ../content/administration-area/users-groups-roles/agents.rst:363
+#: ../content/administration-area/users-groups-roles/agents.rst:229
+#: ../content/administration-area/users-groups-roles/agents.rst:369
 msgid "This is ``sAMAccountName`` for an Active Directory."
 msgstr "Das ist ein ``sAMAccountName`` für ein Active Directory."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:229
-#: ../content/administration-area/users-groups-roles/agents.rst:256
+#: ../content/administration-area/users-groups-roles/agents.rst:231
+#: ../content/administration-area/users-groups-roles/agents.rst:258
 msgid "To use multiple back ends, add an additional section of the example code to the ``Config.pm``. Please make sure to add a numeric value [1-9] to all settings to indicate which settings belong to which back end."
 msgstr "Um mehrere Backends zu verwenden, fügen Sie der ``Config.pm`` einen zusätzlichen Abschnitt des Beispielcodes hinzu. Achten Sie darauf, dass alle Einstellungen mit einem Zahlenwert [1-9] versehen sind, der angibt, welche Einstellungen zu welchem Backend gehören."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:247
+#: ../content/administration-area/users-groups-roles/agents.rst:249
 msgid "All back ends will are used in succession. The UID must be unique to all back ends, otherwise some side effects may occur."
 msgstr "Alle Backends werden nacheinander verwendet. Die UID muss für alle Backends eindeutig sein, da sonst einige Nebenwirkungen auftreten können."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:250
-msgid "To synchronize with a specific directory server (see :ref:`Agent User Data` below), you must add the appropriate setting to your :ref:`Agent Authentication Back End`. To achieve this copy the following block from the ``Defaults.pm`` and paste it into the ``Config.pm``."
+#: ../content/administration-area/users-groups-roles/agents.rst:252
+#, fuzzy
+#| msgid "To synchronize with a specific directory server (see :ref:`Agent User Data` below), you must add the appropriate setting to your :ref:`Agent Authentication Back End`. To achieve this copy the following block from the ``Defaults.pm`` and paste it into the ``Config.pm``."
+msgid "To synchronize with a specific directory server (see :ref:`agent-user-data` below), you must add the appropriate setting to your :ref:`agent-authentication-back-end`. To achieve this copy the following block from the ``Defaults.pm`` and paste it into the ``Config.pm``."
 msgstr "Um mit einem bestimmten Verzeichnis-Server zu synchronisieren (siehe unten :ref:`Agent User Data`), müssen Sie die entsprechende Einstellung zu Ihrem :ref:`Agent Authentication Back End` hinzufügen. Um dies zu erreichen, kopieren Sie den folgenden Block aus der ``Defaults.pm`` und fügen ihn in die ``Config.pm`` ein."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:262
-msgid "Reuse of an :ref:`Agent Synchronization Back End` is also possible."
+#: ../content/administration-area/users-groups-roles/agents.rst:264
+#, fuzzy
+#| msgid "Reuse of an :ref:`Agent Synchronization Back End` is also possible."
+msgid "Reuse of an :ref:`agent-synchronization-back-end` is also possible."
 msgstr "Die Wiederverwendung eines :ref:`Agent Synchronization Back End` ist ebenfalls möglich."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:270
+#: ../content/administration-area/users-groups-roles/agents.rst:272
 msgid "External Authentication with ``HTTPBasicAuth``"
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/agents.rst:272
+#: ../content/administration-area/users-groups-roles/agents.rst:274
 msgid "External authentication (e.g. Kerberos or LDAP based) can optionally be configured outside of OTOBO. Examples may include configuring NGINX to handle authentication and pass the user identity on to OTOBO. Two sources for passing the external user identity to OTOBO are supported using the ``HTTPBasicAuth`` authentication module:"
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/agents.rst:276
+#: ../content/administration-area/users-groups-roles/agents.rst:278
 msgid "The PSGI variable ``REMOTE_USER``. It is set by the web server itself after it has authenticated the request (e.g., Apache with ``mod_auth_gssapi`` in CGI, FCGI or ``mod_perl`` mode). A HTTP client can not supply this value, so it is always trusted."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/agents.rst:280
+#: ../content/administration-area/users-groups-roles/agents.rst:282
 msgid "The HTTP header ``Remote-User``. This is the only way a reverse proxy (e.g., NGINX, Apache ``mod_proxy``, or Traefik) can forward the identity of the requester. Because any HTTP client is able to set this header, it is ignored unless *BOTH* of the following are configured in ``Config.pm``:"
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/agents.rst:292
+#: ../content/administration-area/users-groups-roles/agents.rst:294
 msgid "The proxy *MUST* also remove any client supplied ``Remote-User`` header before adding its own. See ``scripts/nginx/templates/otobo_nginx-kerberos.conf.template`` and  ``scripts/apache2-httpd*.include.conf`` in `OTOBO on GitHub <https://github.com/RotherOSS/otobo>`_ for examples."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/agents.rst:298
+#: ../content/administration-area/users-groups-roles/agents.rst:302
 msgid "Agent Synchronization Back End"
 msgstr "Agenten-Synchronisierungs-Backend"
 
-#: ../content/administration-area/users-groups-roles/agents.rst:300
+#: ../content/administration-area/users-groups-roles/agents.rst:304
 #, fuzzy
 msgid "It is advisable to synchronize the agent data so that agents need not be manually added to the users table prior to authorization. Additionally, groups and roles can be added automatically using security objects of the directory server."
 msgstr "Es ist ratsam, die Agentendaten zu synchronisieren, damit Agenten nicht vor der Autorisierung manuell in die Tabelle ``users`` aufgenommen werden müssen. Zusätzlich können Gruppen und Rollen automatisch über Sicherheitsobjekte des Verzeichnis-Servers hinzugefügt werden."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:305
+#: ../content/administration-area/users-groups-roles/agents.rst:311
 msgid "Agent User Data"
 msgstr "Benutzerdaten des Agenten"
 
-#: ../content/administration-area/users-groups-roles/agents.rst:307
+#: ../content/administration-area/users-groups-roles/agents.rst:313
 msgid "Syncing user data upon login. To achieve this copy the following block from the ``Defaults.pm`` and paste it into the ``Config.pm``."
 msgstr "Synchronisation der Benutzerdaten bei der Anmeldung. Um dies zu erreichen, kopieren Sie den folgenden Block aus der ``Defaults.pm`` und fügen ihn in die ``Config.pm`` ein."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:367
-msgid "Multiple :ref:`Agent Synchronization Back End` blocks can be used. Please make sure to add a numeric value [1-9] to all settings to indicate which settings belong to which back end. Each ``AuthSyncModule`` must be explicitly used in an :ref:`Agent Authentication Back End`."
+#: ../content/administration-area/users-groups-roles/agents.rst:373
+#, fuzzy
+#| msgid "Multiple :ref:`Agent Synchronization Back End` blocks can be used. Please make sure to add a numeric value [1-9] to all settings to indicate which settings belong to which back end. Each ``AuthSyncModule`` must be explicitly used in an :ref:`Agent Authentication Back End`."
+msgid "Multiple :ref:`agent-synchronization-back-end` blocks can be used. Please make sure to add a numeric value [1-9] to all settings to indicate which settings belong to which back end. Each ``AuthSyncModule`` must be explicitly used in an :ref:`agent-authentication-back-end`."
 msgstr "Mehrere :ref:`Agent Synchronization Back End`-Blöcke können verwendet werden. Achten Sie darauf, dass alle Einstellungen mit einem Zahlenwert[1-9] versehen sind, der angibt, welche Einstellungen zu welchem Backend gehören. Jedes ``AuthSyncModule`` muss explizit in einem :ref:`Agent Authentication Back End` verwendet werden."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:373
+#: ../content/administration-area/users-groups-roles/agents.rst:379
 msgid "Agent Group Data"
 msgstr "Gruppendaten des Agenten"
 
-#: ../content/administration-area/users-groups-roles/agents.rst:375
+#: ../content/administration-area/users-groups-roles/agents.rst:381
 msgid "It is possible to use security objects to synchronize users to OTOBO groups. To achieve this copy the following block from the ``Defaults.pm`` and paste it into the ``Config.pm``."
 msgstr "Es ist möglich, Benutzer über Sicherheitsobjekte mit OTOBO-Gruppen zu synchronisieren. Um dies zu erreichen, kopieren Sie den folgenden Block aus der ``Defaults.pm`` und fügen ihn in die ``Config.pm`` ein."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:380
+#: ../content/administration-area/users-groups-roles/agents.rst:386
 msgid ":doc:`groups` must be available in OTOBO to use this feature."
 msgstr ":doc:`groups` müssen in OTOBO verfügbar sein, um diese Funktion nutzen zu können."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:384
+#: ../content/administration-area/users-groups-roles/agents.rst:390
 msgid "Agent Role Data"
 msgstr "Rollendaten des Agenten"
 
-#: ../content/administration-area/users-groups-roles/agents.rst:386
+#: ../content/administration-area/users-groups-roles/agents.rst:392
 msgid "It is possible to use security objects to synchronize users to OTOBO roles. To achieve this copy the following block from the ``Defaults.pm`` and paste it into the ``Config.pm``."
 msgstr "Es ist möglich, Benutzer über Sicherheitsobjekte mit OTOBO-Rollen zu synchronisieren. Um dies zu erreichen, kopieren Sie den folgenden Block aus der ``Defaults.pm`` und fügen ihn in die ``Config.pm`` ein."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:391
+#: ../content/administration-area/users-groups-roles/agents.rst:397
 msgid ":doc:`roles` must be available in OTOBO to use this feature."
 msgstr ":doc:`roles` müssen in OTOBO verfügbar sein, um diese Funktion nutzen zu können."
 
-#: ../content/administration-area/users-groups-roles/agents.rst:395
+#: ../content/administration-area/users-groups-roles/agents.rst:403
 msgid "Agent Configuration Options"
 msgstr "Konfigurationsoptionen des Agenten"
 
@@ -10886,280 +10912,280 @@ msgstr "Effektive Berechtigungen für Kunde"
 msgid ":doc:`customer-users-groups` needs to be enabled to use this feature."
 msgstr ":doc:`customer-users-groups` muss aktiviert sein, um diese Funktion zu nutzen."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:85
+#: ../content/administration-area/users-groups-roles/customer-users.rst:87
 msgid "Customer User Settings"
 msgstr "Einstellungen für Kundenbenutzer"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:98
+#: ../content/administration-area/users-groups-roles/customer-users.rst:100
 msgid "The first name of the customer user."
 msgstr "Der Vorname des Kundenbenutzers."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:101
+#: ../content/administration-area/users-groups-roles/customer-users.rst:103
 msgid "The last name of the customer user."
 msgstr "Der Nachname des Kundenbenutzers."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:104
+#: ../content/administration-area/users-groups-roles/customer-users.rst:106
 msgid "The username of the customer user to login to the system."
 msgstr "Der Benutzername des Kundenbenutzers zur Anmeldung am System."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:107
+#: ../content/administration-area/users-groups-roles/customer-users.rst:109
 msgid "The password of the customer user. This will be auto-generated if left empty."
 msgstr "Das Passwort des Kundenbenutzers. Wird automatisch generiert, wenn das Feld leer gelassen wird."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:111
+#: ../content/administration-area/users-groups-roles/customer-users.rst:113
 msgid "The email address of the customer user."
 msgstr "Die E-Mail-Adresse des Kundenbenutzers."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:115
+#: ../content/administration-area/users-groups-roles/customer-users.rst:117
 #, fuzzy
 msgid "CustomerID \\*"
 msgstr "Kunde \\*"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:114
+#: ../content/administration-area/users-groups-roles/customer-users.rst:116
 #, fuzzy
 msgid "The ID of the customer company the customer user belongs to. Select a customer from the list of :doc:`customers`."
 msgstr "Das Unternehmen zu dem der Kundenbenutzer gehört. Wählen Sie einen Kunden aus der Liste der :doc:`customers`."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:118
+#: ../content/administration-area/users-groups-roles/customer-users.rst:120
 msgid "Phone"
 msgstr "Telefon"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:118
+#: ../content/administration-area/users-groups-roles/customer-users.rst:120
 msgid "The phone number of the customer user."
 msgstr "Die Telefonnummer des Kundenbenutzers."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:121
+#: ../content/administration-area/users-groups-roles/customer-users.rst:123
 msgid "Fax"
 msgstr "Fax"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:121
+#: ../content/administration-area/users-groups-roles/customer-users.rst:123
 msgid "The fax number of the customer user."
 msgstr "Die Faxnummer des Kundenbenutzers."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:124
+#: ../content/administration-area/users-groups-roles/customer-users.rst:126
 msgid "The cellphone number of the customer user."
 msgstr "Die Handynummer des Kundenbenutzers."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:127
+#: ../content/administration-area/users-groups-roles/customer-users.rst:129
 #: ../content/administration-area/users-groups-roles/customers.rst:76
 msgid "Street"
 msgstr "Straße"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:127
+#: ../content/administration-area/users-groups-roles/customer-users.rst:129
 #: ../content/administration-area/users-groups-roles/customers.rst:76
 msgid "The street name of the customer."
 msgstr "Der Straßenname der Adresse des Kunden."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:130
+#: ../content/administration-area/users-groups-roles/customer-users.rst:132
 #: ../content/administration-area/users-groups-roles/customers.rst:79
 msgid "Zip"
 msgstr "PLZ"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:130
+#: ../content/administration-area/users-groups-roles/customer-users.rst:132
 #: ../content/administration-area/users-groups-roles/customers.rst:79
 msgid "The zip code of the customer."
 msgstr "Die PLZ der Adresse des Kunden."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:133
+#: ../content/administration-area/users-groups-roles/customer-users.rst:135
 #: ../content/administration-area/users-groups-roles/customers.rst:82
 msgid "City"
 msgstr "Stadt"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:133
+#: ../content/administration-area/users-groups-roles/customer-users.rst:135
 #: ../content/administration-area/users-groups-roles/customers.rst:82
 msgid "The headquarter city of the customer."
 msgstr "Die Stadt der Adresse des Kunden."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:136
+#: ../content/administration-area/users-groups-roles/customer-users.rst:138
 #: ../content/administration-area/users-groups-roles/customers.rst:86
 msgid "Country"
 msgstr "Land"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:136
+#: ../content/administration-area/users-groups-roles/customer-users.rst:138
 msgid "The country of the customer user."
 msgstr "Das Land des Kundenbenutzers."
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:146
+#: ../content/administration-area/users-groups-roles/customer-users.rst:148
 #: ../content/administration-area/users-groups-roles/customers.rst:98
 msgid "Valid \\*"
 msgstr "Gültig \\*"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:150
+#: ../content/administration-area/users-groups-roles/customer-users.rst:152
 msgid "It is possible to assign multiple customers to customer users via the :doc:`customer-users-customers` screen."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:154
+#: ../content/administration-area/users-groups-roles/customer-users.rst:156
 #, fuzzy
 msgid "Customer User Back Ends"
 msgstr "Einstellungen für Kundenbenutzer"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:156
+#: ../content/administration-area/users-groups-roles/customer-users.rst:158
 msgid "The system works with many customer user data attributes such as username, email address, phone number, etc. These attributes are displayed in both the agent and the external interface, and also used for the authentication of customer users."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:159
+#: ../content/administration-area/users-groups-roles/customer-users.rst:161
 msgid "Customer data used or displayed within the system is highly customizable. The user login and the email address are always needed for customer authentication."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:162
+#: ../content/administration-area/users-groups-roles/customer-users.rst:164
 msgid "You can use two types of customer back end: database or LDAP. If you already have another customer back end (e.g. SAP), it is possible to write a module that uses it."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:165
+#: ../content/administration-area/users-groups-roles/customer-users.rst:167
 msgid "The administrator interface does not support the configuration of external back ends. Administrators need to edit the file ``Kernel/Config.pm`` by copying and pasting code snippets from ``Kernel/Config/Defaults.pm`` manually."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:170
+#: ../content/administration-area/users-groups-roles/customer-users.rst:172
 msgid "Do not modify the file ``Kernel/Config/Defaults.pm``, it will be overwritten after upgrading the system! Copy and paste the code snippets into ``Kernel/Config.pm`` instead."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:174
+#: ../content/administration-area/users-groups-roles/customer-users.rst:176
 #, fuzzy
 msgid "Database"
 msgstr "Datenbank-Größe"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:176
+#: ../content/administration-area/users-groups-roles/customer-users.rst:178
 msgid "This is the default customer user back end for new installations. The example below shows the configuration of a database customer back end, which uses customer user data stored in the database table ``customer_user``."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:297
+#: ../content/administration-area/users-groups-roles/customer-users.rst:299
 msgid "If you want to customize the customer user data, change the columns or add new ones to the ``customer_user`` table in the database."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:299
+#: ../content/administration-area/users-groups-roles/customer-users.rst:301
 msgid "For example, to add a new field for room number:"
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:301
+#: ../content/administration-area/users-groups-roles/customer-users.rst:303
 msgid "Add a new column ``room`` to table ``customer_user``."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:303
+#: ../content/administration-area/users-groups-roles/customer-users.rst:305
 msgid "MySQL or MariaDB:"
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:309
+#: ../content/administration-area/users-groups-roles/customer-users.rst:311
 msgid "PostgreSQL (from the ``/opt/otobo`` directory):"
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:315
-#: ../content/administration-area/users-groups-roles/customer-users.rst:421
+#: ../content/administration-area/users-groups-roles/customer-users.rst:317
+#: ../content/administration-area/users-groups-roles/customer-users.rst:423
 msgid "Copy the ``$Self->{CustomerUser}`` section from ``Kernel/Config/Defaults.pm`` into ``Kernel/Config.pm``."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:316
+#: ../content/administration-area/users-groups-roles/customer-users.rst:318
 msgid "Add the new column to the ``Map`` array."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:322
+#: ../content/administration-area/users-groups-roles/customer-users.rst:324
 msgid "You can set the HTTP link target and link class (the last two keys) to ``undef`` in map array elements, if they are not to be used. These keys add ``target=\"\"`` and ``class=\"\"`` attributes to the HTTP link element, respectively. They are ignored if HTTP link is not set (it is ``''`` in this example)."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:328
-#: ../content/administration-area/users-groups-roles/customer-users.rst:436
+#: ../content/administration-area/users-groups-roles/customer-users.rst:330
+#: ../content/administration-area/users-groups-roles/customer-users.rst:438
 msgid "It is recommended to always use English words for names."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:332
-#: ../content/administration-area/users-groups-roles/customer-users.rst:440
+#: ../content/administration-area/users-groups-roles/customer-users.rst:334
+#: ../content/administration-area/users-groups-roles/customer-users.rst:442
 msgid "Names can be translated into other languages with custom translation files. See the `Custom Translation File <https://doc.otobo.org/manual/dev/11.0/en/content/how-it-works/translations.html#custom-translation-file>`__ chapter in the developer manual."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:337
+#: ../content/administration-area/users-groups-roles/customer-users.rst:339
 msgid "LDAP"
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:339
+#: ../content/administration-area/users-groups-roles/customer-users.rst:341
 msgid "If you have an LDAP directory with your customer user data, you can use it as the customer user back end. The example below shows the configuration of a LDAP customer user back end."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:419
+#: ../content/administration-area/users-groups-roles/customer-users.rst:421
 msgid "To activate and configure the LDAP back end:"
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:422
+#: ../content/administration-area/users-groups-roles/customer-users.rst:424
 msgid "Remove the comments (``#`` characters) from the beginning of the lines."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:424
+#: ../content/administration-area/users-groups-roles/customer-users.rst:426
 msgid "If additional customer user attributes are stored in your LDAP directory, such as a manager name, a mobile phone number, or a department, this information can be displayed in OTOBO."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:426
+#: ../content/administration-area/users-groups-roles/customer-users.rst:428
 msgid "To display additional customer user attributes from LDAP directory:"
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:428
+#: ../content/administration-area/users-groups-roles/customer-users.rst:430
 msgid "Expand the ``Map`` array in ``Kernel/Config.pm`` with the entries for these attributes."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:445
+#: ../content/administration-area/users-groups-roles/customer-users.rst:447
 #, fuzzy
 msgid "Multiple Customer User Back Ends"
 msgstr "Verfügbar für angemeldete Kundenbenutzer"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:447
+#: ../content/administration-area/users-groups-roles/customer-users.rst:449
 msgid "If you want to use more than one customer user data source, the ``CustomerUser`` configuration parameter should be expanded with a number, like ``CustomerUser1`` and ``CustomerUser2``."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:449
+#: ../content/administration-area/users-groups-roles/customer-users.rst:451
 msgid "The following configuration example shows usage of both a database and an LDAP customer user back end."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:489
+#: ../content/administration-area/users-groups-roles/customer-users.rst:491
 msgid "It is possible to integrate up to 10 different customer back ends. Use the :doc:`customer-users` screen to view or edit (assuming write access is enabled) all customer user data."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:494
+#: ../content/administration-area/users-groups-roles/customer-users.rst:496
 #, fuzzy
 msgid "Customer User Data in Dynamic Fields"
 msgstr "So erstellen Sie ein Dynamisches Feld:"
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:496
+#: ../content/administration-area/users-groups-roles/customer-users.rst:498
 msgid "Sometimes it can be useful to also store customer user data directly in dynamic fields of a ticket, for example to create special statistics on this data."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:498
+#: ../content/administration-area/users-groups-roles/customer-users.rst:500
 msgid "The dynamic field values are set, when a ticket is created or when the customer user of a ticket is changed. The values of the dynamic fields are taken from the customer user data. This works for all back ends, but is especially useful for LDAP back ends."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:502
+#: ../content/administration-area/users-groups-roles/customer-users.rst:504
 msgid "To activate this optional feature:"
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:504
+#: ../content/administration-area/users-groups-roles/customer-users.rst:506
 msgid "Activate the setting ``Ticket::EventModulePost###4100-DynamicFieldFromCustomerUser``."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:505
+#: ../content/administration-area/users-groups-roles/customer-users.rst:507
 msgid "Activate the setting ``DynamicFieldFromCustomerUser::Mapping``. This setting contains the configuration of which customer user field entry should be stored in which ticket dynamic field."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:507
+#: ../content/administration-area/users-groups-roles/customer-users.rst:509
 msgid "Create the dynamic fields, if the dynamic fields are not present in the system yet."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:508
+#: ../content/administration-area/users-groups-roles/customer-users.rst:510
 msgid "Enable the dynamic fields in setting ``Ticket::Frontend::AgentTicketFreeText###DynamicField``, so that they can be set manually."
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:513
+#: ../content/administration-area/users-groups-roles/customer-users.rst:515
 msgid "The dynamic field must not be enabled in the following settings:"
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:515
+#: ../content/administration-area/users-groups-roles/customer-users.rst:517
 msgid "``Ticket::Frontend::AgentTicketPhone###DynamicField``"
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:516
+#: ../content/administration-area/users-groups-roles/customer-users.rst:518
 msgid "``Ticket::Frontend::AgentTicketEmail###DynamicField``"
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:517
+#: ../content/administration-area/users-groups-roles/customer-users.rst:519
 msgid "``Ticket::Frontend::AgentTicketCustomer###DynamicField``"
 msgstr ""
 
-#: ../content/administration-area/users-groups-roles/customer-users.rst:519
+#: ../content/administration-area/users-groups-roles/customer-users.rst:521
 msgid "If they were, they would have precedence over the automatically set values."
 msgstr ""
 
@@ -11188,7 +11214,9 @@ msgid "Manage Customer Users ↔ Customers Relations"
 msgstr "Kundenbenutzer ↔ Kunden-Beziehungen verwalten"
 
 #: ../content/administration-area/users-groups-roles/customer-users-customers.rst:25
-msgid "This module is for assigning a :term:`customer user` to additional :term:`customer` records. The primary customer is assigned via the :ref:`Customer User Settings`."
+#, fuzzy
+#| msgid "This module is for assigning a :term:`customer user` to additional :term:`customer` records. The primary customer is assigned via the :ref:`Customer User Settings`."
+msgid "This module is for assigning a :term:`customer user` to additional :term:`customer` records. The primary customer is assigned via the :ref:`customer-user-settings`."
 msgstr "Dieses Modul dient zur Zuordnung eines :term:`customer user` zu zusätzlichen :term:`customer` -Datensätzen`. Die Zuordnung des Hauptkunden erfolgt über die :ref:`Customer User Settings`."
 
 #: ../content/administration-area/users-groups-roles/customer-users-customers.rst:28
