@@ -13,6 +13,7 @@ OTOBO offers several administration tools to configure, monitor, control and ext
    administration/calendars
    administration/faq-category
    administration/faq-language
+   administration/customer-info
    administration/import-export
    administration/package-manager
    administration/performance-log
